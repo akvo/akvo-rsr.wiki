@@ -6,6 +6,6 @@ The majority of the information about Akvo RSR is split over a couple of places 
 
 "The (out of date) Akvo Platform description":http://www.akvo.org/web/akvo_platform_overview
 
-"Tender online Help system":help.akvo.org
+"Tender online Help system":http://help.akvo.org
 
-"Lighthouse issues tracking system":akvo.lighthouseapp.com
+"Lighthouse issues tracking system":http://akvo.lighthouseapp.com
