@@ -4,9 +4,9 @@ The majority of the information about Akvo RSR is split over a couple of places 
 
 "The Akvo Platform, series of blog articles":http://www.akvo.org/blog/?p=640
 
-"The Akvo Labs pages":http://www.akvo.org/labs
-
 "The Akvo Platform description":http://www.akvo.org/web/akvo_platform_overview
+
+"The Akvo Labs pages":http://www.akvo.org/labs
 
 "Tender online Help system":http://help.akvo.org
 
