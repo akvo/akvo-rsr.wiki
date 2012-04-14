@@ -6,13 +6,12 @@ Architecture and design documents:
 * "The Akvo Platform description":http://www.akvo.org/web/akvo_platform_overview
 * "The Akvo Labs pages":http://www.akvo.org/labs
 
-Help documentation and development status:
-* "Tender online Help system":http://help.akvo.org
-* "Lighthouse issues tracking system":http://akvo.lighthouseapp.com
-* "RSR development tasks":https://www.pivotaltracker.com/projects/11743
-* "RSR development team activity":https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030
+Documentation and development status:
+* "RSR help":http://help.akvo.org (Tender)
+* "RSR development team activity":https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030 (Trello)
+* "RSR development tasks":https://www.pivotaltracker.com/projects/11743 (Pivotal Tracker)
 
 Deployment status:
-* "Summary of all RSR build configurations":http://oliver.akvo.org/teamcity/overview.html
-* "Latest integration deployment status":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv
 * Latest RSR integration deployment: "http://uat.akvo.org":http://uat.akvo.org (from the "develop branch":https://github.com/akvo/akvo-rsr/network)
+* "Latest integration deployment status":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv
+* "Summary of all RSR build configurations":http://oliver.akvo.org/teamcity/overview.html
