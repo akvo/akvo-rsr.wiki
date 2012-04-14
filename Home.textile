@@ -14,10 +14,3 @@ Deployment status:
 * "Summary of all RSR build configurations":http://oliver.akvo.org/teamcity/overview.html
 * "Latest integration deployment status":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv
 * Latest RSR integration deployment: "http://uat.akvo.org":http://uat.akvo.org (from the "develop branch":https://github.com/akvo/akvo-rsr/network)
-
-TeamCity summary:
-
-<div>
-  <iframe src="http://oliver.akvo.org/teamcity/externalStatus.html?js=1&withCss=true"/>
-  <script type="text/javascript" src="http://oliver.akvo.org/teamcity/externalStatus.html?js=1&withCss=true"></script>
-</div>
