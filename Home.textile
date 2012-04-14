@@ -1,13 +1,15 @@
 The majority of the information about Akvo RSR is split over a couple of places at the moment. 
 
-"Introducing Akvo Really Simple Reporting":http://www.akvo.org/web/akvo-rsr is a short description of what Akvo RSR is and how it is used on Akvo.org.
+Architecture and design documents:
+* "Introducing Akvo Really Simple Reporting":http://www.akvo.org/web/akvo-rsr is a short description of what Akvo RSR is and how it is used on Akvo.org.
+* "The Akvo Platform, series of blog articles":http://www.akvo.org/blog/?p=640
+* "The Akvo Platform description":http://www.akvo.org/web/akvo_platform_overview
+* "The Akvo Labs pages":http://www.akvo.org/labs
 
-"The Akvo Platform, series of blog articles":http://www.akvo.org/blog/?p=640
+Help documentation and issue tracking:
+* "Tender online Help system":http://help.akvo.org
+* "Lighthouse issues tracking system":http://akvo.lighthouseapp.com
 
-"The Akvo Platform description":http://www.akvo.org/web/akvo_platform_overview
-
-"The Akvo Labs pages":http://www.akvo.org/labs
-
-"Tender online Help system":http://help.akvo.org
-
-"Lighthouse issues tracking system":http://akvo.lighthouseapp.com
+Deployment status:
+* "Summary of all RSR build configurations":http://oliver.akvo.org/teamcity/overview.html
+* "Latest integration deployment":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv
