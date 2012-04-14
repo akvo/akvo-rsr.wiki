@@ -6,8 +6,10 @@ Architecture and design documents:
 * "The Akvo Platform description":http://www.akvo.org/web/akvo_platform_overview
 * "The Akvo Labs pages":http://www.akvo.org/labs
 
-Documentation and development status:
+Support documentation:
 * "RSR help":http://help.akvo.org (Tender)
+
+Development status:
 * "RSR development team activity":https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030 (Trello)
 * "RSR development tasks":https://www.pivotaltracker.com/projects/11743 (Pivotal Tracker)
 
