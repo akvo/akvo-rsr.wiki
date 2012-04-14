@@ -6,9 +6,11 @@ Architecture and design documents:
 * "The Akvo Platform description":http://www.akvo.org/web/akvo_platform_overview
 * "The Akvo Labs pages":http://www.akvo.org/labs
 
-Help documentation and issue tracking:
+Help documentation and development status:
 * "Tender online Help system":http://help.akvo.org
 * "Lighthouse issues tracking system":http://akvo.lighthouseapp.com
+* "RSR development tasks":https://www.pivotaltracker.com/projects/11743
+* "RSR development team activity":https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030
 
 Deployment status:
 * "Summary of all RSR build configurations":http://oliver.akvo.org/teamcity/overview.html
