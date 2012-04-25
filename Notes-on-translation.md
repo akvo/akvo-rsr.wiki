@@ -12,9 +12,11 @@ msg = u'Invoice %(invoice_id)d could not be voided. It is already %(invoice_stat
 )
 ```
 is much better than:
-    msg = u'Invoice %d could not be voided. It is already %s.' % (
-        invoice.pk, invoice.get_status_display().lower()
-    )</code></pre>
+```python
+msg = u'Invoice %d could not be voided. It is already %s.' % (
+    invoice.pk, invoice.get_status_display().lower()
+)
+```
 
 As little HTML in a blocktrans as possible. Some HTML can't be avoided though.
 
