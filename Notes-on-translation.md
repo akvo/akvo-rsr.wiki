@@ -1,3 +1,4 @@
+## Notes for developers
 When tagging for translation there are some things that will make life a lot easier for translators. 
 
 Avoid " (double quotes) within a string marked for translation. Use ' (single quotes) where ever possible instead since " is escaped to \" in the .po file.
@@ -8,4 +9,5 @@ Use dictionaries for string interpolation with dict keys that explain the meanin
 
 As little HTML in a blocktrans as possible. Some HTML can't be avoided though.
 
-For translators: If the referenced document is a .html file or it's obvious that the text is used in a web context (tags in the text is a giveaway) all extra whitespace can be ignored, particularly \n (newline) and \t (tab) characters that may appear in certain cases. However in  a few cases, e.g. email templates formatting of this type may be relevant.
+## Note for translators
+If the referenced document is a .html file or it's obvious that the text is used in a web context (tags in the text is a giveaway) all extra whitespace can be ignored, particularly \n (newline) and \t (tab) characters that may appear in certain cases. However in  a few cases, e.g. email templates formatting of this type may be relevant.
