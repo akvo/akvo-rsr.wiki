@@ -8,7 +8,7 @@ By <a href='{{ register1_url }}'>registering</a> with Akvo, you will be able to:
 
 * Keep text in {% blocktrans %} on one line, including the blocktrans tag itself. This is because otherwise all the whitespace is included in the translation text. This is especially painful if combined with tabs for indenting.
 
-* Use dictionaries for string interpolation with dict keys that explain the meaning of the inserted value. Example:
+* Use dictionaries for string interpolation with dict keys that explain the meaning of the inserted value. This also allows for re-ordering of the inserted values. Example:
 ```python
 msg = u'Invoice %(invoice_id)d could not be voided. It is already %(invoice_status)s.' % dict(
     invoice_id=invoice.pk, invoice_status=invoice.get_status_display().lower()
