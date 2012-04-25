@@ -1,7 +1,7 @@
 ## Notes for developers
 When tagging for translation there are some things that will make life a lot easier for translators. 
 
-* Avoid " (double quotes) within a string marked for translation. Use ' (single quotes) where ever possible instead since " is escaped to \" in the .po file. This problem is common when HTML tags are part of the translation string. Example:
+* Avoid " (double quotes) within a string marked for translation. Use ' (single quotes) where ever possible instead since " is escaped to \" in the .po file. This gotcha is common when HTML tags are part of the translation string. Example:
 ```html
 By <a href='{{ register1_url }}'>registering</a> with Akvo, you will be able to:
 ```
