@@ -21,7 +21,7 @@ msg = u'Invoice %d could not be voided. It is already %s.' % (
 )
 ```
 
-* As little HTML in a blocktrans as possible. Some HTML can't be avoided though.
+* As little HTML inside {% blocktrans %} as possible. Some HTML can't be avoided though.
 
 ## Note for translators
 If the referenced document is a .html file or it's obvious that the text is used in a web context (tags in the text is a giveaway) all extra whitespace can be ignored, particularly \n (newline) and \t (tab) characters that may appear in certain cases. However in  a few cases, e.g. email templates formatting of this type may be relevant.
