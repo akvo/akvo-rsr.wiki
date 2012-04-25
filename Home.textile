@@ -16,8 +16,8 @@ Development status:
 Akvo RSR deployments:
 * Latest integration deployment:
 ** "http://uat.akvo.org":http://uat.akvo.org (from the "develop branch":https://github.com/akvo/akvo-rsr/network)
+** "Deployment status":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv
 * Next release candidate deployment:
 ** "http://test.akvo.org":http://test.akvo.org (from the upcoming "release branch":https://github.com/akvo/akvo-rsr/network)
-* "Integration deployment status":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv
-* "Release candidate deployment status":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt19&tab=buildTypeStatusDiv
+** "Deployment status":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt19&tab=buildTypeStatusDiv
 * "Summary of all RSR build configurations":http://oliver.akvo.org/teamcity/overview.html
