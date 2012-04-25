@@ -21,7 +21,17 @@ msg = u'Invoice %d could not be voided. It is already %s.' % (
 )
 ```
 
-* As little HTML inside {% blocktrans %} as possible. Some HTML can't be avoided though.
+* As little HTML inside {% blocktrans %} as possible. Some HTML can't be avoided though. Use string interpolation in code to "inject" the translation string into a wrapping html tag:
+```python
+{
+    'description: u'<p style="margin-left:0; padding-left:0; margin-top:1em; width:75%%;">%s</p>' % _(
+        u'In-depth information about your project should be put in this section. '
+        u'Use the Background, Project plan, Current status and Sustainability fields '
+        u'to tell people more about the project.'
+    )
+}
+```
+Here is also shown the use of python's automatic concatenation of multiple single line strings into one long string.
 
 ## Note for translators
 If the referenced document is a .html file or it's obvious that the text is used in a web context (tags in the text is a giveaway) all extra whitespace can be ignored, particularly \n (newline) and \t (tab) characters that may appear in certain cases. However in  a few cases, e.g. email templates formatting of this type may be relevant.
