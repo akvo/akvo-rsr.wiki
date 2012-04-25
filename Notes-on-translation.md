@@ -34,4 +34,4 @@ msg = u'Invoice %d could not be voided. It is already %s.' % (
 Here is also shown the use of python's automatic concatenation of multiple single line strings into one long string.
 
 ## Note for translators
-If the referenced document is a .html file or it's obvious that the text is used in a web context (tags in the text is a giveaway) all extra whitespace can be ignored, particularly \n (newline) and \t (tab) characters that may appear in certain cases. However in  a few cases, e.g. email templates formatting of this type may be relevant.
+If the referenced document is a .html file or it's obvious that the text is used in a web context (tags in the text is a giveaway) all extra whitespace can be ignored, particularly \n (newline) and \t (tab) characters that may appear in certain cases. However in  a few cases, e.g. email templates formatting of this type may be relevant. Those files usually end in .txt
