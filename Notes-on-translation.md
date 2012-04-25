@@ -5,7 +5,16 @@ Avoid " (double quotes) within a string marked for translation. Use ' (single qu
 
 Keep text in {% blocktrans %} on one line, including the blocktrans tag itself. This is because otherwise all the whitespace is included in the translation text. This is especially painful if combined with tabs for indenting.
 
-Use dictionaries for string interpolation with dict keys that explain the meaning of the inserted value.
+Use dictionaries for string interpolation with dict keys that explain the meaning of the inserted value. Example:
+`msg = u'Invoice %(invoice_id)d could not be voided. It is already %(invoice_status)s.' % dict(
+    invoice_id=invoice.pk, invoice_status=invoice.get_status_display().lower()
+)`
+is much better than:
+`msg = u'Invoice %d could not be voided. It is already %s.' % (
+    invoice.pk, invoice.get_status_display().lower()
+)`
+
+
 
 As little HTML in a blocktrans as possible. Some HTML can't be avoided though.
 
