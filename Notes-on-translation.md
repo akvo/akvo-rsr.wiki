@@ -9,7 +9,7 @@ Use dictionaries for string interpolation with dict keys that explain the meanin
 ```msg = u'Invoice %(invoice_id)d could not be voided. It is already %(invoice_status)s.' % dict(
     invoice_id=invoice.pk, invoice_status=invoice.get_status_display().lower()
 )
-````
+```
 is much better than:
     msg = u'Invoice %d could not be voided. It is already %s.' % (
         invoice.pk, invoice.get_status_display().lower()
