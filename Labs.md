@@ -1,1 +1,1 @@
-Akvo labs pages, a collection of technical documents bout akvo-rsr
+Akvo labs pages, a collection of technical documents about akvo-rsr
