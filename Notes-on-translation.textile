@@ -8,13 +8,11 @@ Keep text in {% blocktrans %} on one line, including the blocktrans tag itself. 
 Use dictionaries for string interpolation with dict keys that explain the meaning of the inserted value. Example:
 <pre><code>msg = u'Invoice %(invoice_id)d could not be voided. It is already %(invoice_status)s.' % dict(
     invoice_id=invoice.pk, invoice_status=invoice.get_status_display().lower()
-)
-</code></pre>
+)</code></pre>
 is much better than:
 <pre><code>msg = u'Invoice %d could not be voided. It is already %s.' % (
     invoice.pk, invoice.get_status_display().lower()
-)
-</code></pre>
+)</code></pre>
 
 As little HTML in a blocktrans as possible. Some HTML can't be avoided though.
 
