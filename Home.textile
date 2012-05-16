@@ -21,4 +21,4 @@ Akvo RSR deployments:
 ** "http://test.akvo.org":http://test.akvo.org (from the upcoming "release branch":https://github.com/akvo/akvo-rsr/network)
 ** "Deployment status":http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt19&tab=buildTypeStatusDiv
 * "Summary of all RSR build configurations":http://oliver.akvo.org/teamcity/overview.html
-* Deployment notifications are provided via "http://twitterfeed.com"
+* Deployment notifications are provided via "http://twitterfeed.com":http://twitterfeed.com
