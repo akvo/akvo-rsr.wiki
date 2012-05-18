@@ -10,5 +10,5 @@
    * Install a Git client app as necessary, e.g. http://mac.github.com or http://gitx.laullon.com
 1. Install Homebrew: https://github.com/mxcl/homebrew/wiki/installation
 1. Install the following packages with Homebrew:
-   * `brew install git-flow` -- for managing dev release coordination
-   * `brew install imagemagick` -- for building the Python Image Library (PIL)
+   * `brew install git-flow` (for managing dev release coordination)
+   * `brew install imagemagick` (for building the Python Image Library -- PIL)
