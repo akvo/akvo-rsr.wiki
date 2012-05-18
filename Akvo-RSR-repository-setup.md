@@ -20,16 +20,16 @@
         Support branches? [support/] 
         Version tag prefix? [] v
 
-1. After git flow initialisation, you'll be in the **develop** branch.  To start development, create a new feature branch with:
+1. After git flow initialisation, you'll be in the **develop** branch.  To start development on a new feature use:
 
         git flow feature start shiny_new_feature
 
    This will create a new branch off the develop branch called: **feature/shiny_new_feature**
-1. You can now start coding in your feature branch and, when ready, push the finished work to the develop branch with:
+1. When you're done coding your new feature, push the finished work to the develop branch with:
 
         git flow feature finish shiny_new_feature
 
-   More details about the various git flow commands [here](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow)
+1. Examples of more git flow commands are [here](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow).
 1. To use this repository with [Github for Mac](http://mac.github.com):
    * If you're using Github for Mac for the first time, follow the prompts to set your Github details and to locate any existing git repositories on your file system.
    * If you've already been using the Github app, add the repository you've just cloned from:
