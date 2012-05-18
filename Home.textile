@@ -9,10 +9,12 @@ Architecture and design documents:
 Support documentation:
 * "Akvo RSR help":http://help.akvo.org (Tender)
 
+Developer documentation:
+* "Akvo RSR developer guide":AkvoRSRDeveloperGuide
+
 Development status:
 * "Development team activity":https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030 (Trello)
 * "Development tasks":https://www.pivotaltracker.com/projects/11743 (Pivotal Tracker)
-* "RSR developer guide":RSRDeveloperGuide
 
 Akvo RSR deployments:
 * Latest integration deployment:
