@@ -10,5 +10,5 @@
    * Install a Git client app as necessary, e.g. [Github for Mac](http://mac.github.com) or [GitX](http://gitx.laullon.com)
 1. Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation)
 1. Install the following packages with Homebrew:
-   * `brew install git-flow` (a tool for git repository [branch management](http://nvie.com/posts/a-successful-git-branching-model))
+   * `brew install git-flow` (a git [branch management](http://nvie.com/posts/a-successful-git-branching-model) tool)
    * `brew install imagemagick` (installs system packages for building the [Python Image Library](http://pypi.python.org/pypi/PIL))
