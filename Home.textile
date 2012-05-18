@@ -8,7 +8,7 @@ Architecture and design documents:
 
 Support documentation:
 * "Akvo RSR help":http://help.akvo.org (Tender)
-* "New developer guide":NewRSRDeveloperGuide
+* "Developer guide":RSRDeveloperGuide
 
 Development status:
 * "Development team activity":https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030 (Trello)
