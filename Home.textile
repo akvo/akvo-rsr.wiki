@@ -10,7 +10,7 @@ Support documentation:
 * "Akvo RSR help":http://help.akvo.org (Tender)
 
 Developer documentation:
-* "Akvo RSR developer guide":AkvoRSRDeveloperGuide
+* "Akvo RSR developer guide":Akvo-RSR-Developer-Guide
 
 Development status:
 * "Development team activity":https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030 (Trello)
