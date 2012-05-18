@@ -11,4 +11,4 @@
 1. Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation)
 1. Install the following packages with Homebrew:
    * `brew install git-flow` (for [managing repository branches](http://nvie.com/posts/a-successful-git-branching-model))
-   * `brew install imagemagick` (for building the Python Image Library -- PIL)
+   * `brew install imagemagick` (for building the [Python Image Library](http://pypi.python.org/pypi/PIL))
