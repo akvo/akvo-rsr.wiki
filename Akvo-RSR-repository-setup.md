@@ -34,4 +34,4 @@
    * If you're using Github for Mac for the first time, follow the prompts to set your Github details and to locate any existing git repositories on your file system.
    * If you've already been using the Github app, add the repository you've just cloned from:
 
-            Preferences - Repositories - Scan for repositories
+            Preferences >> Repositories >> Scan for repositories
