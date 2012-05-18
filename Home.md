@@ -4,13 +4,13 @@ The majority of the information about Akvo RSR is split over a few of places at 
 * [Introducing Akvo Really Simple Reporting](http://www.akvo.org/web/akvo-rsr) is a short description of what Akvo RSR is and how it is used on Akvo.org.
 * [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
 * [The Akvo Labs pages](http://www.akvo.org/labs)
-* [New Akvo Labs on GitHub](https://github.com/akvo/akvo-rsr/wiki/Labs)
+* [New Akvo Labs on GitHub](Labs)
 
 ### Support documentation:
 * [Akvo RSR help](http://help.akvo.org) (Tender)
 
 ### Developer documentation:
-* [Akvo RSR developer guide](wiki/Akvo-RSR-developer-guide)
+* [Akvo RSR developer guide](Akvo-RSR-developer-guide)
 
 ### Development status:
 * [Development team activity](https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030) (Trello)
