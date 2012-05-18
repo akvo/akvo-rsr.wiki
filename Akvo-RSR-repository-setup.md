@@ -29,7 +29,7 @@
 
         git flow feature finish shiny_new_feature
 
-   More details about how git flow uses branches [here](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow)
+   More details about the various git flow commands [here](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow)
 1. To use this repository with [Github for Mac](http://mac.github.com):
    * If you're using Github for Mac for the first time, follow the prompts to set your Github details and to locate any existing git repositories on your file system.
    * If you've already been using the Github app, add the repository you've just cloned from:
