@@ -1,6 +1,6 @@
 ### Setup for local development repositories:
-1. Create a folder for your local repositories, e.g. ~/Dropbox/dev/akvo
-1. Clone the [Akvo RSR repository](http://github.com/akvo/akvo-rsr):
+1. Create a folder for your local repositories, e.g. ~/Dropbox/dev/akvo/repos
+1. Clone the [Akvo RSR repository](http://github.com/akvo/akvo-rsr) to your local folder:
 
         git clone git@github.com:akvo/akvo-rsr.git
 
