@@ -4,5 +4,5 @@ This is a description of how to get a local dev environement up and running. The
 
 We will use homebrew to install packages to your Mac. There is installation instructions on https://github.com/mxcl/homebrew/wiki/installation. Homebrew needs Xcode and the Command Line Tools, you’ll need to enable them under Preferences > Downloads in Xcode.
 
-- Setup your Mac
+* [Setup your Mac](Development-Mac-host-setup)
 - Setup the Dev VM
