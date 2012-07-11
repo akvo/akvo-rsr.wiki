@@ -9,4 +9,4 @@ The setup involves two steps, first setup the host (your Mac) and then make sure
 We will use homebrew to install packages to your Mac. There is installation instructions on https://github.com/mxcl/homebrew/wiki/installation. Homebrew needs Xcode and the Command Line Tools, you’ll need to enable them under Preferences > Downloads in Xcode.
 
 * [Setup your Mac](Development-Mac-host-setup)
-- [Setup the Dev VM](Development-Dev-VM-setup)
+* [Setup the Dev VM](Development-Dev-VM-setup)
