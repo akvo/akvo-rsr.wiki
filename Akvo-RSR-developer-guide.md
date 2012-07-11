@@ -2,4 +2,6 @@
 * [Tools for Akvo RSR development on Mac OS X](Akvo-RSR-development-tools)
 * [Setup a local development repository](Akvo-RSR-repository-setup)
 * [Build your local development environment](Build-Akvo-RSR-development-environment)
-* [Development env - work in progress](Development-VM)
+
+### Work in progress
+* [Setup development environment](Development-VM)
