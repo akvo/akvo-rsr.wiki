@@ -3,5 +3,5 @@
 * [Setup a local development repository](Akvo-RSR-repository-setup)
 * [Build your local development environment](Build-Akvo-RSR-development-environment)
 
-### Work in progress
+### Development environment setup 2.0 (Work in progress)
 * [Setup development environment](Development-VM)
