@@ -32,4 +32,14 @@ Virtualbox uses guest additions and if you update Virtualbox you will need to up
 6. $ sudo sh /media/cdrom/VBoxLinuxAdditions.run
 you will see a message about how X11 fails to install, that is fine. X11 is not installed.
 
+### Build Virtualenv
+$ scripts/dev-vm/....sh
 
+### Download RSR assets from test
+On host run script..
+
+### Export Mysql Db from test
+
+### Import Mysql db from test
+
+### Configure 60-local.conf settings
