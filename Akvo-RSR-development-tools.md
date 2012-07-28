@@ -1,8 +1,9 @@
 ### Tools for development on Mac OS X:
-1. Install [Xcode](https://developer.apple.com/xcode/) from the Mac App Store (so that we have gcc and other compilation tools available)
+1. Install [Xcode](https://developer.apple.com/xcode/) from the Mac App Store
 1. Open Xcode and
    * Allow any further system library updates to be completed
-   * Go to Preferences > Downloads > Components and ensure the Command Line Tools are installed (this will also install development libraries such as libxml2, libxslt, etc. which are needed for compiling various Python packages later on)
+   * Go to Preferences > Downloads > Components and ensure the Command Line Tools are installed
+      * this will install compilation tools like gcc and development libraries such as libxml2, libxslt, etc. which are needed for compiling various Python packages later on
 1. Install [MySQL 5.5](http://mysql.com/downloads/mysql) (select the Mac OS X 10.6, 64-bit, DMG archive)
 1. Install [Python 2.7](http://python.org/download/releases) for Mac OS X
 1. Setup Git and Github access:
