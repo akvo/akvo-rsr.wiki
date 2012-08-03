@@ -129,16 +129,16 @@ returns the following:
 
 URLs to all resources are created by using the pattern
 
-http://test.akvo.org/<list_endpoint>[optional_path_info][optional_query_info]
+http://test.akvo.org/(list_endpoint)[optional_path_info][optional_query_info]
 
-* <list_endpoint> is the value of one of the “list_endpoint” fields in the root URL above
+* (list_endpoint) is the value of one of the “list_endpoint” fields in the root URL above
 * [optional_path_info] can be on the form
-    * <id>/
-    * set/<id1;id2...>/
+    * &lt;id&gt;/
+    * set/&lt;id1;id2...&gt;/
     * schema/
     * or nothing at all
-* [optional_query_info] is query string. Available identifiers are
+* [optional_query_info] is the query string. Available identifiers are
     * format=json | jsonp | xml
-    * limit=<max number of objects returned, 0 returns all objects>
-    * offset=<order of the first object returned>
-    * <object to filter on>=<id>
+    * limit=&lt;max number of objects returned, 0 returns all objects&gt;
+    * offset=&lt;order of the first object returned&gt;
+    * &lt;object to filter on&gt;=&lt;id&gt;
