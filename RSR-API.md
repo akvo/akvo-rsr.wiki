@@ -3,7 +3,7 @@
 We’re taking the first steps towards an API to access the RSR data. The current set of resources only comprise a small part of the full data set we plan to publish, but should be sufficient to populate a simple map with project and organisation information for example.
 
 ## Example resource
-The API REST-based but currently read-only and lives under http://test.akvo.org/api/v1/. For instance to get a list of project locations you visit
+The API REST-based is currently read-only and lives under http://test.akvo.org/api/v1/. For instance to get a list of project locations you visit
 http://test.akvo.org/api/v1/project_location/?format=json
 
 Doing that will return a JSON object (shortened and formatted for readability):
