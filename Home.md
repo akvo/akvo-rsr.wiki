@@ -14,7 +14,7 @@ The majority of the information about Akvo RSR is split over a few of places at 
 
 ### Development status:
 * [Development team activity](https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030) (Trello)
-* [Development tasks](https://www.pivotaltracker.com/projects/11743) (Pivotal Tracker)
+* [Development tasks](https://github.com/akvo/akvo-rsr/issues?state=open) (GitHub issues)
 
 ### Akvo RSR deployments:
 * Latest integration deployment: http://uat.akvo.org (from the [develop branch](https://github.com/akvo/akvo-rsr/network) -- [deployment status](http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv))
