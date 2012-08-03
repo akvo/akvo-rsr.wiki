@@ -1,6 +1,6 @@
 # RSR API
 
-We’re taking the first steps towards an API to access the RSR data. The current set of resources only comprise a small part of the full data set we plan to publish, but should be sufficient to populate a simple map with project and organisation information for example.
+We’re taking the first steps towards an API to enable programmatic access to the RSR data. The current set of resources only comprise a part of the full data set we plan to publish, but should be sufficient to populate a simple map with project and organisation information for example.
 
 ## Example resource
 The API REST-based is currently read-only and lives under http://test.akvo.org/api/v1/. For instance to get a list of project locations you visit
