@@ -121,7 +121,7 @@ http://test.akvo.org/api/v1/?format=json returns the following:
 
 URLs to all resources are created by using the pattern
 
-http://test.akvo.org/(list_endpoint)[optional_path_info][optional_query_info]
+    http://test.akvo.org/(list_endpoint)[optional_path_info][optional_query_info]
 
 * (list_endpoint) is the value of one of the “list_endpoint” fields in the root URL above
 * [optional_path_info] can be on the form
