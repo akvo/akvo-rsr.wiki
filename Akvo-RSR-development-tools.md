@@ -16,3 +16,5 @@
 1. Install the following packages with Homebrew:
    * `brew install git-flow` (a git [branch management](http://nvie.com/posts/a-successful-git-branching-model) tool)
    * `brew install imagemagick` (installs system packages for building the [Python Image Library](http://pypi.python.org/pypi/PIL))
+
+**Next:** [Setup a local development repository](Akvo-RSR-repository-setup)
