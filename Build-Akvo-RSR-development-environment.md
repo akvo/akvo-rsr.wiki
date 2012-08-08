@@ -7,6 +7,6 @@
   * create a new RSR virtualenv as necessary -- follow any prompts to setup local configuration files
   * update an existing RSR virtualenv
 
-**Previous:**
+**Previous:** [2. Setup a local development repository](Akvo-RSR-repository-setup)
 
 **Top:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
