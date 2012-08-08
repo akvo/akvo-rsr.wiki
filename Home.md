@@ -10,7 +10,7 @@ The majority of the information about Akvo RSR is split over a few of places at 
 * [Akvo RSR help](http://help.akvo.org) (Tender)
 
 ### Developer documentation:
-* [Akvo RSR developer guide](wiki/Akvo-RSR-developer-guide)
+* [[Akvo RSR developer guide]]
 * [Akvo RSR API developer documentation](wiki/Akvo-RSR-API)
 
 ### Development status:
