@@ -40,4 +40,4 @@
 
 **Previous:** [1. Tools for Akvo RSR development on Mac OS X](Akvo-RSR-development-tools)
 
-**Top:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
+**Back to:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
