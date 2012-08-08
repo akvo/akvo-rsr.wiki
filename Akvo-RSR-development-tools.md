@@ -18,4 +18,5 @@
    * `brew install imagemagick` (installs system packages for building the [Python Image Library](http://pypi.python.org/pypi/PIL))
 
 **Next:** [Setup a local development repository](Akvo-RSR-repository-setup)
+
 **Back:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
