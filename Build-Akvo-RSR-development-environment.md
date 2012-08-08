@@ -9,4 +9,4 @@
 
 **Previous:** [2. Setup a local development repository](Akvo-RSR-repository-setup)
 
-**Top:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
+**Back to:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
