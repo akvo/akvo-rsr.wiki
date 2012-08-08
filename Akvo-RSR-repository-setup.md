@@ -35,3 +35,7 @@
    * If you've already been using the Github app, add the repository you've just cloned from:
 
             Preferences >> Repositories >> Scan for repositories
+
+**Next:** [Build your local development environment](Build-Akvo-RSR-development-environment)
+
+**Back:**
