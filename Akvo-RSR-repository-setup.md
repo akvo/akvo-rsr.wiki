@@ -38,4 +38,6 @@
 
 **Next:** [Build your local development environment](Build-Akvo-RSR-development-environment)
 
-**Back:**
+**Previous:**
+
+**Top:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
