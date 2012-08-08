@@ -6,3 +6,7 @@
   * update your system Python packages
   * create a new RSR virtualenv as necessary -- follow any prompts to setup local configuration files
   * update an existing RSR virtualenv
+
+**Previous:**
+
+**Top:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
