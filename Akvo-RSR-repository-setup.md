@@ -38,6 +38,6 @@
 
 **Next:** [Build your local development environment](Build-Akvo-RSR-development-environment)
 
-**Previous:**
+**Previous:** [Tools for Akvo RSR development on Mac OS X](Akvo-RSR-development-tools)
 
 **Top:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
