@@ -10,7 +10,7 @@
    * Install [Git command-line tools](http://git-scm.com/download)
    * Create a [Github](http://github.com) account for yourself
    * Request access to the relevant [Akvo repositories](http://github.com/akvo) from one of the Akvo Dev team members
-   * Setup your SSH keys and [further repository configuration](http://help.github.com/mac-set-up-git)
+   * Setup your SSH keys or password caching and any further [repository configuration](http://help.github.com/mac-set-up-git)
    * Install a Git client app as necessary, e.g. [Github for Mac](http://mac.github.com) or [GitX](http://gitx.laullon.com)
 1. Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation)
 1. Install the following packages with Homebrew:
