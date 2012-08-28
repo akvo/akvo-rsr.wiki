@@ -1,7 +1,7 @@
 ### Setup for local development repositories:
 1. Clone the [Akvo RSR repository](http://github.com/akvo/akvo-rsr) to a local folder, e.g. ~/Dropbox/dev/akvo/repos:
 
-        git clone git@github.com:akvo/akvo-rsr.git
+        git clone https://github.com/akvo/akvo-rsr.git
 
    If you get any permissions errors, ensure you've followed the [Akvo RSR development tools guide](Akvo-RSR-development-tools)
 1. Once you've cloned the repository, initialise it with [git flow](http://nvie.com/posts/a-successful-git-branching-model/):
