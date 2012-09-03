@@ -16,3 +16,4 @@
   * Allow any further system library updates to be completed
   * Go to Preferences > Downloads > Components and ensure the Command Line Tools are installed
     * this will install compilation tools like gcc and development libraries such as libxml2, libxslt, etc. 
+* [Eclipse IDE](http://www.eclipse.org/downloads/) for Java development (Juno or later release)
