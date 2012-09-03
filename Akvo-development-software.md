@@ -3,7 +3,7 @@
 * Google [Chrome](https://www.google.com/intl/en/chrome/browser/)
 * Mozilla [Firefox](http://www.mozilla.org/)
 
-### Common development tools
+### Basic development tools for Mac OS X
 * [iTerm 2](http://www.iterm2.com/) terminal emulator
 * Text editors:
   * [Sublime Text 2](http://www.sublimetext.com/)
