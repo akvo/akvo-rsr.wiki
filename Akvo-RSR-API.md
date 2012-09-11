@@ -2,6 +2,8 @@
 
 We’re taking the first steps towards an API to enable programmatic access to the RSR data. The current set of resources only comprise a part of the full data set we plan to publish, but should be sufficient to populate a simple map with project and organisation information for example.
 
+When using the Akvo RSR API, please respect our API Code of Conduct: http://www.akvo.org/web/akvo-rsr-api-code-of-conduct
+
 ## Example resource
 
 The API is REST-based but currently read-only and lives under 
