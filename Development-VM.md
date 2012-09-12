@@ -14,7 +14,7 @@ With a [configured](Development host setup) host computer - in the akvo-rsr repo
 This will leave in a ssh session on the ubuntu VM as user "vagrant".<br>
 We can continue on the vagrant VM:
 <pre>
-$ cd /var/akvo 
+$ cd /var/akvo # mount point for the shared directory
 $ ./dev-env/2-on-client-load-assets.sh
 $ ./start-dev-server.sh
 </pre>
