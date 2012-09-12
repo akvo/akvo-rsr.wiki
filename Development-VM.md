@@ -16,6 +16,8 @@ $ cd /var/akvo
 $ ./dev-env/2-on-client-load-assets.sh
 $ ./start-dev-server.sh
 </pre>
+RSR should now be reachable on http://akvo.dev and http://akvo.akvoapp.dev. If you didn't configure your host computers DNS then http://33.33.33.15 will also work for non partner sites.<br>
+<br>
 To end session - kill the dev server and:
 <pre>
 $ exit
