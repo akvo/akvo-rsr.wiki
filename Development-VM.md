@@ -1,7 +1,9 @@
 WORK IN PROGRESS (code in the feature/dev-env branch) !!!
 
-> (host)
-$ (dev vm)
+<pre>
+> # on the host computer
+$ # on the dev ubuntu VM
+</pre>
 
 When host is [configured](Development host setup). In the akvo-rsr repo:
 <pre>
