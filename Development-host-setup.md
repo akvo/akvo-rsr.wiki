@@ -80,5 +80,6 @@ Add line to the top of /opt/local/etc/dnsmasq.conf:
 address=/.dev/127.0.0.1
 </pre>
 
-Add 127.0.0.1 as your first DNS server in 
+## DNS setting
+Make sure you to add 127.0.0.1 as your first DNS entry in 
 System preferences - Network - Advanced - DNS 
