@@ -5,7 +5,7 @@ WORK IN PROGRESS (in the feature/dev-env branch)
 > # on the host computer (only tested with Mac OS 10.8)
 $ # on the dev ubuntu VM
 </pre>
-With [configured](Development host setup) host computer - in the akvo-rsr repo:
+With a [configured](Development host setup) host computer - in the akvo-rsr repo:
 <pre>
 > vagrant up # Will download a base box (500MB+)
 > ./dev-env/1-on-host-download-assets.sh # Will download all user images(3.6GB+)
