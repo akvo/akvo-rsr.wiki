@@ -7,8 +7,8 @@ $ # on the dev ubuntu VM
 </pre>
 With [configured](Development host setup) host computer - in the akvo-rsr repo:
 <pre>
-> vagrant up
-> ./dev-env/1-on-host-download-assets.sh # Download of images will take some time
+> vagrant up # Will download a base box (500MB+)
+> ./dev-env/1-on-host-download-assets.sh # Will download all user images(3.6GB+)
 > vagrant ssh
 </pre>
 This will leave in a ssh session on the ubuntu VM as user "vagrant".<br>
