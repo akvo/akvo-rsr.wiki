@@ -1,8 +1,8 @@
-WORK IN PROGRESS (work in the feature/dev-env branch)
+WORK IN PROGRESS (in the feature/dev-env branch)
 
 # Synopsis
 <pre>
-> # on the host computer
+> # on the host computer (only tested with Mac OS 10.8)
 $ # on the dev ubuntu VM
 </pre>
 With [configured](Development host setup) host computer - in the akvo-rsr repo:
