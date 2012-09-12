@@ -36,5 +36,5 @@ At the moment MySQL export/importing is a manual step. It's fairly simple to do 
 ## Overview
 The goal is to have an isolated VM which is easy to manage...
 
-* [Setup your Mac](Development-Mac-host-setup)
-* [Setup the Dev VM](Development-Dev-VM-setup)
+## Base boxes
+[How to create a new base box](Development-VM-base-box)
