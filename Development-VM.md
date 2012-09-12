@@ -32,7 +32,6 @@ To resume the VM
 
 At the moment MySQL export/importing is a manual step. It's fairly simple to do with Sequel pro but a bit hard to automate in a secure way.
 
-------------------------------------------------
 ## Overview
 The goal is to have an isolated VM which is easy to manage...
 
