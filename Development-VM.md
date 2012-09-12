@@ -36,5 +36,7 @@ At the moment MySQL export/importing is a manual step. It's fairly simple to do 
 ## Overview
 The goal is to have an isolated VM which is easy to manage...
 
+http://vagrantup.com/
+
 ## Base boxes
 [How to create a new base box](Development-VM-base-box)
