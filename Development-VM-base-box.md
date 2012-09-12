@@ -1,0 +1,44 @@
+WORK IN PROGRESS
+
+# Intro
+Vagrant provides base boxes for Ubuntu and we use the Precise 64 bit box, with a few small changes. All VM solutions have the notion of having some kind of client software to make the integration between VM and host smother, same for Virtualbox. Since the boxes Vagrant provide have an old version that don't match current Virtualbox we need to update the "Guest additions". Since updating the guest additions are not scriptable and we don't want to have to do a manual step every time we create a new VM. Since we need to create base boxes we also make sure to update & upgrade the software on the box before creating a new.
+
+# Let's create a new basebox.
+Kill the current box:
+<pre>
+$ vagrant destroy
+</pre>
+Start with opening the Vagrantfile (akvo-rsr project root).
+Start by commenting the following lines (might be different name & url)
+<pre>
+config.vm.box = "akvo_rsr_12.04_64_4.18"
+config.vm.box_url = "https://dl.dropbox.com/s/cf4huumpd2tangs/akvo_rsr_12.04_64_4.18.box?dl=1"
+</pre>
+Uncomment the following lines
+<pre>
+# config.vm.box = "precise64"
+# config.vm.box_url = "http://files.vagrantup.com/precise64.box"
+# config.vm.boot_mode = :gui
+</pre>
+Then:
+<pre>
+$ vagrant up
+</pre>
+In the Virtualbox window click the menu item "Install Guest Additions" from the Devices menu. This will mount the fake media with Guest additions on the VM.
+<pre>
+$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get install linux-headers-$(uname -r) build-essential
+$ sudo mount /dev/cdrom /media/cdrom
+$ sudo sh /media/cdrom/VBoxLinuxAdditions.run
+</pre>
+There should be a notice about how X11 fails to install, that is fine. X11 is not installed. You can now exit, reboot and then package a new box:
+<pre>
+$ exit
+> vagrant reload
+> vagrant package
+</pre>
+This creates a package.box file in the current directory.<br>
+
+## Complete the base box
+Update the RSR project to use the new base box by uploading it to Dropbox and update the Vagrantfile. Let's move the package.box file to the Vagrant boxes Dropbox folder (<dropbox root>/6. Development/Akvo Dev/Vagrant boxes/). Rename it as stated in Readme.txt. Let the file upload to Dropbox then grab the download link (not the share page). Change back to use our own base box configs. Then update our configs with the new config.vm.box and config.vm.box_url Vagrantfile settings. Commit and push for everyone to use!
