@@ -15,7 +15,7 @@ This will leave in a ssh session on the ubuntu VM as user "vagrant".<br>
 We can continue on the vagrant VM:
 <pre>
 $ cd /var/akvo # mount point for the shared directory
-$ ./dev-env/2-on-client-load-assets.sh
+$ ./dev-env/2-on-client-setup-vm.sh
 $ ./start-dev-server.sh
 </pre>
 RSR should now be reachable on http://akvo.dev and http://akvo.akvoapp.dev. If you didn't configure your host computers DNS then http://33.33.33.15 will also work for non partner sites.<br>
