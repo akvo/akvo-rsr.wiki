@@ -41,13 +41,21 @@ Password: "vagrant"
 </pre>
 In the Virtualbox window click the menu item "Install Guest Additions" from the Devices menu. This will mount the fake media with Guest additions on the VM.
 <pre>
-$ sudo apt-get update
-$ sudo apt-get upgrade
-$ sudo apt-get install linux-headers-$(uname -r) build-essential
+$ sudo apt-get update && sudo apt-get upgrade
+$ sudo apt-get install linux-headers-$(uname -r) build-essential -y
 $ sudo mount /dev/cdrom /media/cdrom
 $ sudo sh /media/cdrom/VBoxLinuxAdditions.run
 </pre>
-There should be a notice about how X11 fails to install, that is fine. X11 is not installed. You can now exit, reboot and then package a new box:
+The installation script will say that we need to restart and that X11 drivers fails - which is fine since there is no X11 installed.
+<pre>
+$ Building the OpenGL support module ...done.
+$ Doing non-kernel setup of the Guest Additions ...done.
+$ You should restart your guest to make sure the new modules are actually used
+
+$ Installing the Window System drivers ...fail!
+$ (Could not find the X.Org or XFree86 Window System.)
+</pre>
+You can now exit, reboot and then package a new box:
 <pre>
 $ exit
 > vagrant reload
