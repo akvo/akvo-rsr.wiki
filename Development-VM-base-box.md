@@ -33,6 +33,9 @@ end
 Then:
 <pre>
 > vagrant up
+</pre>
+This will prompt you for your admin password to be able to mount an NFS share on your filesystem. At the login screen use:
+<pre>
 precise64 login: "vagrant"
 Password: "vagrant"
 </pre>
