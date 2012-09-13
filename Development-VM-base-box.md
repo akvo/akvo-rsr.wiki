@@ -69,6 +69,6 @@ Let's move the package.box file to the Vagrant boxes Dropbox folder (<dropbox ro
 ## Update Vagrantfile
 When you have the url to the base box on Dropbox it's time to update config.vm.box and config.vm.box_url Vagrantfile settings to match our new box. You should edit the ones that are commented and not the ones used for base box building.
 
-The last thing we want to do is to swap to using our new base box. Do this by commenting the precise64 entries and uncomment your new setting and the puppet provision config at the bottom.
+The last thing we want to do is to swap to using our new base box. Do this by commenting the precise64 entries and uncomment your new settings and the puppet provision config.
 
 Commit and push for everyone to use!
