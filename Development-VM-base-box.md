@@ -28,7 +28,7 @@ config.vm.provision :puppet do |puppet|
     puppet.module_path = "dev-env/puppet/modules"
     # puppet.options = "--verbose --debug"
     puppet.options = "--verbose"
-  end
+end
 </pre>
 Then:
 <pre>
