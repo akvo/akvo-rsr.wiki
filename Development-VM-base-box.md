@@ -14,11 +14,21 @@ Start by commenting the following lines (might be different name & url)
 config.vm.box = "akvo_rsr_12.04_64_4.18"
 config.vm.box_url = "https://dl.dropbox.com/s/cf4huumpd2tangs/akvo_rsr_12.04_64_4.18.box?dl=1"
 </pre>
-Uncomment the following lines
+To setup Vagrant to load a "bare" Ubuntu Precise box uncomment:
 <pre>
 # config.vm.box = "precise64"
 # config.vm.box_url = "http://files.vagrantup.com/precise64.box"
 # config.vm.boot_mode = :gui
+</pre>
+We don't want to provision a base box so comment the puppet configs:
+<pre>
+config.vm.provision :puppet do |puppet|
+    puppet.manifests_path = "dev-env/puppet/manifests"
+    puppet.manifest_file = "dev.pp"
+    puppet.module_path = "dev-env/puppet/modules"
+    # puppet.options = "--verbose --debug"
+    puppet.options = "--verbose"
+  end
 </pre>
 Then:
 <pre>
