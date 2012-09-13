@@ -71,4 +71,10 @@ When you have the url to the base box on Dropbox it's time to update config.vm.b
 
 The last thing we want to do is to swap to using our new base box. Do this by commenting the precise64 entries and uncomment your new settings and the puppet provision config.
 
+You can now destroy the current box to then load the new one
+<pre>
+> vagrant destroy
+> vagrant up
+</pre>
+
 Commit and push for everyone to use!
