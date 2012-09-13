@@ -32,7 +32,9 @@ end
 </pre>
 Then:
 <pre>
-$ vagrant up
+> vagrant up
+precise64 login: "vagrant"
+Password: "vagrant"
 </pre>
 In the Virtualbox window click the menu item "Install Guest Additions" from the Devices menu. This will mount the fake media with Guest additions on the VM.
 <pre>
