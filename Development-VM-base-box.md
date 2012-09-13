@@ -41,7 +41,7 @@ Password: "vagrant"
 </pre>
 In the Virtualbox window click the menu item "Install Guest Additions" from the Devices menu. This will mount the fake media with Guest additions on the VM.
 <pre>
-$ sudo apt-get update && sudo apt-get upgrade
+$ sudo apt-get update && sudo apt-get upgrade -y
 $ sudo apt-get install linux-headers-$(uname -r) build-essential -y
 $ sudo mount /dev/cdrom /media/cdrom
 $ sudo sh /media/cdrom/VBoxLinuxAdditions.run
@@ -61,7 +61,14 @@ $ exit
 > vagrant reload
 > vagrant package
 </pre>
-This creates a package.box file in the current directory.<br>
+This creates a new package.box file in the current directory. This file "is" the base box.<br>
 
-## Complete the base box
-Update the RSR project to use the new base box by uploading it to Dropbox and update the Vagrantfile. Let's move the package.box file to the Vagrant boxes Dropbox folder (<dropbox root>/6. Development/Akvo Dev/Vagrant boxes/). Rename it as stated in Readme.txt. Let the file upload to Dropbox then grab the download link (not the share page). Change back to use our own base box configs. Then update our configs with the new config.vm.box and config.vm.box_url Vagrantfile settings. Commit and push for everyone to use!
+## Add box to Dropbox for sharing
+Let's move the package.box file to the Vagrant boxes Dropbox folder (<dropbox root>/6. Development/Akvo Dev/Vagrant boxes/). Rename it as stated in Readme.txt. Let the file upload to Dropbox then grab the download link (not the share page).
+
+## Update Vagrantfile
+When you have the url to the base box on Dropbox it's time to update config.vm.box and config.vm.box_url Vagrantfile settings to match our new box. You should edit the ones that are commented and not the ones used for base box building.
+
+The last thing we want to do is to swap to using our new base box. Do this by commenting the precise64 entries and uncomment your new setting and the puppet provision config at the bottom.
+
+Commit and push for everyone to use!
