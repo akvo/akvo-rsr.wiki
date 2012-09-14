@@ -25,6 +25,7 @@ RSR should now be reachable on http://akvo.dev and http://akvo.akvoapp.dev. If y
 <br>
 To end session - kill the dev server and:
 <pre>
+$ deactivate # optional - but will drop out from the virtualenv, 
 $ exit
 > vagrant suspend
 </pre>
