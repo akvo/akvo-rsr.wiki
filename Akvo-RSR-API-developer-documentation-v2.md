@@ -1,5 +1,4 @@
 
-
 # RSR API
 
 Akvo RSR provides an API into its data. Currently it's a read-only, RESTish API. The data is accessed in what we call **resources**, where a resource roughly corresponds to a table in the database.
@@ -272,7 +271,7 @@ The fields with a value of **1** can be filtered using search strings relevant t
 
 Filtering can be applied using fields other than those of the resource returned. This works when the requested resource has a foreign key field to the resource filtered on. It works across multiple relations. The Akvo RSR data models that are published through the API as resources are organised like this:
 
-<img src="https://docs.google.com/drawings/pub?id=1Plg2YptcCkArpkISWxxySoJ-C8LEVIU-qsEDcLnIino&amp;w=570&amp;h=369">
+<img src="https://docs.google.com/drawings/pub?id=1Plg2YptcCkArpkISWxxySoJ-C8LEVIU-qsEDcLnIino&amp;w=920&amp;h=596">
 
 As shown in the graph the **Project** model is central to the data structure of Akvo RSR. With the help of the graph and the schema filtering on related resources can be set up.
 
