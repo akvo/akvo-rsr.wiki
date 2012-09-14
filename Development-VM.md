@@ -9,7 +9,7 @@ With a [configured](Development host setup) host computer - in the akvo-rsr repo
 <pre>
 > vagrant up # Will download a base box (500MB+)
 > ./dev-env/1-on-host-download-assets.sh # Will download all user images(3.6GB+)
-> ./dev-env/2-on-host-load-db.sh # Will dump db from test and restore it on the Vagrant box
+> ./dev-env/2-on-host-load-db.sh # Needs to be created from the template, will use the database on test
 > vagrant ssh
 </pre>
 This will leave in a ssh session on the ubuntu VM as user "vagrant".<br>
