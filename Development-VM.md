@@ -9,13 +9,16 @@ With a [configured](Development host setup) host computer - in the akvo-rsr repo
 <pre>
 > vagrant up # Will download a base box (500MB+)
 > ./dev-env/1-on-host-download-assets.sh # Will download all user images(3.6GB+)
+> ./dev-env/2-on-host-load-db.sh # Will dump db from test and restore it on the Vagrant box
 > vagrant ssh
 </pre>
 This will leave in a ssh session on the ubuntu VM as user "vagrant".<br>
 We can continue on the vagrant VM:
 <pre>
 $ cd /var/akvo # mount point for the shared directory
-$ ./dev-env/2-on-client-setup-vm.sh
+$ ./dev-env/3-on-client-copy-assets.sh # Copy from host owned to vagrant box owned directory
+$ ./dev-env/4-on-client-build-venv.sh # Builds a virtualenv
+$ ./venv/bin/activate # activate the new virtualenv
 $ ./start-dev-server.sh
 </pre>
 RSR should now be reachable on http://akvo.dev and http://akvo.akvoapp.dev. If you didn't configure your host computers DNS then http://33.33.33.15 will also work for non partner sites.<br>
