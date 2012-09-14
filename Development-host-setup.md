@@ -60,7 +60,7 @@ We will setup a default static virtualhost to handle localhost and static.dev on
 
 ### Start nginx
 <pre>
-> lauchctl load -w /Library/LauchDaemon/nginx...
+> lauchctl load -w /Library/LaunchDaemons/nginx.plist
 </pre>
 
 ## /etc/hosts
