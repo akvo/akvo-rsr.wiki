@@ -4,9 +4,6 @@ WORK IN PROGRESS
 There is two things we need to make sure. The first is that Vagrant is installed and ready for use. Secondly is to make sure dev urls such as akvo.dev and akvo.akvoapp.dev resolves to the dev VM. This to be able to work with partner sites.<br>
 <br>
 We will use the de facto Mac package maanger Homebrew. There is installation instructions on https://github.com/mxcl/homebrew/wiki/installation. Homebrew needs Xcode and the Command Line Tools, you’ll need to enable them under Preferences > Downloads in Xcode.
-<pre>
-> # Mac prompt
-</pre>
 
 ## Vagrant
 Vagrant provides an easy way to handle Virtualbox VM's from your host machine. To run Vagrant on your Mac we need to install Virtualbox, RVM, Vagrant
