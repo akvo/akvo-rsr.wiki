@@ -5,12 +5,12 @@ There is two things we need to make sure. The first is that Vagrant is installed
 <br>
 We will use the de facto Mac package maanger Homebrew. There is installation instructions on https://github.com/mxcl/homebrew/wiki/installation. Homebrew needs Xcode and the Command Line Tools, you’ll need to enable them under Preferences > Downloads in Xcode.
 
-## Vagrant
-Vagrant provides an easy way to handle Virtualbox VM's from your host machine. To run Vagrant on your Mac we need to install Virtualbox, RVM, Vagrant
+## Vagrant 4.1
+Vagrant provides an easy way to handle Virtualbox VM's from your host machine. To run Vagrant on your Mac we need to install Virtualbox, RVM, Vagrant. At the moment 4.2 is not supported and we need to use 4.1.22 available at https://www.virtualbox.org/wiki/Download_Old_Builds_4_1
 
 ### Virtualbox
-Download and install Virtualbox with the installer from
-https://www.virtualbox.org/wiki/Downloads (4.1.18 at this time)
+Download and install Virtualbox 4.1.* with the installer from
+https://www.virtualbox.org/wiki/Download_Old_Builds_4_1 (4.1.22 at this time)
 
 ### RVM
 RVM is the Ruby Version Manager. We need to install RVM since the default OS X ruby is locked and you don't have the permissions to install Ruby gems which Vagrant needs. If you are interested https://rvm.io/rvm/install/, otherwise just hit the oneliner and do the config:
@@ -27,6 +27,7 @@ source /etc/profile
 Download the Vagrant installer from http://downloads.vagrantup.com/ and run it. By default Vagrant stores it's data in ~/vagrant.d/boxes and the Virtualbox VMs in ~/VirtualBox VMs/.
 
 ## Nginx
+We will use Nginx to route different .dev urls to different ips. If we only want to do RSR work then one can skip Nginx and just route all .dev urls to the RSR ip (33.33.33.15) instead of localhost.
 Install & setup Nginx on your local Mac to proxy to the correct port (VM). We will use Homebrew but will need to alter the default start config to be able to run on port 80. We will follow the guide on http://leonid.shevtsov.me/en/how-to-install-nginx-over-pow-in-os-x
 
 ### Install Nginx
