@@ -15,7 +15,7 @@ $ # on the Virtualbox Ubuntu VM
 </pre>
 With a [configured](Development host setup) host computer:
 <pre>
-> cd <where you want to have your RSR project>
+> cd (where you want to have your RSR project)
 > git clone git@github.com:akvo/akvo-rsr.git
 > git checkout -b feature/dev-env origin/feature/dev-env
 > vagrant up # Will download a base box (500MB+)
