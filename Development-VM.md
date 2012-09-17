@@ -1,21 +1,14 @@
 WORK IN PROGRESS (in the feature/dev-env branch)
 
-## Drivers
-* To prevent bugs form local(Mac, Sqlite) and production(Ubuntu, Mysql)
-* Enable quick prototyping and remove the fear of destroying the local environment
-* It's way to complicated to get started with RSR development
+## We want to 
+* be able to develop in a production-like environment (Ubuntu, Mysql, ...)
+* be able to protoype/test ideas and the ability to go back to a prior state
+* make it easier to get up and started with RSR development
 
-## Solution 
-* Use a virtual machine (VM), we will use [Virtualbox](vagrantup.com) (free) and the help application Vagrant
-*
+## Virtual machines to the rescue 
+We will use [Virtualbox](https://www.virtualbox.org/) (free) and the help application [Vagrant](http://vagrantup.com)
 
-* To be able to develop in a production-like environment (Ubuntu, Mysql, ...)
-* To be able to protoype/test ideas and the ability to go back to a prior state
-* To make it easier to get up and started with RSR development.
-
-## What
-
-## 
+# Get started 
 <pre>
 > # on the host computer (only tested with Mac OS 10.8)
 $ # on the Virtualbox Ubuntu VM
