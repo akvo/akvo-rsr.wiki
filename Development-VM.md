@@ -1,12 +1,30 @@
 WORK IN PROGRESS (in the feature/dev-env branch)
 
-# Synopsis
+## Drivers
+* To prevent bugs form local(Mac, Sqlite) and production(Ubuntu, Mysql)
+* Enable quick prototyping and remove the fear of destroying the local environment
+* It's way to complicated to get started with RSR development
+
+## Solution 
+* Use a virtual machine (VM), we will use [Virtualbox](vagrantup.com) (free) and the help application Vagrant
+*
+
+* To be able to develop in a production-like environment (Ubuntu, Mysql, ...)
+* To be able to protoype/test ideas and the ability to go back to a prior state
+* To make it easier to get up and started with RSR development.
+
+## What
+
+## 
 <pre>
 > # on the host computer (only tested with Mac OS 10.8)
 $ # on the Virtualbox Ubuntu VM
 </pre>
-With a [configured](Development host setup) host computer - in the akvo-rsr repo:
+With a [configured](Development host setup) host computer:
 <pre>
+> cd <where you want to have your RSR project>
+> git clone git@github.com:akvo/akvo-rsr.git
+> git checkout -b feature/dev-env origin/feature/dev-env
 > vagrant up # Will download a base box (500MB+)
 > ./dev-env/1-on-host-download-assets.sh # Will download all user images(3.6GB+)
 > ./dev-env/2-on-host-load-db.sh # Needs to be created from the template, will use the database on test
@@ -34,10 +52,6 @@ To resume the VM
 > vagrant resume
 </pre>
 
-At the moment MySQL export/importing is a manual step. It's fairly simple to do with Sequel pro but a bit hard to automate in a secure way.
-
-## Overview
-The goal is to have an isolated VM which is easy to manage...
 
 http://vagrantup.com/
 
