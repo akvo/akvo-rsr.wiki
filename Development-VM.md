@@ -35,7 +35,7 @@ $ ./dev-env/4-on-client-build-venv.sh # Build a virtualenv
 $ ./venv/bin/activate # Activate the new virtualenv
 $ ./start-dev-server.sh
 </pre>
-RSR should now be reachable on http://akvo.dev and http://akvo.akvoapp.dev. If you didn't configure your host computers DNS then http://33.33.33.15 will also work for non partner sites.<br>
+RSR should now be reachable on http://akvo.dev and http://akvo.akvoapp.dev. If you skipped to configure DNS on the host computer then http://33.33.33.15 will also work for non partner sites. On the VM Nginx is setup to handle port 80 and the Django dev server is running on port 1337<br>
 <br>
 To end session - kill the dev server and:
 <pre>
