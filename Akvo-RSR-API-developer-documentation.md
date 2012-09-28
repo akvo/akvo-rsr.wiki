@@ -21,7 +21,7 @@ When using the Akvo RSR API, please respect our API Code of Conduct: http://www.
 <a id="introduction-example-resource"></a>
 ## Introduction: example resource
 
-The API lives under `http://www.akvo.org/api/v1/`
+The API lives under `http://www.akvo.org/api/v1/?format=(json|xml)`
 
 For instance to get a list of project locations you request http://www.akvo.org/api/v1/project_location/?format=json
 
