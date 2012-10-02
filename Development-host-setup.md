@@ -3,14 +3,15 @@ WORK IN PROGRESS
 # Mac configuration
 There is two things we need to make sure. The first is that Vagrant is installed and ready for use. Secondly is to make sure dev urls such as akvo.dev and akvo.akvoapp.dev resolves to the dev VM. This to be able to work with partner sites.<br>
 <br>
-We will use the de facto Mac package maanger Homebrew. There is installation instructions on https://github.com/mxcl/homebrew/wiki/installation. Homebrew needs Xcode and the Command Line Tools, you’ll need to enable them under Preferences > Downloads in Xcode.
+We will use the de facto Mac package manager Homebrew. There is installation instructions on https://github.com/mxcl/homebrew/wiki/installation. Homebrew needs Xcode and the Command Line Tools, you’ll need to enable them under Preferences > Downloads in Xcode.
 
 ## Vagrant 4.1
 Vagrant provides an easy way to handle Virtualbox VM's from your host machine. To run Vagrant on your Mac we need to install Virtualbox, RVM, Vagrant. At the moment 4.2 is not supported and we need to use 4.1.22 available at https://www.virtualbox.org/wiki/Download_Old_Builds_4_1
 
 ### Virtualbox
-Download and install Virtualbox 4.1.* with the installer from
-https://www.virtualbox.org/wiki/Download_Old_Builds_4_1 (4.1.22 at this time)
+~~Download and install Virtualbox 4.1.* with the installer from
+https://www.virtualbox.org/wiki/Download_Old_Builds_4_1 (4.1.22 at this time)~~
+Since latest OS X Mountain Lion update breaks Virtualbox you need to get the hotfix, available at https://www.virtualbox.org/ticket/10965#comment:21. If you are running an older version of OS X the 4.1.22 available at https://www.virtualbox.org/wiki/Download_Old_Builds_4_1 works fine.
 
 ### RVM
 RVM is the Ruby Version Manager. We need to install RVM since the default OS X ruby is locked and you don't have the permissions to install Ruby gems which Vagrant needs. If you are interested https://rvm.io/rvm/install/, otherwise just hit the oneliner and do the config:
