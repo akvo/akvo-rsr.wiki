@@ -254,58 +254,58 @@ Indicator Requirements:
 Subset of IATI Sector/Category List
 -----------------------------------
 
-111		Education
-11110	Education policy and administrative management
-11120	Educational training
-11130	Teacher training
-112		Basic education
-11230	Basic life skills 
-113		Secondary education
-11330	Vocational education
-121		Health
-12110	Health policy and administrative management
-12191	Medical services
-122		Basic health
-12230	Health infrastructure
-12261	Health education
-12281	Health personal development
-130		Population policies and reproductive health
-13040	HIV/Aids
-140		Water and Sanitation
-14010	Water resources and administrative management
-14020	Water supply and sanitation (large systems)
-14030	Basic drinking water supply and sanitation
-14081	Training in water supply and sanitation
-151		Government and civil society
-15110	Economic and development policy/planning
-15150	Strengthening civil society
-15162	Human rights
-152		Conflict prevention and resolution, peace and security
-15220	Civilian peace-building
-15261	Prevention and demobilization of child soldiers
-160		Social infrastructure and services 
-16010	Social/welfare services
-220		Communication
-22010	Communcations policy and administrative management
-22030	Radio and/or television
-22040	ICT
-240		Banking and financial services
-24040	Micro-credit
-24081	Education and training in banking/financial management
-250		Business and other services
-25010	Business support services and institutions
-311		Agriculture
-31120	Agricultural development
-31165	Agricultural alternative development
-31181	Agricultural education/training
-321		Industry
-32130	Small and medium sized enterprises development
-410		Environmental protection
-41040	Site preservation
-430		Unspecified sector
-43040	Rural development
-720		Emergency response
-12220	Basic health care/Nursery
+- 31165 - Agricultural alternative development
+- 31120 - Agricultural development
+- 31181 - Agricultural education/training
+- 14030 - Basic drinking water supply and sanitation
+- 12220 - Basic health care/Nursery
+- 11230 - Basic life skills 
+- 25010 - Business support services and institutions
+- 15220 - Civilian peace-building
+- 22010 - Communcations policy and administrative management
+- 15110 - Economic and development policy/planning
+- 24081 - Education and training in banking/financial management
+- 11110 - Education policy and administrative management
+- 11120 - Educational training
+- 12261 - Health education
+- 12230 - Health infrastructure
+- 12281 - Health personal development
+- 12110 - Health policy and administrative management
+- 13040 - HIV/Aids
+- 15162 - Human rights
+- 22040 - ICT
+- 12191 - Medical services
+- 24040 - Micro-credit
+- 15261 - Prevention and demobilization of child soldiers
+- 22030 - Radio and/or television
+- 43040 - Rural development
+- 41040 - Site preservation
+- 32130 - Small and medium sized enterprises development
+- 16010 - Social/welfare services
+- 15150 - Strengthening civil society
+- 11130 - Teacher training
+- 14081 - Training in water supply and sanitation
+- 11330 - Vocational education
+- 14010 - Water resources and administrative management
+- 14020 - Water supply and sanitation (large systems)
+- 111 - Education
+- 112 - Basic education
+- 113 - Secondary education
+- 121 - Health
+- 122 - Basic health
+- 130 - Population policies and reproductive health
+- 140 - Water and Sanitation
+- 151 - Government and civil society
+- 152 - Conflict prevention and resolution, peace and security
+- 160 - Social infrastructure and services 
+- 220 - Communication
+- 240 - Banking and financial services
+- 250 - Business and other services
+- 311 - Agriculture
+- 321 - Industry
+- 410 - Environmental protection
+- 430 - Unspecified sector
+- 720 - Emergency response
 
 
 CURRENT PROCESS
