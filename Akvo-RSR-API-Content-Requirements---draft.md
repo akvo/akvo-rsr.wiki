@@ -127,7 +127,7 @@ Partnership Requirements:
 		- Foundation
 		- Private Sector
 		- Academic, Training & Research
-* Partner Type*
+* Partner Role*
 	- Field Partner
 	- Funding Partner
 	- Sponsor Partner
