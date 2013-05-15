@@ -5,7 +5,7 @@ To ensure that the content is suitable to create projects with, the data should 
 ### [Goals](https://github.com/akvo/akvo-rsr/wiki/_preview#goals)
 ### [Locations](https://github.com/akvo/akvo-rsr/wiki/_preview#locations)
 ### [Budgets](https://github.com/akvo/akvo-rsr/wiki/_preview#budgets)
-### [Organisations](https://github.com/akvo/akvo-rsr/wiki/_preview#organisations)
+### [[Organisations]]
 ### [Images](https://github.com/akvo/akvo-rsr/wiki/_preview#images)
 ### [Indicators, Categories & Focus Areas](https://github.com/akvo/akvo-rsr/wiki/_preview#indicators-categories--focus-areas)
 
