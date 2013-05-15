@@ -212,6 +212,7 @@ Each Indicator must be given its own category from the IATI Sector list (http://
 
 Indicator Requirements:
 * Indicator Amount (int)*
+- Custom Label (80)
 * Indicator Effect*
 	- Affected
 	- Created
