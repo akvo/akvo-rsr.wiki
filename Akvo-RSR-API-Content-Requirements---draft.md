@@ -94,7 +94,7 @@ Budget Item Requirements:
 	- Other 2
 	- Other 3
 - If Other 1/2/3:
-	- Label (20)
+	- Extra Label (20)
 * Amount (€/$)*
 
 
