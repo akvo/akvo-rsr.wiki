@@ -36,8 +36,8 @@ Core Content Requirements:
 - Current Status (600)
 - Project Plan (∞)
 * Sustainability (∞)*
-- Photo Caption (50)
 * Overview of Goals (600)*
+- Photo Caption (50)
 - Admin Notes (∞)
 
 
