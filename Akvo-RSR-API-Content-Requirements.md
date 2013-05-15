@@ -1,13 +1,13 @@
 We have developed a Write API to be able to create information within Akvo RSR through file submission.
 To ensure that the content is suitable to create projects with, the data should conform the to the requirements on this page.
 
-### [Project Content](https://github.com/akvo/akvo-rsr/wiki/_preview#project-content)
-### [Goals](https://github.com/akvo/akvo-rsr/wiki/_preview#goals)
-### [Locations](https://github.com/akvo/akvo-rsr/wiki/_preview#locations)
-### [Budgets](https://github.com/akvo/akvo-rsr/wiki/_preview#budgets)
-### [[Organisations]]
-### [Images](https://github.com/akvo/akvo-rsr/wiki/_preview#images)
-### [Indicators, Categories & Focus Areas](https://github.com/akvo/akvo-rsr/wiki/_preview#indicators-categories--focus-areas)
+### [Project Content](https://github.com/akvo/akvo-rsr/wiki/Akvo-RSR-API-Content-Requirements#project-content-1)
+### [Goals](https://github.com/akvo/akvo-rsr/wiki/Akvo-RSR-API-Content-Requirements#goals-1)
+### [Locations](https://github.com/akvo/akvo-rsr/wiki/Akvo-RSR-API-Content-Requirements#locations-1)
+### [Budgets](https://github.com/akvo/akvo-rsr/wiki/Akvo-RSR-API-Content-Requirements#budgets-1)
+### [Organisations](https://github.com/akvo/akvo-rsr/wiki/Akvo-RSR-API-Content-Requirements#organisations-1)
+### [Images](https://github.com/akvo/akvo-rsr/wiki/Akvo-RSR-API-Content-Requirements#images-1)
+### [Indicators, Categories & Focus Areas](https://github.com/akvo/akvo-rsr/wiki/Akvo-RSR-API-Content-Requirements#indicators-categories--focus-areas-1)
 
 Project Content
 ===============
