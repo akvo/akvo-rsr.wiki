@@ -38,6 +38,7 @@ Core Content Requirements:
 * Sustainability (∞)*
 * Overview of Goals (600)*
 - Photo Caption (50)
+- Currency (€/$)
 - Admin Notes (∞)
 
 
