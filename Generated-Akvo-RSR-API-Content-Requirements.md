@@ -43,9 +43,9 @@ This is just a rough proof of concept and there's stuff missing. For example man
 * Maximum number of characters: 3
 * Allowed values:
         
-    * "USD" (value for label"$")
+    * "USD" (value for label "$")
     
-    * "EUR" (value for label"€")
+    * "EUR" (value for label "€")
     
 
 ### current_image
@@ -105,13 +105,13 @@ This is just a rough proof of concept and there's stuff missing. For example man
 * Maximum number of characters: 2
 * Allowed values:
         
-    * "de" (value for label"German")
+    * "de" (value for label "German")
     
-    * "en" (value for label"English")
+    * "en" (value for label "English")
     
-    * "nl" (value for label"Dutch")
+    * "nl" (value for label "Dutch")
     
-    * "ru" (value for label"Russki")
+    * "ru" (value for label "Russki")
     
 
 ### links
@@ -172,17 +172,17 @@ This is just a rough proof of concept and there's stuff missing. For example man
 * Maximum number of characters: 1
 * Allowed values:
         
-    * "N" (value for label"None")
+    * "N" (value for label "None")
     
-    * "H" (value for label"Needs funding")
+    * "H" (value for label "Needs funding")
     
-    * "A" (value for label"Active")
+    * "A" (value for label "Active")
     
-    * "C" (value for label"Complete")
+    * "C" (value for label "Complete")
     
-    * "L" (value for label"Cancelled")
+    * "L" (value for label "Cancelled")
     
-    * "R" (value for label"Archived")
+    * "R" (value for label "Archived")
     
 
 ### subtitle
@@ -199,3 +199,4 @@ This is just a rough proof of concept and there's stuff missing. For example man
 * Help text:  A short descriptive title for your project (45 characters). 
 * Field type: string
 * Maximum number of characters: 45
+
