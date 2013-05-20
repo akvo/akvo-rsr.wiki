@@ -8,195 +8,221 @@ This is just a rough proof of concept and there's stuff missing. For example man
 
 ## Project
 
-### absolute_url
-* Help text: Unicode string data. Ex: "Hello World"
-* Field type: string
-
-### background
-* Help text:  Relevant background information, including geographic, political,
-                environmental, social and/or cultural issues (1000 characters). 
-* Field type: string
-* Maximum number of characters: 1000
-
-### benchmarks
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### budget
-* Help text: Fixed precision numeric data. Ex: 26.73
-* Field type: decimal
-
-### budget_items
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### categories
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### currency
-* Help text: Unicode string data. Ex: "Hello World"
-* Field type: string
-* Maximum number of characters: 3
-* Allowed values:
-        
-    * "USD" (value for label "$")
-    
-    * "EUR" (value for label "€")
-    
-
-### current_image
-* Help text:  The project image looks best in landscape format (4:3 width:height ratio),
-                and should be less than 3.5 mb in size. 
-* Field type: string
-* Maximum number of characters: 100
-
-### current_image_caption
-* Help text:  Enter a caption for your project picture (50 characters). 
-* Field type: string
-* Maximum number of characters: 50
-
-### current_status
-* Help text:  Description of current phase of project. (600 characters). 
-* Field type: string
-* Maximum number of characters: 600
-
-### date_complete
-* Help text:  A date and time as a string. Ex: "2010-11-10T03:07:43" 
-* Field type: datetime
-
-### date_request_posted
-* Help text:  A date and time as a string. Ex: "2010-11-10T03:07:43" 
-* Field type: datetime
-
-### funds
-* Help text: Fixed precision numeric data. Ex: 26.73
-* Field type: decimal
-
-### funds_needed
-* Help text: Fixed precision numeric data. Ex: 26.73
-* Field type: decimal
-
-### goals
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### goals_overview
-* Help text:  Describe what the project hopes to accomplish (600 characters). 
-* Field type: string
-* Maximum number of characters: 600
-
-### id
-* Help text: Integer data. Ex: 2673
-* Field type: integer
-
-### invoices
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### language
-* Help text: The main language of the project
-* Field type: string
-* Maximum number of characters: 2
-* Allowed values:
-        
-    * "de" (value for label "German")
-    
-    * "en" (value for label "English")
-    
-    * "nl" (value for label "Dutch")
-    
-    * "ru" (value for label "Russki")
-    
-
-### links
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### locations
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### notes
-* Help text: (Unlimited number of characters).
-* Field type: string
-
-### partnerships
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### primary_location
-* Help text:  A single related resource. Can be either a URI or set of nested resource
-                data. 
-* Field type: related
-
-### project_comments
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### project_plan
-* Help text:  Detailed information about the project and plans for implementing: the what,
-                how, who and when. (unlimited). 
-* Field type: string
-
-### project_plan_summary
-* Help text: Briefly summarize the project (400 characters).
-* Field type: string
-* Maximum number of characters: 400
-
 ### project_rating
-* Help text: Integer data. Ex: 2673
 * Field type: integer
-
-### project_updates
-* Help text:  Many related resources. Can be either a list of URIs or list of individually
-                nested resource data. 
-* Field type: related
-
-### resource_uri
-* Help text: Unicode string data. Ex: "Hello World"
-* Field type: string
-
-### status
-* Help text: Current project state.
-* Field type: string
-* Maximum number of characters: 1
-* Allowed values:
-        
-    * "N" (value for label "None")
-    
-    * "H" (value for label "Needs funding")
-    
-    * "A" (value for label "Active")
-    
-    * "C" (value for label "Complete")
-    
-    * "L" (value for label "Cancelled")
-    
-    * "R" (value for label "Archived")
-    
+* This field is required
+* Help text: Integer data. Ex: 2673
+* Default value: 0
 
 ### subtitle
-* Help text:  A subtitle with more information on the project (75 characters). 
 * Field type: string
+* This field is required
+* Help text:  A subtitle with more information on the project (75 characters). 
 * Maximum number of characters: 75
 
-### sustainability
-* Help text:  Describe plans for sustaining/maintaining results after implementation is
-                complete (unlimited). 
+### links
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### invoices
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### date_complete
+* Field type: datetimeTrue
+* Help text:  A date and time as a string. Ex: "2010-11-10T03:07:43" 
+
+### locations
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### project_comments
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### currency
 * Field type: string
+* This field is required
+* Help text: Unicode string data. Ex: "Hello World"
+* Maximum number of characters: 3
+* Allowed values:
+    * "USD" (value for label "$")
+    * "EUR" (value for label "€")
+* Default value: EUR
+
+### id
+* Field type: integer
+* This field is required
+* Help text: Integer data. Ex: 2673
+* Default value: 
 
 ### title
-* Help text:  A short descriptive title for your project (45 characters). 
 * Field type: string
+* This field is required
+* Help text:  A short descriptive title for your project (45 characters). 
 * Maximum number of characters: 45
+
+### project_updates
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### categories
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### status
+* Field type: string
+* This field is required
+* Help text: Current project state.
+* Maximum number of characters: 1
+* Allowed values:
+    * "N" (value for label "None")
+    * "H" (value for label "Needs funding")
+    * "A" (value for label "Active")
+    * "C" (value for label "Complete")
+    * "L" (value for label "Cancelled")
+    * "R" (value for label "Archived")
+* Default value: N
+
+### funds
+* Field type: decimalTrue
+* Help text: Fixed precision numeric data. Ex: 26.73
+* Default value: 0
+
+### project_plan_summary
+* Field type: string
+* This field is required
+* Help text: Briefly summarize the project (400 characters).
+* Maximum number of characters: 400
+* Default value: 
+
+### date_request_posted
+* Field type: datetime
+* This field is required
+* Help text:  A date and time as a string. Ex: "2010-11-10T03:07:43" 
+* Default value: 2013-05-20
+
+### sustainability
+* Field type: string
+* This field is required
+* Help text:  Describe plans for sustaining/maintaining results after implementation is
+                complete (unlimited). 
+* Default value: 
+
+### goals
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### background
+* Field type: string
+* Help text:  Relevant background information, including geographic, political,
+                environmental, social and/or cultural issues (1000 characters). 
+* Maximum number of characters: 1000
+* Default value: 
+
+### current_image_caption
+* Field type: string
+* Help text:  Enter a caption for your project picture (50 characters). 
+* Maximum number of characters: 50
+* Default value: 
+
+### current_image
+* Field type: string
+* Help text:  The project image looks best in landscape format (4:3 width:height ratio),
+                and should be less than 3.5 mb in size. 
+* Maximum number of characters: 100
+* Default value: 
+
+### budget_items
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### language
+* Field type: string
+* This field is required
+* Help text: The main language of the project
+* Maximum number of characters: 2
+* Allowed values:
+    * "de" (value for label "German")
+    * "en" (value for label "English")
+    * "nl" (value for label "Dutch")
+    * "ru" (value for label "Russki")
+* Default value: en
+
+### absolute_url
+* Field type: string
+* This field is required
+* Help text: Unicode string data. Ex: "Hello World"
+
+### notes
+* Field type: string
+* Help text: (Unlimited number of characters).
+* Default value: 
+
+### project_plan
+* Field type: string
+* Help text:  Detailed information about the project and plans for implementing: the what,
+                how, who and when. (unlimited). 
+* Default value: 
+
+### funds_needed
+* Field type: decimalTrue
+* Help text: Fixed precision numeric data. Ex: 26.73
+* Default value: 0
+
+### budget
+* Field type: decimalTrue
+* Help text: Fixed precision numeric data. Ex: 26.73
+* Default value: 0
+
+### current_status
+* Field type: string
+* Help text:  Description of current phase of project. (600 characters). 
+* Maximum number of characters: 600
+* Default value: 
+
+### benchmarks
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. 
+
+### goals_overview
+* Field type: string
+* This field is required
+* Help text:  Describe what the project hopes to accomplish (600 characters). 
+* Maximum number of characters: 600
+* Default value: 
+
+### resource_uri
+* Field type: string
+* This field is required
+* Help text: Unicode string data. Ex: "Hello World"
+
+### primary_location
+* Field type: relatedTrue
+* Help text:  A single related resource. Can be either a URI or set of nested resource
+                data. 
+
+### partnerships
+* Field type: related
+* This field is required
+* Help text:  Many related resources. Can be either a list of URIs or list of individually
+                nested resource data. application/json20get
 
