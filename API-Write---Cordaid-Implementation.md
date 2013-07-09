@@ -55,10 +55,11 @@ Project Description Fields
 There are many project description fields within RSR that are not part of IATI.
 These can be used by using the akvo:type= for IATI Description fields.
 The type should be from the following:
+```text
 Code    Name            Description
 1       General         Long description of the activity with no particular structure
 2       Objectives      Objectives for the activity, for example from a logical framework
-3       Target Groups   Statement of groups targeted to benefit from the activity
+3       Target Groups   Statement of groups targeted to benefit from the activity 
 Akvo extensions:
 4       Subtitle        A subtitle with more information on the project
 5       Summary         A brief summary of the project
@@ -67,7 +68,7 @@ Akvo extensions:
 8       Goal Overview   Describe what the project hopes to accomplish
 9       Current status  Description of current phase of project
 10      Sustainability  Plans for sustaining/maintaining results after implementation is complete
-
+```
 Locations
 ---
 Every Location should include at least the following attributes:
@@ -119,6 +120,7 @@ If a field partner is selected then the following additional roles may be furthe
 Organisation Types
 ---
 We support the IATI Organisation Type Codes:
+```text
 Code    Name
 10      Government
 15      Other Public Sector
@@ -130,7 +132,7 @@ Code    Name
 60      Foundation
 70      Private Sector
 80      Academic, Training and Research
-
+```
 
 Still to be confirmed
 ---------------------
