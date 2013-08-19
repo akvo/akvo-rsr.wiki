@@ -3,7 +3,6 @@ The majority of the information about Akvo RSR is split over a few of places at 
 ### Architecture and design documents:
 * [Introducing Akvo Really Simple Reporting](http://www.akvo.org/web/akvo-rsr) is a short description of what Akvo RSR is and how it is used on Akvo.org.
 * [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
-* [The Akvo Labs pages](http://www.akvo.org/labs)
 * [New Akvo Labs on GitHub](wiki/Labs)
 
 ### Support documentation:
