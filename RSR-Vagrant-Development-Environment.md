@@ -1,5 +1,4 @@
-
-## System setup
+### System setup
 
 If you have never used Vagrant or the RSR Vagrant development environment, follow these steps first.
 
@@ -12,7 +11,7 @@ If you have never used Vagrant or the RSR Vagrant development environment, follo
    
 2. Ensure you have Oracle VirtualBox installed. If not, you can get it here: https://www.virtualbox.org/wiki/Downloads
 
-## First Start Up
+### First Start Up
 
 The first time you use the RSR environment:
 
@@ -21,14 +20,14 @@ The first time you use the RSR environment:
 2. Go into the vagrant directory and start the Vagrant box: `cd vagrant` then `vagrant up`. The first time will take a long time, as it will install all of the required system packages and configure them (eg, nginx) and then install all of the required python packages into an RSR virtualenv.
 3. Try out https://rsr.localdev.akvo.org/
 
-## Using the environment
+### Using the environment
 
 * When you are done developing, run `vagrant halt` to shut down the virtual machine, or it'll just sit there consuming system resources.
 * Run `vagrant ssh` to ssh into the virtual machine. You will then be logged in as the `vagrant` user, who can use sudo without a password.
 * The RSR application information is in `/var/akvo/rsr/`
 * The `akvo-rsr` repository from your local machine is synced to the virtual machine, and the RSR application will restart when you make code changes.
 
-## Useful scripts
+### Useful scripts
 
 There are a variety of useful scripts in `scripts/devehelpers`:
 
