@@ -1,4 +1,3 @@
-# RSR Vagrant Development Environment 
 
 ## System setup
 
