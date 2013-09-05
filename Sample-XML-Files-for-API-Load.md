@@ -114,6 +114,14 @@ This page is to provide you with a basic file template that can be used to popul
 -->
 <participating-org role="Funding" ref="NL-KVK-1234567" type="21" akvo:internal-org-ref="FUND1">Funding Partner</participating-org>
 <participating-org role="Implementing" ref="NL-KVK-7654321" type="23" akvo:internal-org-ref="FIELD1">Field Partner</participating-org>
+<transaction>
+<transaction-type code="IF">Incoming Funds</transaction-type>
+<provider-org ref="NL-KVK-1234567">Funding Partner</provider-org>
+<value>205</value>
+</transaction>
+<!--
+Transactions included here refer to displaying the Funding information for a project/activity. Additional Transactions can be used for other IATI Purposes, that may not be displayed in Akvo RSR.
+-->
 <result type="2">
 <indicator measure="1" akvo:subject="People" akvo:effect="Trained" akvo:category="12261">
 <title>People trained in Health Education</title>
