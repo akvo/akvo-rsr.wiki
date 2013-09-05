@@ -19,7 +19,13 @@ This page is to provide you with a basic file template that can be used to popul
 -->
 <activity-status code="3">Implementation</activity-status>
 <!--
- Project Status based on IATI Codes http://iatistandard.org/codelists/activity_status/ 
+Project Status based on IATI Codes http://iatistandard.org/codelists/activity_status/
+IATI to Akvo RSR Status mapping:
+Pipeline/identification => Needs Funding
+Implementation => Active
+Completion => Completed
+Post-completion => Completed
+Cancelled => Cancelled 
 -->
 <activity-date type="start-actual">2013-01-01</activity-date>
 <!--  Start Date in yyyy-mm-dd format  -->
