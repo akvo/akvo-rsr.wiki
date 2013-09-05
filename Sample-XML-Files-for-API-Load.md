@@ -49,29 +49,22 @@ This page is to provide you with a basic file template that can be used to popul
 <!--
  Goals Overview - not officially within IATI, use the Akvo namespace - max 600 characters 
 -->
-<document-link akvo:photo-id="751.png" akvo:photo-credit="Credit for the photo" url="">
+<document-link akvo:photo-id="751.png" akvo:photo-credit="Credit for the photo" akvo:caption="Photo Caption" url="">
 <!--
- Used to add an image to a Project. Either enter the Filename of an accompanying file, or enter the URL of a publicly accessible image file 
--->
-<title akvo:photo-credit="Photo Credit">Caption of the photo</title>
-<!--
- Photo Credit and Caption - max 50 characters per field 
+ Used to add an image to a Project. Either enter the Filename of an accompanying file, or enter the URL of a publicly accessible image file. Photo Credit and Caption - max 50 characters per field
 -->
 </document-link>
 <result type="1">
 <title>This is the first goal</title>
-<description/>
 <!--
  Goals = Result Type 1. Allowed up to 8 x Goals - max 100 characters 
 -->
 </result>
 <result type="1">
 <title>This is the second goal</title>
-<description/>
 </result>
 <result type="1">
 <title>This is the third goal</title>
-<description/>
 </result>
 <location>
 <location-type code="PPLC">Capital of a political entity</location-type>
