@@ -2,8 +2,7 @@ RAIN API
 
 We have started an implementation with RAIN Foundation who will begin shortly to synchronise their PMS with Akvo RSR.
 
-<a id="RAIN-Flow-by-Riny"></a>
-<img src="https://www.dropbox.com/s/obaq7iupsi2xjqk/RAIN%20process%20flow.jpg">
+![diagram](https://www.dropbox.com/s/obaq7iupsi2xjqk/RAIN%20process%20flow.jpg)
 
 As seen in the above diagram, the setup will include Akvo FLOW and RSR as well as also synchronising with the newly built website of RAIN.
 
