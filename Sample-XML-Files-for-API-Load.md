@@ -37,7 +37,7 @@ Cancelled => Cancelled
 -->
 <description type="1" akvo:type="6">This is the background of the project</description>
 <!--
- Project Background - not officially within IATI, use the Akvo namespace - max 1000 characters 
+ Project Background (also known as Context) - not officially within IATI, use the Akvo namespace - max 1000 characters 
 -->
 <description type="1" akvo:type="9">This is the current status of the project</description>
 <!--
@@ -47,7 +47,7 @@ Cancelled => Cancelled
 <!--
  Project Plan - not officially within IATI, use the Akvo namespace 
 -->
-<description type="1" akvo:type="10">This is the plan of the project</description>
+<description type="1" akvo:type="10">This is the Sustainability plan of the project</description>
 <!--
  Sustainability - not officially within IATI, use the Akvo namespace 
 -->
@@ -55,9 +55,14 @@ Cancelled => Cancelled
 <!--
  Goals Overview - not officially within IATI, use the Akvo namespace - max 600 characters 
 -->
-<document-link akvo:photo-id="751.png" akvo:photo-credit="Credit for the photo" akvo:caption="Photo Caption" url="">
+<document-link akvo:photo-id="751.png" akvo:photo-credit="Credit for the photo" akvo:caption="Photo Caption" url="" format="application/pdf" category="A08">
 <!--
- Used to add an image to a Project. Either enter the Filename of an accompanying file, or enter the URL of a publicly accessible image file. Photo Credit and Caption - max 50 characters per field
+ Used to add an image to a Project. Either enter the Filename of an accompanying file, or enter the URL of a publicly accessible image file. Photo Credit and Caption - max 50 characters per field.
+
+Format field should contain the MIME File Type of the Image being submitted. A list of supported types is available here: http://www.freeformatter.com/mime-types-list.html
+
+Document Category should be selected from the IATI List available at: http://iatistandard.org/codelists/document_category/. We recommend the use of A06, A07 or A08, but any applicable code from the list can be used.
+
 -->
 </document-link>
 <result type="1">
