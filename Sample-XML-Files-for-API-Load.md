@@ -109,7 +109,7 @@ Document Category should be selected from the IATI List available at: http://iat
 -->
 <value value-date="2015-01-01" akvo:type="Equipment">200</value>
 <!--
- Individual Budget Items - Use the Akvo Namespace for Type and Choose from: "Building Materials", "Employment", "Equipment", "Maintenance", "Management", "Overhead", "PR & Marketing", "Training", "Transportation", or "Other" For Total use no Akvo Type 
+ Individual Budget Items - Use the Akvo Namespace for Type and Choose from the list available here: https://gist.github.com/zzgvh/7008240
 -->
 <value value-date="2015-01-01" akvo:type="Other">5</value>
 <value value-date="2015-01-01">205</value>
