@@ -12,6 +12,7 @@ The majority of the information about Akvo RSR is split over a few of places at 
 * [[Akvo RSR developer guide]]
 * [[Akvo-RSR-API-developer-documentation]]
 * [[Akvo RSR API Content Requirements]]
+* [[Sample XML Files for API Load]]
 
 ### Development status:
 * [Development team activity](https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030) (Trello)
