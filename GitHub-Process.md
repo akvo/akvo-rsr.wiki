@@ -35,3 +35,5 @@ Deployment:
 - We need to tag the Release with the Release number.
 - Prior to initiating the Release, we need to post an update on the Akvo Status page at http://akvo.statuspage.io/.
 - Deployment is simple and automatically builds based on the Release being merged into the Master Branch.
+
+_Back to [[RSR Development Process]]_
