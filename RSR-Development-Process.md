@@ -4,7 +4,7 @@ The Development Process involves using a variety of Tools and Systems for Commun
 
 We have the following sections that contain further information about how this should work:
 
-[[GitHub Proces]]
-[[Meeting Structure]]
-[[Development Method]]
-[[Roadmaps]]
+- [[GitHub Proces]]
+- [[Meeting Structure]]
+- [[Development Method]]
+- [[Roadmaps]]
