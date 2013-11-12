@@ -32,3 +32,5 @@ General Weekly Meeting Guidelines:
 - Invite other Dev Members if you feel they should be included
 - Prepare any questions or info you want to hear about
 - Try to listen (don't just attend on mute and continue working)
+
+_Back to [[RSR Development Process]]_
