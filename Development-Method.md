@@ -21,11 +21,11 @@ Requirements, Design and Preparation should all be carried out prior to any codi
 This information should be encapsulated within this template document:
 https://docs.google.com/document/d/1R4gadnh_AgdB9_Fv73gAyBwt-oQtEo-jSP__VWdsFis/edit?usp=sharing
 
-1. Requirements:
+1 - Requirements:
 Adrian responsible to provide Requirements for all Features and Bugs that are raised.
 Ideas and suggestions for Design will be included if existing.
 
-2. Design:
+2 - Design:
 The Assigned Developer is responsible for the Design of the feature.
 All suggestions should be considered in addition to all Requirements.
 Suggestions may be overruled in the event of a better solution.
@@ -38,11 +38,11 @@ The Design should also take into account all external resources needed including
 - New Libraries/Packages
 - Staging of implementation
 
-3. Preparation:
+3 - Preparation:
 Here the work to be done is split into smaller issues and set into phases to be implemented.
 All the issues are given time estimates and a deadline is set.
 
-4. Approval:
+4 - Approval:
 Before work officially starts on a feature or issue, the Specification and plan needs to be approved.
 Approval should be given on each project by one of the relevant persons from each group.
 Approval Groups include:
@@ -55,17 +55,17 @@ Approval Groups include:
 
 If a Feature has no portion for a paritcular team then this team should not be required to provide approval. This should be included within the Spec. For example, a pure Back End infrastructure change would not need Partner Team and Design Team approval.
 
-5. Implementation:
+5 - Implementation:
 Progress should be provided on the Github Issue.
 Any blockers to progress should be raised either directly or during the next standup.
 Developer documentation on the code being written should be provided during the implementation phase.
 Feature documentation will be written during the Verification phase.
 
-6. Verification:
+6 - Verification:
 The QA Team are responsible for ensuring that the feature is working according to the Requirements.
 Product Management & Partner Team are responsible for providing the Feature documentation for our Partners.
 
-7. Maintenance:
+7 - Maintenance:
 Product Management in conjunction with the Partner Team will carry out reviews of implemented Features ensuring that they continue to meet the requirements. 
 Any changes or modifications required, will be highlighted and taken through the process as a new Feature.
 Only if the Entire Feature is to be pulled out of Deployment, would the Feature Itself be returned to a previous phase.
