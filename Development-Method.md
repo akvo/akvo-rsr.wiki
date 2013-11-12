@@ -69,3 +69,5 @@ Product Management & Partner Team are responsible for providing the Feature docu
 Product Management in conjunction with the Partner Team will carry out reviews of implemented Features ensuring that they continue to meet the requirements. 
 Any changes or modifications required, will be highlighted and taken through the process as a new Feature.
 Only if the Entire Feature is to be pulled out of Deployment, would the Feature Itself be returned to a previous phase.
+
+_Back to [[RSR Development Process]]_
