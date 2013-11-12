@@ -4,6 +4,7 @@ The Development Process involves using a variety of Tools and Systems for Commun
 
 We have the following sections that contain further information about how this should work:
 
+- [[RSR Direction]]
 - [[GitHub Process]]
 - [[Meeting Structure]]
 - [[Development Method]]
