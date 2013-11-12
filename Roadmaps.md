@@ -5,4 +5,4 @@ We publish a simplified version of the Roadmap on the Akvo.org website. (Link to
 We also have a slightly more detailed version of the Roadmap within Trello: https://trello.com/b/2JqQoPOp/akvo-rsr-development-roadmap
 
 
-Back to [[RSR Development Process]]
+_Back to [[RSR Development Process]]_
