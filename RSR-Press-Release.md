@@ -39,3 +39,5 @@ Utilising modern mapping techniques, Projects, Organisations and Campaigns can b
 The core User Interface for Akvo RSR is currently available in 4 different languages - English, Dutch, French and Spanish. By working with existing partners, this capacity is being grown organically to include additional Interface languages that are required by Partners. In addition, the Project Content of Akvo RSR can be translated into any language automatically with the use of Google Translate.
 
 Akvo RSR is developed under an Open Source GPL, allowing developers from anywhere in the world to see the code that is written and even contribute to the coding effort, with the codebase and Issue Tracking material all being available on Github at https://github.com/akvo/akvo-rsr.
+
+_Back to [[RSR Direction]]_
