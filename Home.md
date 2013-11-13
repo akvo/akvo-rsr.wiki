@@ -16,7 +16,7 @@ The majority of the information about Akvo RSR is split over a few of places at 
 * [[Akvo-RSR-API-developer-documentation]]
 * [[Sample XML Files for API Load]]
 * [[API Read Partners]]
-* [[API Write Cordaid Implementation]]
+* [[API Write - Cordaid Implementation]]
 * [[API Write RAIN Implementation]]
 * [[Generated Akvo RSR API Content Requirements]]
 
