@@ -4,15 +4,14 @@ This is my take on where we should be going in terms of what RSR functionality a
 
 There are of course many other additional uses for this data including, but not limited to IATI, Open Data, Collaboration, Dashboards and Visualisations.
 
-[API](RSR-EndGoal-Draft#api)
-[RSR Pages and RSR Sites](RSR-EndGoal-Draft#rsr-pages-and-rsr-sites)
-[Maps](RSR-EndGoal-Draft#maps)
-[Widgets](RSR-EndGoal-Draft#widgets)
-[Donations](RSR-EndGoal-Draft#donations)
-[Social](RSR-EndGoal-Draft#social)
-[Mobile](RSR-EndGoal-Draft#mobile)
-[Data Management](](RSR-EndGoal-Draft#data-management)
-
+1. [API](RSR-EndGoal-Draft#api)
+1. [RSR Pages and RSR Sites](RSR-EndGoal-Draft#rsr-pages-and-rsr-sites)
+1. [Maps](RSR-EndGoal-Draft#maps)
+1. [Widgets](RSR-EndGoal-Draft#widgets)
+1. [Donations](RSR-EndGoal-Draft#donations)
+1. [Social](RSR-EndGoal-Draft#social)
+1. [Mobile](RSR-EndGoal-Draft#mobile)
+1. [Data Management](](RSR-EndGoal-Draft#data-management)
 
 
 ### API
@@ -83,8 +82,6 @@ We should expand on the current Wordpress Solution, and utilising RSR Templates,
 Organisations should be able to create full websites in a number of different platforms.
 We should provide the option of building this for them in a platform of their choice utilising Akvo Dev, Kominski and/or other Development parties as well as engaging the Open Source community.
 RSR Sites should collect their information using the RSR API and other live data sources.
-
-
 
 
 ### Maps
@@ -173,7 +170,6 @@ We should provide interfaces for the users to create and manage their:
 - Akvo
 
 Each option should have it's own interface designed around the type of data that is required to be entered.
-
 
 **Projects**
 
