@@ -4,7 +4,6 @@ This is my take on where we should be going in terms of what RSR functionality a
 
 There are of course many other additional uses for this data including, but not limited to IATI, Open Data, Collaboration, Dashboards and Visualisations.
 
-[Communication](Pitch-Spec-Draft#communication)
 [API](RSR-EndGoal-Draft#api)
 [RSR Pages and RSR Sites](RSR-EndGoal-Draft#rsr-pages-and-rsr-sites)
 [Maps](RSR-EndGoal-Draft#maps)
