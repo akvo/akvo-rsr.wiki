@@ -2,7 +2,12 @@ The majority of the information about Akvo RSR is split over a few of places at 
 
 ### RSR Development Status
 * [RSR Roadmap](https://github.com/akvo/akvo-rsr/wiki/Roadmaps)
+* [Development tasks](https://github.com/akvo/akvo-rsr/issues?state=open) (GitHub issues)
 * [[RSR Current Tasks]]
+
+### RSR Developer documentation:
+* [[RSR Development Process]]
+* [[Akvo RSR developer guide]]
 
 ### Architecture and design documents:
 * [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
@@ -11,22 +16,13 @@ The majority of the information about Akvo RSR is split over a few of places at 
 ### Support documentation:
 * [Akvo RSR help](http://help.akvo.org) (Tender)
 
-### Developer documentation:
-* [[RSR Development Process]]
-* [[Akvo RSR developer guide]]
-
-### API Documentation
-* [[Akvo RSR API]]
-* [[Akvo-RSR-API-developer-documentation]]
-* [[Sample XML Files for API Load]]
-* [[API Read Partners]]
-* [[API Write - Cordaid Implementation]]
-* [[API Write RAIN Implementation]]
-* [[Generated Akvo RSR API Content Requirements]]
-
-### Development status:
-* [Development team activity](https://trello.com/board/rsr-dev-kanban/4f6748eda8a3069d29b10030) (Trello)
-* [Development tasks](https://github.com/akvo/akvo-rsr/issues?state=open) (GitHub issues)
+### RSR Features
+* [[RSR API]]
+* [[RSR Maps]]
+* [[RSR Widgets]]
+* [[RSR Partnersites]](Akvo Pages)
+* [[RSR Admin]]
+* [[RSR Mobile]]
 
 ### Akvo RSR deployments:
 * Latest integration deployment: http://uat.akvo.org (from the [develop branch](https://github.com/akvo/akvo-rsr/network) -- [deployment status](http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv))
