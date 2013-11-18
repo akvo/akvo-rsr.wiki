@@ -20,7 +20,7 @@ The majority of the information about Akvo RSR is split over a few of places at 
 * [[RSR API]]
 * [[RSR Maps]]
 * [[RSR Widgets]]
-* [[RSR Partnersites]](Akvo Pages)
+* [[RSR Partnersites]] (Akvo Pages)
 * [[RSR Admin]]
 * [[RSR Mobile]]
 
