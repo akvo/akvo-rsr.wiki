@@ -1,7 +1,7 @@
 The majority of the information about Akvo RSR is split over a few of places at the moment. 
 
 ### RSR Development Status
-* [[RSR Roadmap]]
+* [RSR Roadmap](https://github.com/akvo/akvo-rsr/wiki/Roadmaps)
 * [[RSR Current Tasks]]
 
 ### Architecture and design documents:
