@@ -96,6 +96,26 @@ Additional Data sets should be available for users to pull into Maps including:
 - Akvopedia?
 - OpenAid (IATI)
 
+Maps should show all the location information that is available to them on a map. This includes:
+
+- Projects
+- Organisations
+- Users
+- Working Groups
+- Photos
+- Videos
+- Update location
+- Referenced
+- Just a country or region mentioned should be visualised (somehow)
+- Data from various sources:
+    - Government data
+    - Own data
+    - RSR/FLOW data
+    - IATI data
+    - Other public data
+
+Users on maps should be able to visually add and remove data set elements to be able to interpret the information displayed.
+Maps should visualise organisation networks by displaying information about the partners that they work with, and the relationships that they have with each other and with projects.
 
 ### Widgets
 
