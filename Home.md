@@ -3,14 +3,13 @@ The majority of the information about Akvo RSR is split over a few of places at 
 ### [RSR Development Status](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Development%20Status)
 * [RSR Roadmap](https://github.com/akvo/akvo-rsr/blob/wiki-docs/docs/RSR%20Development%20Status/Roadmaps.md)
 * [Development tasks](https://github.com/akvo/akvo-rsr/issues?state=open) (GitHub issues)
-* [[RSR Current Tasks]]
+* [RSR Current Tasks](https://github.com/akvo/akvo-rsr/blob/wiki-docs/docs/RSR%20Development%20Status/RSR-Current-Tasks.md)
 
 ### RSR Developer documentation:
 * [RSR Development Process](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Developer%20Documentation)
 
 ### Architecture and design documents:
 * [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
-* [New Akvo Labs on GitHub](wiki/Labs)
 
 ### Support documentation:
 * [Akvo RSR help](http://help.akvo.org) (Tender)
