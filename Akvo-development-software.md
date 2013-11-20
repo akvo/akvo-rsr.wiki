@@ -1,8 +1,8 @@
 ### Communications & web tools
 * [Skype](http://www.skype.com/intl/en/get-skype/)
-* Google [Chrome](https://www.google.com/intl/en/chrome/browser/)
-* Mozilla [Firefox](http://www.mozilla.org/)
-* General Akvo [communication tools](http://akvodocs.appspot.com/html/comtools.html) like mail, calendars, etc.
+* [Google Chrome](https://www.google.com/intl/en/chrome/browser/)
+* [Trello](http://trello.com)
+* [Mozilla Firefox](http://www.mozilla.org/)
 
 ### Basic development tools for Mac OS X
 * [iTerm 2](http://www.iterm2.com/) terminal emulator
