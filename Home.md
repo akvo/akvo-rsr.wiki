@@ -4,10 +4,10 @@ Check out these in the [Github Repository](https://github.com/akvo/akvo-rsr/tree
 
 We have information on a range of subjects including:
 
-- [RSR Product Documentation]
-- [RSR Features]
-- [RSR Development Status]
-- [RSR Developer Documentation]
+- [RSR Product Documentation](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Documentation)
+- [RSR Features](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Features)
+- [RSR Development Status](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Development%20Status)
+- [RSR Developer Documentation](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Developer%20Documentation)
 - [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
 - [Akvo RSR Support](http://rsrhelp.akvo.org) (Tender)
 
