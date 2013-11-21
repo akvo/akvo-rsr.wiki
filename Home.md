@@ -1,29 +1,19 @@
-The majority of the information about Akvo RSR is split over a few of places at the moment. 
+We have been working to improve and expand on our documentation for RSR.
 
-### [RSR Development Status](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Development%20Status)
-* [RSR Roadmap](https://github.com/akvo/akvo-rsr/blob/wiki-docs/docs/RSR%20Development%20Status/Roadmaps.md)
-* [Development tasks](https://github.com/akvo/akvo-rsr/issues?state=open) (GitHub issues)
-* [RSR Current Tasks](https://github.com/akvo/akvo-rsr/blob/wiki-docs/docs/RSR%20Development%20Status/RSR-Current-Tasks.md)
+Check out these in the [Github Repository](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs).
 
-### RSR Developer documentation:
-* [RSR Development Process](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Developer%20Documentation)
+We have information on a range of subjects including:
 
-### Architecture and design documents:
-* [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
-
-### Support documentation:
-* [Akvo RSR help](http://help.akvo.org) (Tender)
-
-### RSR Features
-* [[RSR API]]
-* [[RSR Maps]]
-* [[RSR Widgets]]
-* [[RSR Partnersites]] (Akvo Pages)
-* [[RSR Admin]]
-* [[RSR Mobile]]
+- [RSR Product Documentation]
+- [RSR Features]
+- [RSR Development Status]
+- [RSR Developer Documentation]
+- [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
+- [Akvo RSR Support](http://rsrhelp.akvo.org) (Tender)
 
 ### Akvo RSR deployments:
-* Latest integration deployment: http://uat.akvo.org (from the [develop branch](https://github.com/akvo/akvo-rsr/network) -- [deployment status](http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt18&tab=buildTypeStatusDiv))
-* Next release candidate deployment: http://test.akvo.org (from the upcoming [release branch](https://github.com/akvo/akvo-rsr/network) -- [deployment status](http://oliver.akvo.org/teamcity/viewType.html?buildTypeId=bt19&tab=buildTypeStatusDiv))
-* [Summary of all RSR build configurations](http://oliver.akvo.org/teamcity/project.html?projectId=project2&tab=projectOverview)
-* Deployment notifications are provided via http://twitterfeed.com
+* [Latest Live Release Build](http://ci.admin.akvo-ops.org/viewType.html?buildTypeId=RSR_Deploy_Live) - Master Branch
+* [Next Release Candidate Build](http://ci.admin.akvo-ops.org/viewType.html?buildTypeId=RSR_Deploy_UAT) - Release/Candidate Branch
+* [Current Development Build](http://ci.admin.akvo-ops.org/viewType.html?buildTypeId=RSR_Deploy_Test) - Develop Branch
+* [Summary of all RSR build configurations](http://ci.admin.akvo-ops.org/project.html?projectId=RSR&tab=projectOverview)
+* Deployment and Status Notifications are provided via the [Akvo Status Page](http://akvo.statuspage.io/)
