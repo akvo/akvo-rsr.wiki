@@ -1,6 +1,4 @@
-We have been working to improve and expand on our documentation for RSR.
-
-Check out these in the [Github Repository](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs).
+We have been working to improve and expand on our documentation for RSR. You can check this out in the [Github Repository](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs).
 
 We have information on a range of subjects including:
 
