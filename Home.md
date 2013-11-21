@@ -1,5 +1,3 @@
-We have been working to improve and expand on our documentation for RSR. You can check this out in the [Github Repository](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs).
-
 We have information on a range of subjects including:
 
 - [RSR Product Documentation](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Documentation)
@@ -8,6 +6,8 @@ We have information on a range of subjects including:
 - [RSR Developer Documentation](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs/RSR%20Developer%20Documentation)
 - [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
 - [Akvo RSR Support](http://rsrhelp.akvo.org) (Tender)
+
+To check out all of our documentation including instructions on how to contribute to the Documentation Effort for RSR, please visit the Docs section of our [Github Repository](https://github.com/akvo/akvo-rsr/tree/wiki-docs/docs).
 
 ### Akvo RSR deployments:
 * [Latest Live Release Build](http://ci.admin.akvo-ops.org/viewType.html?buildTypeId=RSR_Deploy_Live) - Master Branch
