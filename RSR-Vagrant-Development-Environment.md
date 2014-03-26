@@ -18,7 +18,7 @@ The first time you use the RSR environment:
 1. Run `scripts/devhelpers/setup_etc_hosts.sh` - this will add the necessary entries to your `/etc/hosts` file to be able to access the RSR server
 2. Pull down the repository containing the puppet manifests by running `git submodule init` then `git submodule update`. You will now have a copy of the `akvo-provisioning` repository in a subfolder of `akvo-rsr` called 'provisioning'.
 2. Go into the vagrant directory and start the Vagrant box: `cd vagrant` then `vagrant up`. The first time will take a long time, as it will install all of the required system packages and configure them (eg, nginx) and then install all of the required python packages into an RSR virtualenv.
-3. Try out https://rsr.localdev.akvo.org/
+3. Try out [http://rsr.localdev.akvo.org](http://rsr.localdev.akvo.org)
 
 ### Using the environment
 
