@@ -1,17 +1,16 @@
 # Get started
 
-## Get repo
-Clone the repo from Github to your computer:
+Clone the repo:
 ```shell
 $ cd <where you want to repo>
 $ git clone git@github.com:akvo/akvo-rsr.git
 ```
 
 ## Run locally
-To be able to run Akvo RSR locally vagrant is used, see [doc](https://github.com/akvo/akvo-rsr/tree/develop/vagrant)
+To be able to run Akvo RSR locally vagrant is used, see [doc](https://github.com/akvo/akvo-rsr/tree/develop/vagrant).
 
 ## Develop with the tool chain setup
-**If the tool chain have not been setup scroll down**
+**If the tool chain have not been setup scroll down**  
 If we have the tool chain setup all we need to do is to have two terminals open in scripts/devhelpers and the first for running the devserver:
 ```shell
 $ ./supervisorctl.sh stop rsr_reload && ./supervisorctl.sh stop rsr && ./manage.sh runserver
