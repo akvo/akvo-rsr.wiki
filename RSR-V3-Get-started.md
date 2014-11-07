@@ -4,6 +4,7 @@ Clone the repo:
 ```shell
 $ cd <where you want to repo>
 $ git clone git@github.com:akvo/akvo-rsr.git
+$ git checkout -b feature/rsr_v3 origin/feature/rsr_v3
 ```
 
 ## Run locally
