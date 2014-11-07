@@ -49,4 +49,4 @@ We can now use gulp to watch for changes:
 ```shell
 $ gulp watch
 ```
-
+From now on we can only do the two steps described in the previous section to develop.
