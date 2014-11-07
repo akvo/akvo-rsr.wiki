@@ -24,7 +24,7 @@ $ gulp watch
 ## Setup for local development
 Once we have RSR running we want to start contributing. As the vagrant FAQ said, for local development best is to run Djangos development web server. First make sure we got a local config. From the repo root:
 ```shell
-$ cp akvo/settings/66_local.template cp akvo/settings/66_local.conf
+$ cp akvo/settings/66_local.template akvo/settings/66_local.conf
 ```
 Then head to the devhelpers directory and switch from Gunicorn webserver to the Django web server
 ```shell
