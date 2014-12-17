@@ -6,7 +6,7 @@ The content of the RSR data structure has been adapted to include the IATI stand
 While in IATI all information that is published to the registry is public and complete, within RSR and the workflow running up to publishing projects, this is not always the case. As a result we have instances where we need to communicate the content prior to this being fully published and public, so we have entered the publishing status as an attribute on the iati-activity node.
 
 ```
-<iati-activity xml:lang="en" default-currency="EUR" last-updated-datetime="2014-09-10T07:15:37Z" linked-data-uri="http://www.aidstream.org/files/xml/akvo-activities.xml" hierarchy="1">
+<iati-activity xml:lang="en" default-currency="EUR" last-updated-datetime="2014-09-10T07:15:37Z" linked-data-uri="http://www.aidstream.org/files/xml/akvo-activities.xml" hierarchy="1" akvo:publishing-status="published">
 ```
 
 
