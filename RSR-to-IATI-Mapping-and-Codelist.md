@@ -30,6 +30,7 @@ The following table outlines the combinations of type identifiers for each of th
 |     4     |     9     |  Current Status   |
 |     4     |    10     |  Sustainability   |
 |     4     |    11     |  Project Update   |
+|     4     |    12     |     Keywords      |
 
 
 ```
