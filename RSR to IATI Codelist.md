@@ -11,7 +11,7 @@ While in IATI all information that is published to the registry is public and co
 
 
 ## Subtitle
-We store a Subtitle Field in RSR. This allows the project to contain a Title and Subtitle, with limits of 40 and 75 characters on each field as applicable. This field has been embedded as an attribute on the Title/Narrative node.
+We store a Subtitle Field in RSR. This allows the project to contain a Title and Subtitle, with limits of 45 and 75 characters on each field as applicable. This field has been embedded as an attribute on the Title/Narrative node.
 
 ```
 <title>
