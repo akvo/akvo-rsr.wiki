@@ -3,3 +3,5 @@ The International Aid Transparency Initiative (IATI) is a data transformation st
 [[RSR to IATI Mapping and Codelist]]
 
 [RSR & IATI v2.01 Implementation Schedule](https://docs.google.com/spreadsheets/d/1yPF1d43QsaIcpuny-LA5RGiGL8eZSOJORz5UZPcGtD8/edit?usp=sharing)
+
+[Sample IATI v2.01 XML File with all additional RSR Fields](https://www.dropbox.com/s/57ajqegkg2u7pqb/sample_rsr_201-IATI.xml?dl=0)
