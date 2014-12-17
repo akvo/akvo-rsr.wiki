@@ -6,6 +6,7 @@ We have information on a range of subjects including:
 - [RSR Developer Documentation](https://github.com/akvo/akvo-rsr/tree/master/docs/RSR%20Developer%20Documentation)
 - [The Akvo Platform](http://www.akvo.org/blog/?p=4822)
 - [Akvo RSR Support](http://rsrhelp.akvo.org) (Tender)
+- [[RSR to IATI Mapping and Codelist]]
 
 To check out all of our documentation including instructions on how to contribute to the Documentation Effort for RSR, please visit the Docs section of our [Github Repository](https://github.com/akvo/akvo-rsr/tree/master/docs).
 
