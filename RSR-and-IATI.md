@@ -13,3 +13,5 @@ We have made some efforts towards unifying the data structures of RSR and IATI. 
 
 **IATI v1.03**  
 [RSR to IATI v1.03 Implementation Schedule](https://docs.google.com/spreadsheets/d/1Ng8Co8nK0LSBfS8t2Hg8FpCZD1oYgKeDpdp-87SbDkk/edit?usp=sharing)
+
+[Sample IATI v2.01 XML File with all additional RSR Fields](https://www.dropbox.com/s/q23ahw3e3yul6ir/sample_rsr_103-IATI.xml?dl=0)
