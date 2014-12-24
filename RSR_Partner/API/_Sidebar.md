@@ -3,6 +3,7 @@
 [Using RSR](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner)
 
 - [API](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API)
+	- [About API](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-About)
 	- [Read API](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-Read)
 	- [Write API](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-Write)
 - [IATI](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-IATI)
