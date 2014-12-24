@@ -1,9 +1,9 @@
 [Home](https://github.com/akvo/akvo-rsr/wiki)
 
-[Using RSR](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner.md)
+[Using RSR](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner)
 
-[Making RSR](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev.md)
+[Making RSR](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev)
 
-- [Environment](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Environment.md)
-- [Process](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process.md)
-- [Features](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features.md)
+- [Environment](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Environment)
+- [Process](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process)
+- [Features](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features)
