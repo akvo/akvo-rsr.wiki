@@ -7,5 +7,5 @@
 - [Environment](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Environment)
 - [Process](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process)
 - [Features](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features)
-	- [v3](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-V3)
-	- [Multilingual](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Multilingual)
+	- [v3](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features-V3)
+	- [Multilingual](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features-Multilingual)
