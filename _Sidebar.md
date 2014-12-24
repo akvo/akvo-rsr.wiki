@@ -1,5 +1,5 @@
 [Home](https://github.com/akvo/akvo-rsr/wiki)
 
-[Using RSR](RSR_Partner.md)
+[Using RSR](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner)
 
-[Making RSR](RSR_Dev.md)
+[Making RSR](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev)
