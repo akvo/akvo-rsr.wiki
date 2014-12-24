@@ -2,9 +2,9 @@ The International Aid Transparency Initiative (IATI) is a data transformation st
 
 We have made some efforts towards unifying the data structures of RSR and IATI. We want to utilise the IATI standard as much as possible, but we realise there are elements of the RSR data structure that expand on the foundations of IATI and this additional information is necessary to keep included.
 
-[[RSR to IATI Comparison]]
+[RSR to IATI Comparison](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-IATI-Comparison)
 
-[[RSR to IATI Codelist]]
+[RSR to IATI Codelist](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-IATI-Codelist)
 
 **IATI V2.01**  
 [RSR to IATI v2.01 Implementation Schedule](https://docs.google.com/spreadsheets/d/1yPF1d43QsaIcpuny-LA5RGiGL8eZSOJORz5UZPcGtD8/edit?usp=sharing)
