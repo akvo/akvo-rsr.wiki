@@ -8,7 +8,8 @@ Release process:
 
 1. Shut down Live RSR (Carl)
 1. Create MySQL dump, and copy it into `/home/daniel` on live1.live.akvo-ops.org (Carl)
-1. * Download MySQL dump and run migration scripts (Daniel)
+1. Two things:
+   * Download MySQL dump and run migration scripts (Daniel)
    * Update provisioning on live systems to ensure PostGres is present and configured correctly (Carl)
 1. Upload PostGres dump to `live1.live.akvo-ops.org` `/home/daniel` (Daniel)
 1. Load PostGres dump into PostGres DB (Carl)
