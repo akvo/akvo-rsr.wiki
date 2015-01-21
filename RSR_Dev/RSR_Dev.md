@@ -1,10 +1,10 @@
 #Welcome to the RSR Developer Documentation
 
 ### Akvo RSR deployments:
-* [Latest Live Release Build](http://ci.admin.akvo-ops.org/viewType.html?buildTypeId=RSR_Deploy_Live) - Master Branch
-* [Next Release Candidate Build](http://ci.admin.akvo-ops.org/viewType.html?buildTypeId=RSR_Deploy_UAT) - Release/Candidate Branch
-* [Current Development Build](http://ci.admin.akvo-ops.org/viewType.html?buildTypeId=RSR_Deploy_Test) - Develop Branch
-* [Summary of all RSR build configurations](http://ci.admin.akvo-ops.org/project.html?projectId=RSR&tab=projectOverview)
+* [Latest Live Release Build](http://ci.akvo.org/viewType.html?buildTypeId=RSR_Deploy_Live) - Master Branch
+* [Next Release Candidate Build](http://ci.akvo.org/viewType.html?buildTypeId=RSR_Deploy_UAT) - Release/Candidate Branch
+* [Current Development Build](http://ci.akvo.org/viewType.html?buildTypeId=RSR_Deploy_Test) - Develop Branch
+* [Summary of all RSR build configurations](http://ci.akvo.org/project.html?projectId=RSR&tab=projectOverview)
 * Deployment and Status Notifications are provided via the [Akvo Status Page](http://akvo.statuspage.io/)
 
 ### Tagging a release with the version number
