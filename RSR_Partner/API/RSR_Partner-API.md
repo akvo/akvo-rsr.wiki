@@ -6,5 +6,5 @@ We believe that APIs are the foundation of inter-system communication for the we
 About APIs | RSR Read API | RSR Write API
 :---: | :---: | :---: 
 [[/images/help.png]] | [[/images/chart.png]] | [[/images/database.png]]
-[About RSR APIs](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-About) | [RSR Read API Documentation](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-Read) | [RSR Write API Documentation](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-Write)
+[About RSR APIs](https://github.com/akvo/akvo-rsr/wiki/RSR Partner-API-About) | [RSR Read API Documentation](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-Read) | [RSR Write API Documentation](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-Write)
 Information about the RSR APIs and how they can be used. | How to collect information from RSR to visualise or publish in your own way. | How to deliver information to RSR for creation of projects or portfolio data.
