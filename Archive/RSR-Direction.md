@@ -4,10 +4,9 @@ In order for us to achieve realsitic goals, we need to set some of the horizon g
 
 To effectively communicate the direction we want to take and the way we will achieve this, we have put together several documents that encapsulate the goals and aspirations of RSR:
 
-- [[RSR Press Release]]
-- [[Frequently Asked Questions]]
-- [[Customer Experience Journey]]
-- [[User Manual]]
+- [RSR Press Release](https://github.com/akvo/akvo-rsr/wiki/RSR-Press-Release)
+- [Frequently Asked Questions](https://github.com/akvo/akvo-rsr/wiki/Frequently-Asked-Questions)
+- [Customer Experience Journey](https://github.com/akvo/akvo-rsr/wiki/Customer-experience-journey)
 
 Our plan for realising these goals is outlined within our [[Roadmaps]].
 
