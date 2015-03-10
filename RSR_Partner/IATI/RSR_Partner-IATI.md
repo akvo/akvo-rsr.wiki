@@ -1,3 +1,5 @@
+For an introduction to how RSR & IATI fit, check out this our [Akvo & IATI web page](http://akvo.org/products/akvo-iati/).
+
 The International Aid Transparency Initiative (IATI) is a data transformation standard for communicating internationally about the allocation, spending and achievements from international development cooperation. The standard is based on XML files with a published schema and codelist to enable publishers to create and deliver this information to the wider community and the public.
 
 We have made some efforts towards unifying the data structures of RSR and IATI. We want to utilise the IATI standard as much as possible, but we realise there are elements of the RSR data structure that expand on the foundations of IATI and this additional information is necessary to keep included.
