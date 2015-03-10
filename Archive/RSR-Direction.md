@@ -8,6 +8,4 @@ To effectively communicate the direction we want to take and the way we will ach
 - [Frequently Asked Questions](https://github.com/akvo/akvo-rsr/wiki/Frequently-Asked-Questions)
 - [Customer Experience Journey](https://github.com/akvo/akvo-rsr/wiki/Customer-experience-journey)
 
-Our plan for realising these goals is outlined within our [[Roadmaps]].
-
-_Back to [[RSR Development Process]]_
+Our plan for realising these goals is outlined within our [https://github.com/akvo/akvo-rsr/wiki/Roadmaps].
