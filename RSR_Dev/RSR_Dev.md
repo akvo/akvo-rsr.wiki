@@ -3,8 +3,8 @@
 Dev Environment | Dev Process | Feature Dev
 :---: | :---: | :---: 
 [[/images/database.png]] | [[/images/users.png]] | [[/images/checkmark.png]]
-[About RSR APIs](http://akvo.org/blog/how-to-use-the-akvo-rsr-api/) | [RSR Read API Documentation](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-Read) | [RSR Write API Documentation](https://github.com/akvo/akvo-rsr/wiki/RSR_Partner-API-Write)
-Information about the RSR APIs and how they can be used. | How to collect information from RSR to visualise or publish in your own way. | How to deliver information to RSR for creation of projects or portfolio data.
+[The Environment for RSR Dev](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Environment) | [Akvo RSR Dev Process](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process) | [Feature Development](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features)
+Information about the Development environment using Vagrant and how to get this setup on your machine. | Details of the Development Process at Akvo. | Information about the development of features if needed for reference.
 
 
 ### Akvo RSR deployments:
