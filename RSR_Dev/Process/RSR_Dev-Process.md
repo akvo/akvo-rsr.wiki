@@ -4,8 +4,8 @@ The Development Process involves using a variety of Tools and Systems for Commun
 
 We have the following sections that contain further information about how this should work:
 
-- [https://github.com/akvo/akvo-rsr/wiki/RSR-Direction]
-- [https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-GitHub]
-- [https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Meetings]
-- [https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Method]
-- [https://github.com/akvo/akvo-rsr/wiki/Roadmaps]
+- [RSR Direction](https://github.com/akvo/akvo-rsr/wiki/RSR-Direction)
+- [Github Development Process](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-GitHub)
+- [Development Meetings](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Meetings)
+- [Development Process Method](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Method)
+- [Development Roadmap](https://github.com/akvo/akvo-rsr/wiki/Roadmaps)
