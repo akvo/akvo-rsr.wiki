@@ -6,8 +6,9 @@
 
 - [Environment](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Environment)
 - [Process](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process)
-	- [Github](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Github)
-	- [Method](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Method)
-	- [Meetings](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Meetings)
-	- [Tools](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Tools)
+	- [RSR Direction](https://github.com/akvo/akvo-rsr/wiki/RSR-Direction)
+	- [Github](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-GitHub)
+	- [Method](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Method)
+	- [Meetings](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Meetings)
+	- [Tools](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Tools)
 - [Features](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features)
