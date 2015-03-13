@@ -6,8 +6,11 @@ How to setup the RSR Development environment on your machine. | How to use Vagra
 
 ### Development environment setup notes:
 
-* [Common tools and software for Akvo software development](Akvo-development-software)
-* [Tools for Akvo RSR development on Mac OS X](Akvo-RSR-development-tools)
-* [Setup a local development repository](Akvo-RSR-repository-setup)
-* [Build your local development environment](Build-Akvo-RSR-development-environment)
-* [Build local development environment using vagrant](RSR-Vagrant-Development-Environment)
+* [Dev Environment Setup](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Environment-Setup)
+* [Common tools and software for Akvo software development](https://github.com/akvo/akvo-rsr/wiki/Akvo-development-software)
+* [Accounts for Environment Setup](https://github.com/akvo/akvo-rsr/wiki/Accounts)
+* [Build your local development environment](https://github.com/akvo/akvo-rsr/wiki/Build-Akvo-RSR-development-environment)
+* [Development Host Setup](https://github.com/akvo/akvo-rsr/wiki/Development-host-setup)
+* [Development VM](https://github.com/akvo/akvo-rsr/wiki/Development-VM)
+* [Development VM Base Box](https://github.com/akvo/akvo-rsr/wiki/Development-VM-base-box)
+* [Dev Environment Akvo](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Environment-Akvo)
