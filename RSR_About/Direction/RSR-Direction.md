@@ -7,5 +7,6 @@ To effectively communicate the direction we want to take and the way we will ach
 - [RSR Press Release](https://github.com/akvo/akvo-rsr/wiki/RSR-Press-Release)
 - [Frequently Asked Questions](https://github.com/akvo/akvo-rsr/wiki/Frequently-Asked-Questions)
 - [Customer Experience Journey](https://github.com/akvo/akvo-rsr/wiki/Customer-experience-journey)
+- [RSR Membership](https://github.com/akvo/akvo-rsr/wiki/RSR-Membership)
 
 Our plan for realising these goals is outlined within our [https://github.com/akvo/akvo-rsr/wiki/Roadmaps].
