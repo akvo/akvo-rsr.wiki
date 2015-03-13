@@ -29,9 +29,11 @@ Once completed, we will need to collect the new files and load them back into RS
 
 We have worked with a team of independent tranlsators to provide the current languages in RSR.
 
-English - native to RSR
-Dutch - Anke van Lenteren
-French - Isabelle Olivetti
-Spanish - Isabel Ordonez
-German - Sergio Atristain
-Russian - Jura Khrapunov (UNDP)
+- English - native to RSR
+- Dutch - Anke van Lenteren
+- French - Isabelle Olivetti
+- Spanish - Isabel Ordonez
+- German - Sergio Atristain
+- Russian - Jura Khrapunov (UNDP)
+
+Further technical information about implementing multilingual within RSR is available [here](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features-Multilingual).
