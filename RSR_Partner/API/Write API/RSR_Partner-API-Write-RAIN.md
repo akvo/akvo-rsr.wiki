@@ -71,6 +71,8 @@ A Location may also include additional fields. The IATI Location Type codes are 
 - Address 2 (ADM1, ADM2, FRM)
 - Post Code
 
+Projects without a location (or with the coordinates 0,0) will not be published.
+
 Recipient Country and Region
 ---
 The recipient country and region will be imported and stored in RSR. Thus far, RAIN has not specified recipient-region elements, but it is possible to do so following the IATI standard.
@@ -83,6 +85,8 @@ The unique reference must be included within the project record in the document-
 - akvo:photo-id
 - akvo:photo-credit
 - url
+
+Projects without an image will not be published.
 
 Participating Organisations
 ---
