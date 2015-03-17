@@ -1,5 +1,3 @@
-RAIN API
-
 We have implemented a synchronisation with the RAIN Foundation PMS to Akvo RSR.
 
 https://www.dropbox.com/s/sel0javtsw9jyi9/RAIN%20process%20flow.jpg
