@@ -9,7 +9,7 @@ As seen in the above diagram, the setup will include Akvo FLOW and RSR as well a
 * RAIN will further work on these projects, adding all the necessary information to the data set before finalising the Project to be publicised.
 * RAIN will make an export file from their PMS available on https://data.rainfoundation.org/iati/.
 * Akvo RSR will have a regular task setup to monitor the file location to check for any changes.
-* Every week, RSR will pickup the new file containing all project and organisation information.
+* Every week on Friday, RSR will pickup the new file containing all project and organisation information.
 * Once all information has been correctly loaded via the API, RSR will deliver a set of log files to the necessary individuals to inform about any changes that have been made.
 * If RSR faces any problems in processing the file, the process should be reversed, and an error notification sent to the necessary individuals for checking.
 
@@ -112,7 +112,7 @@ In case there are actual budgets (type 2) available with a value element, these 
 
 Sector
 ---
-Sectors are retrieved from the RAIN IATI file and stored in RSR, following to the IATI standard.
+Sectors are retrieved from the RAIN IATI file and stored in RSR, following the IATI standard.
 
 Contact information
 ---
