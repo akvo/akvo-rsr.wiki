@@ -13,6 +13,8 @@ As seen in the above diagram, the setup will include Akvo FLOW and RSR as well a
 * Once all information has been correctly loaded via the API, RSR will deliver a set of log files to the necessary individuals to inform about any changes that have been made.
 * If RSR faces any problems in processing the file, the process should be reversed, and an error notification sent to the necessary individuals for checking.
 
+RAIN considers their IATI file as open data and allows for Akvo to import and publish all projects in their file. All projects will therefore be imported into RSR. However, due to data quality restrictions on Akvo's side, projects without an image or location will not be published.
+
 XML and Data Items related to the Import
 ----------------------------------------
 
