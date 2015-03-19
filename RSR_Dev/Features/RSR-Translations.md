@@ -4,7 +4,9 @@ We have 2 tranlsation options in RSR. One of them is an automatic translation se
 
 ### Google Translate Widget
 
-You can turn this on and off via the Admin in the Partnersite settings.
+~~You can turn this on and off via the Admin in the Partnersite settings.~~
+
+This feature needs to be reactivated.
 
 ### Manual UI Translations
 
