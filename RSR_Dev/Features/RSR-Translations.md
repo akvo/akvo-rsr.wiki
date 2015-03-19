@@ -35,7 +35,7 @@ We have worked with a team of independent tranlsators to provide the current lan
 - Dutch - Anke van Lenteren
 - French - Isabelle Olivetti
 - Spanish - Isabel Ordonez
-- German - Sergio Atristain
+- German - Sergio Atristain (Mars)
 - Russian - Jura Khrapunov (UNDP)
 
 #### Tooling
