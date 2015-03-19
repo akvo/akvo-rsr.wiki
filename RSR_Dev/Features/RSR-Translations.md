@@ -36,4 +36,22 @@ We have worked with a team of independent tranlsators to provide the current lan
 - German - Sergio Atristain
 - Russian - Jura Khrapunov (UNDP)
 
+#### Tooling
+In order to get these translations collected, we use a system called [Transifex](https://www.transifex.com/) which has a good user interface for managing the tranlsations being done and for translators to use to enter the trnaslated content.
+
+#### Process
+
+- Add the tags to all strings within RSR that should be translated
+- Generate the .po file from Django
+- Upload the .po file into the Transifex interface
+- Select the languages to be supported with the translations
+- Assign translators to a language, assuring that every language is covered
+- Translators perform the work and submit the translated strings into transifex
+- Ensure all languages completed and approved
+- Download the new .po files for each language
+- Upload these into the RSR Codebase
+- Run a Django script to distribute these strings to the templates
+
+This process works the same way whether for RSR or for RSR Up - however for Up, we do not use .po files but an alternative Android format, the process otherwise remains the same.
+
 Further technical information about implementing multilingual within RSR is available [here](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Features-Multilingual).
