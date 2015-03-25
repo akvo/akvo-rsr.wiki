@@ -14,3 +14,4 @@ How to setup the RSR Development environment on your machine. | How to use Vagra
 * [Development VM](https://github.com/akvo/akvo-rsr/wiki/Development-VM)
 * [Development VM Base Box](https://github.com/akvo/akvo-rsr/wiki/Development-VM-base-box)
 * [Dev Environment Akvo](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Environment-Akvo)
+* [New test data for Dev Machines](https://github.com/akvo/akvo-rsr/wiki/New-test-data-%28VIP%29)
