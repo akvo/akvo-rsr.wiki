@@ -1,7 +1,7 @@
 When we boot up vagrant there is a provision step that adds test data to the vagrant box. This data is downloaded and unpacked on the machine.
 
 To build a new dataset:
-When you have a vagrant box with the data you would like to save for us.
+When you have a vagrant box with the data you would like to save for us.  
 $ Local machine  
 € Vagrant box  
 ¢ files.support.akvo-ops.org
