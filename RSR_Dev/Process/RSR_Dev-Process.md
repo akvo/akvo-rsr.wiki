@@ -6,6 +6,7 @@ We have the following sections that contain further information about how this s
 
 - [RSR Direction](https://github.com/akvo/akvo-rsr/wiki/RSR-Direction)
 - [Github Development Process](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-GitHub)
+- [Github Labels](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Github-Labels)
 - [Development Meetings](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Meetings)
 - [Development Process Method](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-Method)
 - [Development Roadmap](https://github.com/akvo/akvo-rsr/wiki/Roadmaps)
