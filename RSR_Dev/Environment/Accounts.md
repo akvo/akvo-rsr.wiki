@@ -1,4 +1,4 @@
-# User accounts on test dataset
+# User accounts on local development dataset
 
 Password is "password" for all accounts.
 
