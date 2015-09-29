@@ -1,6 +1,5 @@
 RSR & IATI introduction | IATI Import | IATI Export
-:---: | :---: | :---: 
-[[/images/tools.png]] | [[/images/checkmark.png]] | [[/images/users.png]]
+:---: | :---: | :---:
 [Akvo & IATI web page](http://akvo.org/products/akvo-iati/) | [IATI Import manual](https://github.com/akvo/akvo-rsr/wiki/IATI-Import) | [IATI Export manual](https://github.com/akvo/akvo-rsr/wiki/IATI-Export)
 For an introduction to how RSR & IATI fit. | Detailed information about the IATI import functionality. | Detailed information about the IATI export functionality.
 
