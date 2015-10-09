@@ -22,7 +22,7 @@ If you have never used Vagrant or the RSR Vagrant development environment, follo
 
 ### Django devserver
 To run the Django devserver with code reloading and getting prints
-```shell
+```bash
 $ cd scripts/devhelpers
 $ ./supervisorctl.sh stop rsr && ./manage.sh runserver
 ```
