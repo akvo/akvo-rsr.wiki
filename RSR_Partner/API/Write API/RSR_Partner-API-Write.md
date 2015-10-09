@@ -11,3 +11,6 @@ The following methods are allowed:
 
 ## Access
 Since not every API user should be able to just add, update or delete any object, we work with object level permissions based on the user's organisation and role. Please consult with the Akvo staff to see what level of access is needed for your account.
+
+## API code of conduct
+When using the Akvo RSR API, please respect our API Code of Conduct: <http://www.akvo.org/web/akvo-rsr-api-code-of-conduct>.
