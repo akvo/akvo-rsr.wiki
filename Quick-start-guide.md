@@ -19,4 +19,4 @@
     ```
     Note that the last step can take a while when it's run for the first time, since all dependencies and a test database will be downloaded.
 
-**Back to:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
+**Back to:** [RSR developer environment](RSR_Dev-Environment)
