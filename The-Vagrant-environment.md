@@ -31,4 +31,4 @@ $ sh supervisorctl.sh stop rsr && sh manage.sh runserver
 
 There are a variety of useful scripts in `scripts/devehelpers`:
 * `setup_etc_hosts.sh` will add the necessary IP/address combinations to your `/etc/hosts` file. `cleanup_etc_hosts.sh` will remove them again.
-* `manage.sh` will connect to the virtual machine and run `python manage.py`. You can use it just like `python manage.py`, eg, `manage.sh shell`
+* `manage.sh` will connect to the virtual machine and run `python manage.py`. You can use it just like `python manage.py`, e.g., `manage.sh shell`
