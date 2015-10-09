@@ -6,15 +6,17 @@
     $ git clone https://github.com/akvo/akvo-rsr.git
     ```
 
-3. Run these setup scripts, which will add the correct settings to your /etc/hosts and add a local config file:
+3. Run the following setup scripts, which will add the correct settings to your /etc/hosts and add a local config file:
     ```bash
     $ sh scripts/devhelpers/setup_etc_hosts.sh
     $ cp akvo/settings/66_local.template akvo/settings/66_local.conf
+    ```
+
+4. Boot up Vagrant, and visit [http://rsr.localdev.akvo.org](http://rsr.localdev.akvo.org), which should display a local version of RSR.
+    ```bash
     $ cd vagrant
     $ vagrant up --provision
     ```
     Note that the last step can take a while when it's run for the first time, since all dependencies and a test database will be downloaded.
-
-4. Visit [http://rsr.localdev.akvo.org](http://rsr.localdev.akvo.org), which should display a local version of RSR.
 
 **Back to:** [Akvo RSR developer guide](Akvo-RSR-developer-guide)
