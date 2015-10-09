@@ -75,4 +75,4 @@ It is possible for any resource to filter on several fields, such as project or 
 - ```ordering```: Order on any field. Prepend an '-' to reverse ordering.
 
 ## API code of conduct
-When using the Akvo RSR API, please respect our API Code of Conduct: http://www.akvo.org/web/akvo-rsr-api-code-of-conduct
+When using the Akvo RSR API, please respect our API Code of Conduct: <http://www.akvo.org/web/akvo-rsr-api-code-of-conduct>.
