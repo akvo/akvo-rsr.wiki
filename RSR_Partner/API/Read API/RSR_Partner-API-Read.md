@@ -50,7 +50,7 @@ Or the XML version (add ```format=xml``` as a parameter):
   <user>661</user>
   <title>Weather Conditions</title>
   <text>
-      The heavy rains have come early in Nairobi. January and February are considered the hottest months giving way to rains in March. Rain seems to bring out the worst - traffic, hiked fares, to mention a few.
+    The heavy rains have come early in Nairobi. January and February are considered the hottest months giving way to rains in March. Rain seems to bring out the worst - traffic, hiked fares, to mention a few.
   </text>
   <language>en</language>
   <primary_location/>
@@ -66,6 +66,13 @@ Or the XML version (add ```format=xml``` as a parameter):
   <absolute_url>/en/project/2/update/4684/</absolute_url>
 </root>
 ```
+
+## Filters and parameters
+It is possible for any resource to filter on several fields, such as project or partner, by adding a parameter with the id of the object. E.g. ```?project=2``` to filter on project id 2. In addition, there's several standard parameters that go for every resource:
+
+- ```format```: Either json or xml. Defaults to html.
+- ```limit```: The number of objects per page. Defaults to 30, with a max of 100.
+- ```ordering```: Order on any field. Prepend an '-' to reverse ordering.
 
 ## API code of conduct
 When using the Akvo RSR API, please respect our API Code of Conduct: http://www.akvo.org/web/akvo-rsr-api-code-of-conduct
