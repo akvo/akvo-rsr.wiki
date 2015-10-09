@@ -1,11 +1,3 @@
-Akvo RSR (Really Simple Reporting) makes it easy to put any type of projects online and share status updates from your teams.
-
-We provide Akvo RSR as a service on your own URL and with your own branding, as well as on Akvo.org, to combat poverty by making it easy to bring development aid projects online. There you can use our open web and mobile tools to connect and share progress with funders and followers.
-
-Check out [Introducing Akvo Really Simple Reporting](http://akvo.org/products/rsr/).
-Read more about [Akvo Products](http://akvo.org/products/).
-
-________
 # Akvo RSR version 3.7 Khartoum
 Wednesday 7th of October 2015, [@KasperBrandt](https://github.com/KasperBrandt)
 
