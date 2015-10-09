@@ -84,7 +84,7 @@ This file consist of
 - rsr.dump (Postgres dump)
 - rsr.json (Django dump)
 
-##### load.sh
+#### load.sh
 Expects a file ./dump/rsr_dump.tar.gz. This files requires the db directory and the rsr.dump Postgres dump but not the Django data dump.
 These scripts are supposed to be run from the vagrant box. The load.sh script expects a file in dump/rsr_dump.tar.gz. Since load.sh adds date to the file a manual rename is needed!
 
