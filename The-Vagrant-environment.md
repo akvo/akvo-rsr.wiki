@@ -20,6 +20,13 @@ If you have never used Vagrant or the RSR Vagrant development environment, follo
 * The RSR application information is in `/var/akvo/rsr/`
 * The `akvo-rsr` repository from your local machine is synced to the virtual machine, and the RSR application will restart when you make code changes.
 
+### Django devserver
+To run the Django devserver with code reloading and getting prints
+```shell
+$ cd scripts/devhelpers
+$ ./supervisorctl.sh stop rsr && ./manage.sh runserver
+```
+
 ### Useful scripts
 
 There are a variety of useful scripts in `scripts/devehelpers`:
