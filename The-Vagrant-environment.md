@@ -2,7 +2,7 @@
 
 If you have never used Vagrant or the RSR Vagrant development environment, follow these steps first.
 
-1. Ensure you have at least Vagrant version 1.2 installed:
+1. Ensure you have at least Vagrant version 1.2.2 installed:
     ```bash
     $ vagrant --version
     vagrant version 1.2.2
