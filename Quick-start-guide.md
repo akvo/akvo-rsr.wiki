@@ -1,4 +1,3 @@
-### Setup for local development repositories:
 1. Make sure you have [Vagrant](https://www.vagrantup.com/) v1.2 or higher installed. If you've never used Vagrant before, have a look at our [Vagrant documentation](The-Vagrant-environment).
 
 2. Clone the [Akvo RSR repository](http://github.com/akvo/akvo-rsr) to a local folder, e.g. ```~/dev/repos```:
