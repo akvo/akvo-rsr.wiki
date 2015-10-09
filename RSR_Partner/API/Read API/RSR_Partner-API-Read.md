@@ -41,31 +41,29 @@ An example resource, taken from ```http://rsr.akvo.org/rest/v1/project_update/46
 Or the XML version (add ```format=xml``` as a parameter):
 ```xml
 <root>
-<locations/>
-<photo>
-/media/cache/8a/55/8a552db266c27df2239d783aae3b1997.jpg
-</photo>
-<id>4684</id>
-<created_at>2014-02-11T15:49:33</created_at>
-<last_modified_at>2014-02-11T15:49:33</last_modified_at>
-<project>2</project>
-<user>661</user>
-<title>Weather Conditions</title>
-<text>
-The heavy rains have come early in Nairobi. January and February are considered the hottest months giving way to rains in March. Rain seems to bring out the worst - traffic, hiked fares, to mention a few.
-</text>
-<language>en</language>
-<primary_location/>
-<photo_caption/>
-<photo_credit/>
-<video/>
-<video_caption/>
-<video_credit/>
-<update_method>M</update_method>
-<user_agent/>
-<uuid/>
-<notes/>
-<absolute_url>/en/project/2/update/4684/</absolute_url>
+  <locations/>
+  <photo>/media/cache/8a/55/8a552db266c27df2239d783aae3b1997.jpg</photo>
+  <id>4684</id>
+  <created_at>2014-02-11T15:49:33</created_at>
+  <last_modified_at>2014-02-11T15:49:33</last_modified_at>
+  <project>2</project>
+  <user>661</user>
+  <title>Weather Conditions</title>
+  <text>
+      The heavy rains have come early in Nairobi. January and February are considered the hottest months giving way to rains in March. Rain seems to bring out the worst - traffic, hiked fares, to mention a few.
+  </text>
+  <language>en</language>
+  <primary_location/>
+  <photo_caption/>
+  <photo_credit/>
+  <video/>
+  <video_caption/>
+  <video_credit/>
+  <update_method>M</update_method>
+  <user_agent/>
+  <uuid/>
+  <notes/>
+  <absolute_url>/en/project/2/update/4684/</absolute_url>
 </root>
 ```
 
