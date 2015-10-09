@@ -21,10 +21,10 @@ If you have never used Vagrant or the RSR Vagrant development environment, follo
 * The `akvo-rsr` repository from your local machine is synced to the virtual machine, and the RSR application will restart when you make code changes.
 
 ### Django devserver
-To run the Django devserver with code reloading and getting prints
+To run the Django devserver with code reloading and prints in the console:
 ```bash
 $ cd scripts/devhelpers
-$ ./supervisorctl.sh stop rsr && ./manage.sh runserver
+$ sh supervisorctl.sh stop rsr && sh manage.sh runserver
 ```
 
 ### Useful scripts
