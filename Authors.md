@@ -1,5 +1,3 @@
-# AUTHORS of Akvo RSR
-
 ## Primary authors
 - Malte Beckmann
 - Gabriel Brady
