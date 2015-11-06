@@ -1,3 +1,39 @@
+# Akvo RSR version 3.8 Lilongwe
+Monday 9th of November 2015, [@KasperBrandt](https://github.com/KasperBrandt)
+
+## New & Noteworthy
+
+### Results framework (prototype)
+A prototype of the results framework is included in this release. Initially, only Akvo staff will be able to set up a project as an 'RSR Impact' project, meaning that a 'Results & indicators' tab will be added to the project page. 
+
+It is then possible to place updates to an indicator period, in order to update the actual values of an indicator over time. In addition, results can be linked to a parent project (programme) that will aggregate the results of underlying projects in order to show an overview of all results of a programme.
+
+Also, we've added a PDF report, which is significantly different from the project main page, for the results framework of a project using ReportServer. This is the first time we've incorporated ReportServer into RSR, as we're looking into using it more often for other reports as well.
+
+Github issues: [#1772](https://github.com/akvo/akvo-rsr/issues/1772), [#1773](https://github.com/akvo/akvo-rsr/issues/1773), [#1831](https://github.com/akvo/akvo-rsr/issues/1831), [#1868](https://github.com/akvo/akvo-rsr/issues/1868), [#1877](https://github.com/akvo/akvo-rsr/issues/1877), [#1879](https://github.com/akvo/akvo-rsr/issues/1879), [#1889](https://github.com/akvo/akvo-rsr/issues/1889) and [#1892](https://github.com/akvo/akvo-rsr/issues/1892).
+
+### Tabs on project main page
+The project main page has been redesigned slightly to allow for more information to be displayed within several tabs. This effort is part of the results framework designs.
+
+Github issue: [#1773](https://github.com/akvo/akvo-rsr/issues/1773) and [#1892](https://github.com/akvo/akvo-rsr/issues/1892).
+
+### Reporting organisation as partner type
+### Explanation on maps
+
+## Bug fixes
+
+### Project editor bug fixes
+### Not possible to save organisations
+### Special characters in update titles
+### IATI checks for transactions
+### Full data report missing fields
+
+## Under the hood
+
+### The admin crashed if not all permission groups are in the database
+### Akvo Pages with a capital in the hostname does not work
+### Turn off broken link emails
+
 # Akvo RSR version 3.7 Khartoum
 Wednesday 7th of October 2015, [@KasperBrandt](https://github.com/KasperBrandt)
 
