@@ -18,21 +18,61 @@ The project main page has been redesigned slightly to allow for more information
 Github issue: [#1773](https://github.com/akvo/akvo-rsr/issues/1773) and [#1892](https://github.com/akvo/akvo-rsr/issues/1892).
 
 ### Reporting organisation as partner type
+The reporting organisation has changed, it is now one of the partner types (like 'accountable' or 'funding'). This will resolve several issues we had concerning reporting organisations not being seen as a partner on the project.
+
+In addition, we have removed the 'Reportable' setting for organisations, as this was a confusing setting. Instead, we now have a 'Can create projects' setting for organisations. Partner editors of this organisation can create new projects, and publish projects it is a partner of.
+
+Github issue: [#1800](https://github.com/akvo/akvo-rsr/issues/1800), [#1826](https://github.com/akvo/akvo-rsr/issues/1826) and [#1874](https://github.com/akvo/akvo-rsr/issues/1874).
+
 ### Explanation on maps
+An explanation on maps has been added to state that only the projects, organisations or updates on that page are shown on the map. In the long run we are aiming to replace the Google Maps with CartoDB and display all points on any of the maps.
+
+Github issue: [#1288](https://github.com/akvo/akvo-rsr/issues/1288).
 
 ## Bug fixes
 
 ### Project editor bug fixes
+We have fixed two small bugs in the project editor:
+
+- The IATI Identifier field would show 'None' when it wasn't filled in. Instead, it is empty now. Github issue: [#1866](https://github.com/akvo/akvo-rsr/issues/1866).
+- It wasn't possible to set 'Aggregation status' and 'Ascending' to No in the project editor. This has been resolved. Github issue: [#1881](https://github.com/akvo/akvo-rsr/issues/1881).
+
 ### Not possible to save organisations
+Due to a bug that checked the uniqueness of an organisation's name, it wasn't possible to save an organisation anymore. This has now been resolved.
+
+Github issue: [#1859](https://github.com/akvo/akvo-rsr/issues/1859).
+
 ### Special characters in update titles
+Some of the maps did not display the titles of updates correctly due to an encoding error, this is now solved.
+
+Github issue: [#1849](https://github.com/akvo/akvo-rsr/issues/1849).
+
 ### IATI checks for transactions
+A small bug in the IATI checks showed transactions with a value filled in as incorrect. This has been fixed and in addition we have added checks for value dates as these are required by IATI v2.01.
+
+Github issue: [#1851](https://github.com/akvo/akvo-rsr/issues/1851).
+
 ### Full data report missing fields
+We have extended and fixed some bugs in the full data report, such as the project's currency (was missing) and the outline of the indicator periods.
+
+Github issue: [#1880](https://github.com/akvo/akvo-rsr/issues/1880).
 
 ## Under the hood
 
 ### The admin crashed if not all permission groups are in the database
+In case not all 4 permission groups were in the database (Admins, Project editors, User managers and Users), the 'old' RSR admin crashed. This error is now caught.
+
+Github issue: [#1069](https://github.com/akvo/akvo-rsr/issues/1069).
+
 ### Akvo Pages with a capital in the hostname does not work
+When an Akvo Page's hostname was filled in containing a capital, the Akvo Page would not work. Since hostnames are case insensitive by design, we have now made it impossible to place capitals in an Akvo Page's hostname.
+
+Github issue: [#1500](https://github.com/akvo/akvo-rsr/issues/1500).
+
 ### Turn off broken link emails
+The RSR admins received a lot of emails concerning broken links (hundreds a day). This setting is now turned off.
+
+Github issue: [#1860](https://github.com/akvo/akvo-rsr/issues/1860).
 
 # Akvo RSR version 3.7 Khartoum
 Wednesday 7th of October 2015, [@KasperBrandt](https://github.com/KasperBrandt)
