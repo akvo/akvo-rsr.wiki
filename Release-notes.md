@@ -1,3 +1,40 @@
+# Akvo RSR version 3.8.1 Lilongwe (Hotfix)
+Friday 13th of November 2015, [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### Partner logos disappeared
+The partner logos had disappeared from the partners tab. This has now been resolved.
+
+Github issue: [#1911](https://github.com/akvo/akvo-rsr/issues/1911).
+
+### Project footer disappeared
+The project page used to have a footer, including the project links, documents, and export options. Due to the merging of several project pages into the tabs system, the project footer had accidentally been removed. This is now resolved.
+
+Github issue: [#1908](https://github.com/akvo/akvo-rsr/issues/1908).
+
+### Validation error when saving an organisation
+Adding or changing an IATI organisation ID in the 'old' RSR admin gave an error. The reason for this was a bug in the check for duplicate IATI IDs, which is now resolved.
+
+Github issue: [#1903](https://github.com/akvo/akvo-rsr/issues/1903).
+
+### Partnerships without a role would crash RSR
+A scenario that does not occur often, a partnership without a partner role, caused the RSR project list and project main pages to crash. This has now been fixed.
+
+Github issue: [#1901](https://github.com/akvo/akvo-rsr/issues/1901).
+
+### Projects without partners would crash RSR
+Another scenario that nearly never happens is a project without partners. This would also cause the project listing to crash, as it looked for the primary organisation of the project. This has now been fixed.
+
+Github issue: [#1900](https://github.com/akvo/akvo-rsr/issues/1900).
+
+## Under the hood
+
+### Performance of listing pages
+We noticed a dramatic performance degradation of especially the project listing page. After investigating the issue we found several possibilities of reducing loading times, which have been implemented. The projects, organisations and updates listing pages should load considerably faster now.
+
+Github issue: [#1902](https://github.com/akvo/akvo-rsr/issues/1902).
+
 # Akvo RSR version 3.8 Lilongwe
 Monday 9th of November 2015, [@KasperBrandt](https://github.com/KasperBrandt)
 
