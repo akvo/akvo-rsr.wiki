@@ -1,3 +1,49 @@
+# Akvo RSR version 3.9 Maseru
+Friday 27th of November 2015, [@KasperBrandt](https://github.com/KasperBrandt)
+
+## New & Noteworthy
+
+### Private projects
+Technically, it is now possible to set a project to 'private'. Private projects will not appear anywhere on RSR or in the API, only in MyRSR if you have sufficient permissions to see the project.
+
+We are currently working on improving the project editor, but those changes will not be taken along in this release yet. Therefore it will not be possible yet to set a project to private in the project editor.
+
+Github issue: [#1820](https://github.com/akvo/akvo-rsr/issues/1820).
+
+### Change of support email addresses
+We are in the process of moving to a new support system, and therefore all support email addresses on RSR have been changed to rsr@akvo.org.
+
+Github issue: [#1891](https://github.com/akvo/akvo-rsr/issues/1891).
+
+## Bug fixes
+
+### Styling of results on the project summary page
+The styling of results and indicators on the project summary page had been changed due to the results framework release. Indicators were shown in bold and results were shown in a normal font, whereas this should be the other way around. We have now fixed this and improved the display of results on the project summary page in general.
+
+Github issue: [#1924](https://github.com/akvo/akvo-rsr/issues/1924).
+
+### Internal server error when grabbing a widget
+Some projects, those without a reporting organisation, gave an internal server error when a user tried to create a map or projects list widget. These widgets need an organisation as input and took the reporting organisation by default, so an error was shown when no reporting organisation was present. This has now been changed so that the primary organisation is taken as default.
+
+Github issue: [#1923](https://github.com/akvo/akvo-rsr/issues/1923).
+
+### Project editor crash when project conditions filled in
+The project editor crashed when project conditions with only a type, and no text, were filled in. This has now been resolved.
+
+Github issue: [#1919](https://github.com/akvo/akvo-rsr/issues/1919).
+
+## Under the hood
+
+### Unit tests are fixed
+Some of our unit tests were broken due to the changes introduced with the release of the results framework prototype. These have now been fixed.
+
+Github issue: [#1925](https://github.com/akvo/akvo-rsr/issues/1925).
+
+### Old user admin is fixed
+The old user admin, not often used anymore since we have 'User management' in MyRSR, was broken in certain scenarios. This has now been resolved.
+
+Github issue: [#1922](https://github.com/akvo/akvo-rsr/issues/1922).
+
 # Akvo RSR version 3.8.1 Lilongwe (Hotfix)
 Friday 13th of November 2015, [@KasperBrandt](https://github.com/KasperBrandt)
 
