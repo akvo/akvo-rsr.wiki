@@ -34,6 +34,11 @@ Github issue: [#1919](https://github.com/akvo/akvo-rsr/issues/1919).
 
 ## Under the hood
 
+### Basic reports
+We have added some simple reports to make it easier to get started with RSR reports in BIRT. It is useful to have reports that are less complex than the result framework one.
+
+Github issue: [#1899](https://github.com/akvo/akvo-rsr/issues/1899).
+
 ### Unit tests are fixed
 Some of our unit tests were broken due to the changes introduced with the release of the results framework prototype. These have now been fixed.
 
