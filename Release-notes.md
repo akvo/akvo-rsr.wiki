@@ -1,3 +1,23 @@
+# Akvo RSR version 3.9.1 Maseru (Hotfix)
+Thursday 3rd of December 2015, [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### RSR Up app crashed
+Due to a performance enhancement in RSR's API, the resource that the Up app uses was broken. This has now been resolved.
+
+Github issue: [#1939](https://github.com/akvo/akvo-rsr/issues/1939).
+
+### Organisation list shows internal server error
+Due to changes in RSR's organisation list, a timeout of the page was shown. This has now been resolved by reverted the changes.
+
+Github issue: [#1940](https://github.com/akvo/akvo-rsr/issues/1940).
+
+### REST API not showing the correct objects
+Due to the introduction of private projects, we tried to filter out all private projects from the API. However, this introduced a bug that showed the same resource multiple times or some resources not at all. The changes have now been reverted, meaning that private projects will show in the API for now. This will be addressed in a later release.
+
+Github issue: [#1944](https://github.com/akvo/akvo-rsr/issues/1944).
+
 # Akvo RSR version 3.9 Maseru
 Friday 27th of November 2015, [@KasperBrandt](https://github.com/KasperBrandt)
 
