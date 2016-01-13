@@ -44,3 +44,8 @@ From the 'Users management' page in MyRSR, it will be possible to invite users t
 The main focus of this release will be the addition of 'My results' in MyRSR. Since we've been adding more functionality and sections to MyRSR lately, an overhaul of the MyRSR menus is also needed for this.
 
 The 'My results' section will provide users with the ability to add data to the result frameworks of their projects. Once data has been submitted, this will have to be approved by an PME manager (a new role that will be introduced in this release). Once data has been approved, it can be published to the project page, where an overview of the results framework will be displayed.
+
+### IATI v2.02 (depending on team availability)
+_Still pending, on team availability._
+
+The latest release of IATI, v2.02, will be incorporated into RSR. All fields will be incorporated and the project editor, IATI import, IATI export, and the full data report will be updated.
