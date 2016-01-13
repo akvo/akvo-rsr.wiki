@@ -1,7 +1,4 @@
-# What's next for RSR...
 _Last updated:_ Wednesday 13th of January, by [@KasperBrandt](https://github.com/KasperBrandt)
-
-In this overview we will give a short summary of what to expect in the next two releases.
 
 ## Next release
 * _Name:_ v3.10 Nouakchott
