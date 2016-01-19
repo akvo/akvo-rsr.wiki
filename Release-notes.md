@@ -1,3 +1,68 @@
+# Akvo RSR version 3.10 Nouakchott
+Tuesday 19th of January, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## New & Noteworthy
+
+### New 'My reports' section in MyRSR
+When a user is logged in, a new section can be seen in MyRSR: 'My reports'. In this section it is possible to select from three pre-defined reporting templates: __Projects overview__, __Data quality__ and __Results and indicators overview__. 
+
+Based on the selected reporting template the user will have to select a project or organisation to base the report on and a format. Initially we will support PDF, Excel, Word and HTML for all reports. We will continue to add new reports and improve existing reports.
+
+Github issues: [#1957](https://github.com/akvo/akvo-rsr/issues/1957), [#1960](https://github.com/akvo/akvo-rsr/issues/1960) and [#1964](https://github.com/akvo/akvo-rsr/issues/1964).
+
+### IATI import with scheduler
+We have completely refactored the code for our IATI import module and introduced a scheduler that allows for periodic imports. This makes it possible to import a certain IATI file every day, week or month for example. In addition, we have added several custom import mappers for specific partners, such as Cordaid and ICCO.
+
+Github issues: [#1828](https://github.com/akvo/akvo-rsr/issues/1828) and [#1980](https://github.com/akvo/akvo-rsr/issues/1980).
+
+### Custom validation sets in the project editor
+In the project editor, we have introduced the concept of custom validation sets. A validation set determines which fields in the project editor are mandatory and which fields should be hidden. This makes it easily possible to customise the project editor per project.
+
+It is also possible to have a combination of validations sets, for example 'RSR' (the default validation set) and 'IATI' (the IATI validation set). This will result in all fields of RSR and IATI being mandatory, so that the project can be published to both RSR and IATI once all progress bars are green.
+
+In the backend, it is possible for superusers to add a new validation set, so that we can update the project editor for any project at any time and introduce specific mandatory fields, like a DFID or DGIS IATI set.
+
+Github issues: [#1760](https://github.com/akvo/akvo-rsr/issues/1760), [#1878](https://github.com/akvo/akvo-rsr/issues/1878) and [#1895](https://github.com/akvo/akvo-rsr/issues/1895).
+
+### Invite users
+We have added functionality to invite users in the 'User management' section in MyRSR. Users with sufficient permissions (e.g. superusers, organisation admins or user managers) will see a new button in the top right corner of the page that will open a dialog to invite users. For every invited user, an organisation and role needs to be filled in.
+
+Once invitations have been sent, RSR will check if the user is already active in RSR. If so, the user will be added to the organisation to which the user is invited and the user will receive an email about this. If the user is new or not active yet, he or she will receive an activation email with an activation link. This link will lead the new user to a page where he or she will need to fill in additional details (first and last name, and a password) and then activate the account. Once the account is activated, the user that had invited the new user will receive a notification of this per email.
+
+Github issue: [#1005](https://github.com/akvo/akvo-rsr/issues/1005).
+
+### Private projects
+The private projects functionality is now fully developed. However, it is only available for superusers. A superuser can set any project to private in the project editor, which will result in the project not being visible in any public list or API, but visible for anyone that has editing rights to the project.
+
+Github issue: [#1946](https://github.com/akvo/akvo-rsr/issues/1946).
+
+### Improved 'My organisations' in MyRSR
+In the 'My details' section of MyRSR, we have refactored and improved the section in which it is possible to request to join an organisation. It is now possible to search an organisation either by long or short name, and to connect to an organisation with a special character. In addition, it is now possible for a user to delete one of his own employments.
+
+Github issues: [#1510](https://github.com/akvo/akvo-rsr/issues/1510) and [#1778](https://github.com/akvo/akvo-rsr/issues/1778).
+
+## Bug fixes
+
+### Indicator values on project page
+In the 'Results and indicators' section on the project page, the actual or target values of an indicator would not show if the start or end date of an indicator period was not filled in. This has now been resolved and the values will always be shown.
+
+Github issue: [#1953](https://github.com/akvo/akvo-rsr/issues/1953).
+
+### Reporting organisation added as participating organisation
+In the IATI export, the reporting organisation would be added as a participating organisation as well as the reporting organisation. This was a bug in the IATI export and has now been resolved so that the reporting organisation is only exported as such.
+
+Github issue: [#1947](https://github.com/akvo/akvo-rsr/issues/1947).
+
+### Keyword logos on project page
+A project page can have two keyword logos shown in the project's header. However, these two logos were missing any styling, so we have now aligned them horizontally and added some spacing in between the two.
+
+Github issue: [#1855](https://github.com/akvo/akvo-rsr/issues/1855).
+
+### Project page crash in case of multiple reporting organisations
+In RSR we don't allow for multiple reporting organisations, adhering to the IATI standard. However, mostly due to legacy, there are some projects that have more than one reporting organisation. In these cases, the project page would crash since we assumed there would only be one reporting organisation. This has now been fixed.
+
+Github issue: [#1971](https://github.com/akvo/akvo-rsr/issues/1971).
+
 # Akvo RSR version 3.9.1 Maseru (Hotfix)
 Thursday 3rd of December 2015, [@KasperBrandt](https://github.com/KasperBrandt)
 
