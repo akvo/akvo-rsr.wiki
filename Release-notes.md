@@ -41,6 +41,13 @@ In the 'My details' section of MyRSR, we have refactored and improved the sectio
 
 Github issues: [#1510](https://github.com/akvo/akvo-rsr/issues/1510) and [#1778](https://github.com/akvo/akvo-rsr/issues/1778).
 
+### Increased character limits
+We have increased the number of characters allowed for some of RSR's fields. All description fields now have an unlimited number of characters, except for the project plan summary, which has a limit of 2000 (used to be 400). In addition, project titles and subtitles are now allowed to have 200 characters, organisation names 40 characters and organisation long names 100 characters.
+
+Since the project plan summary will not display nicely on the project page when it's more than 400 characters, we've added a 'Read more' link in case it is longer than that.
+
+Github issue: [#1948](https://github.com/akvo/akvo-rsr/issues/1948)
+
 ## Bug fixes
 
 ### Indicator values on project page
