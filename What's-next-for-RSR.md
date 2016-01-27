@@ -1,8 +1,8 @@
-_Last updated:_ Thursday 14th of January, by [@KasperBrandt](https://github.com/KasperBrandt)
+_Last updated:_ Wednesday 27th of January, by [@KasperBrandt](https://github.com/KasperBrandt)
 
 ## Next release
 * _Name:_ v3.10 Nouakchott
-* _Planned for:_ Wednesday 27th of January
+* _Planned for:_ Monday 1st of February
 * _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/issues?q=milestone%3A%223.10+Nouakchott%22)
 
 ### New 'My reports' section in MyRSR
