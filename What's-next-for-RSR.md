@@ -42,6 +42,8 @@ The main focus of this release will be the addition of 'My results' in MyRSR. We
 
 The 'My results' section will provide users with the ability to add data to the result frameworks of their projects. Once data has been submitted, this will have to be approved by an PME manager (a new role that will be introduced in this release). Once data has been approved, it can be published to the project page, where an overview of the results framework will be displayed.
 
+----------------------
+
 * _Name:_ v3.12 Pyongyang
 * _Planned for:_ Wednesday 16th of March
 * _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/3.12%20Pyongyang)
