@@ -4,9 +4,9 @@ Tuesday 19th of January, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 ## New & Noteworthy
 
 ### New 'My reports' section in MyRSR
-When a user is logged in, a new section can be seen in MyRSR: 'My reports'. In this section it is possible to select from three pre-defined reporting templates: __Projects overview__, __Data quality__ and __Results and indicators overview__. 
+When a user is logged in, a new section can be seen in MyRSR: 'My reports'. In this section it is possible to select from four pre-defined reporting templates: __Projects overview__, __Data quality__, a __Results and indicators overview__ and a __Results and indicators table view__.
 
-Based on the selected reporting template the user will have to select a project or organisation to base the report on and a format. Initially we will support PDF, Excel, Word and HTML for all reports. We will continue to add new reports and improve existing reports.
+Based on the selected reporting template the user will have to select a project or organisation to base the report on and a format. Initially we will support PDF and Excel, depending on the report. We will continue to add new reports and improve existing reports.
 
 Github issues: [#1957](https://github.com/akvo/akvo-rsr/issues/1957), [#1960](https://github.com/akvo/akvo-rsr/issues/1960) and [#1964](https://github.com/akvo/akvo-rsr/issues/1964).
 
