@@ -17,7 +17,7 @@ Within RSR the reporting organisation relates to the organisation that owns the 
 The reporting organisation will solely be matched based on the IATI organisation identifier as specified in the ```ref``` attribute of this node.
 
 ## Title ```<title>```
-Title fields within RSR are restricted to 45 characters. If the title specified has more than 45 characters, we will cut off the text and use the first 45 characters as the title. The full title will still be stored in a custom title field, but not displayed as such on the project page.
+Title fields within RSR are restricted to 200 characters. If the title specified has more than 200 characters, we will cut off the text and use the first 200 characters as the title. The full title will still be stored in a custom title field, but not displayed as such on the project page.
 
 ## Descriptions ```<description>```
 The description section is where we have the most customisation to the IATI standard from RSR. We have added an additional codelist for adding more different types of descriptions.
@@ -31,7 +31,7 @@ It is possible to indicate the subtitle in multiple ways:
 2. Without the Akvo namespace, it is possible to indicate the subtitle by prepending ```Subtitle: ``` or ```Project name: ``` before the text in the node.
 3. If none of these is used, we use the ```<title>``` node for the subtitle.
 
-The subtitle text is limited to 75 characters. If the subtitle text has more than 75 characters, we store the full text in a custom subtitle field.
+The subtitle text is limited to 200 characters. If the subtitle text has more than 200 characters, we store the full text in a custom subtitle field which is not displayed on the project page.
 
 ### Project plan summary ```<description akvo:type="5">```
 It is possible to indicate the project plan summary in multiple ways:
@@ -40,7 +40,7 @@ It is possible to indicate the project plan summary in multiple ways:
 2. Without the Akvo namespace, it is possible to indicate the project plan summary by prepending ```Project summary: ``` before the text in the node.
 3. If none of these is used, we use the first ```<description>``` node without a ```type``` attribute or with ```type="1"``` as an attribute.
 
-The project plan summary is limited to 400 characters. If the project plan summary has more than 400 characters, we store the full text in a custom project plan summary field.
+The project plan summary is limited to 2000 characters. If the project plan summary has more than 2000 characters, we store the full text in a custom project plan summary field which is not displayed on the project page.
 
 ### Goals overview ```<description akvo:type="8">```
 It is possible to indicate the goals overview in multiple ways:
@@ -49,7 +49,7 @@ It is possible to indicate the goals overview in multiple ways:
 2. Without the Akvo namespace, it is possible to indicate the project plan summary by using the ```type="2"``` attribute.
 3. If none of these is used, we extract the titles for each of the ```<result>``` nodes and put these in a list.
 
-The goals overview is limited to 600 characters. If the goals overview has more than 600 characters, we store the full text in a custom goals overview field.
+The goals overview is not limited to any character limit.
 
 ### Background ```<description akvo:type="6">```
 It is possible to indicate the background in multiple ways:
@@ -58,7 +58,7 @@ It is possible to indicate the background in multiple ways:
 2. Without the Akvo namespace, it is possible to indicate the background by prepending ```Background: ``` before the text in the node.
 3. If none of these is used, we use the second ```<description>``` node without a ```type``` attribute or with ```type="1"``` as an attribute.
 
-The background is limited to 1000 characters. If the background has more than 1000 characters, we store the full text in a custom background field.
+The background is not limited to any character limit.
 
 ### Baseline situation ```<description akvo:type="9">```
 It is possible to indicate the baseline situation in multiple ways:
@@ -67,7 +67,7 @@ It is possible to indicate the baseline situation in multiple ways:
 2. Without the Akvo namespace, it is possible to indicate the baseline situation by prepending ```Baseline situation: ``` before the text in the node.
 3. If none of these is used, we use the third ```<description>``` node without a ```type``` attribute or with ```type="1"``` as an attribute.
 
-The baseline situation is limited to 600 characters. If the baseline situation has more than 600 characters, we store the full text in a custom baseline situation field.
+The baseline situation is not limited to any character limit.
 
 ### Target group ```<description akvo:type="3">```
 It is possible to indicate the target group in multiple ways:
@@ -75,7 +75,7 @@ It is possible to indicate the target group in multiple ways:
 1. When using the Akvo namespace, use the ```akvo:type="3"``` attribute.
 2. Without the Akvo namespace, it is possible to indicate the target group by using the ```type="3"``` attribute.
 
-The target group is limited to 600 characters. If the target group has more than 600 characters, we store the full text in a custom target group field.
+The target group is not limited to any character limit.
 
 ### Project plan ```<description akvo:type="7">```
 It is possible to indicate the project plan in multiple ways:
@@ -84,7 +84,7 @@ It is possible to indicate the project plan in multiple ways:
 2. Without the Akvo namespace, it is possible to indicate the project plan by prepending ```Project plan: ``` before the text in the node.
 3. If none of these is used, we use the fourth ```<description>``` node without a ```type``` attribute or with ```type="1"``` as an attribute.
 
-The project plan has an unlimited amount of characters.
+The project plan is not limited to any character limit.
 
 ### Sustainability ```<description akvo:type="10">```
 It is possible to indicate the sustainability in multiple ways:
@@ -93,7 +93,7 @@ It is possible to indicate the sustainability in multiple ways:
 2. Without the Akvo namespace, it is possible to indicate the sustainability by prepending ```Sustainability: ``` before the text in the node.
 3. If none of these is used, we use the fifth ```<description>``` node without a ```type``` attribute or with ```type="1"``` as an attribute.
 
-The sustainability has an unlimited amount of characters.
+The sustainability is not limited to any character limit.
 
 ### Custom fields ```<description akvo:type="99">```
 It is possible to indicate any number of custom text fields in RSR, by using the ```akvo:type="99"``` attribute. The use of the Akvo namespace is required in this case. There are several additional attributes that can be specified:
