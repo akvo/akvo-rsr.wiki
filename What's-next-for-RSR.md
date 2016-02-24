@@ -1,4 +1,4 @@
-_Last updated:_ Monday 1st of February, by [@KasperBrandt](https://github.com/KasperBrandt)
+_Last updated:_ Wednesday 24th of February, by [@KasperBrandt](https://github.com/KasperBrandt)
 
 ## Next release
 * _Name:_ v3.12 Pyongyang
