@@ -1,3 +1,31 @@
+# Akvo RSR version 3.11 Ouagadougou
+Tuesday 24th of February, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## New & Noteworthy
+
+### New 'My results' section in MyRSR
+This release will contain a preliminary version of RSR's new results framework, which can be found in the 'My results' section of MyRSR. Initially, only a few selected projects will be able to use this functionality (to be set by superusers).
+
+The 'My results' section will allow for users to fill in data in the results framework of a project. A new role, the "M&E Manager", will be able to approve these updates. This process will make it possible to update the results of a project in real-time.
+
+Note that the results framework will not be visible on a project page yet, only a text version as one of the descriptions on the project page. This feature is coming up in the next release, for now it is only possible to view and fill in a results framework in MyRSR.
+
+Github issue: [#1897](https://github.com/akvo/akvo-rsr/issues/1897).
+
+### MyRSR and typography overhaul
+In order for the 'My results' tab to be added, MyRSR has been redesigned and the typography of all pages in RSR has been adjusted in the process as well. MyRSR used to have a vertical menu on the left side, this has been changed to a horizontal menu underneath the top navigation bar, so that there is more space on all MyRSR pages.
+
+Also, the 'Change password' page on MyRSR has been integrated into the 'My details' page, and the 'My details' page itself is now available on a new URL: ```/myrsr/details``` (used to be just ```/myrsr/```).
+
+Github issues: [#1955](https://github.com/akvo/akvo-rsr/issues/1955), [#1965](https://github.com/akvo/akvo-rsr/issues/1965) and [#1994](https://github.com/akvo/akvo-rsr/issues/1994).
+
+## Bug fixes
+
+### IATI import bugfixes
+A few bugfixes in the IATI import have been addressed. Specifically, a scheduled import did not always run on time and the performance of generating CSV files has been increased.
+
+Github issue: [#1980](https://github.com/akvo/akvo-rsr/issues/1980).
+
 # Akvo RSR version 3.10 Nouakchott
 Tuesday 19th of January, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
