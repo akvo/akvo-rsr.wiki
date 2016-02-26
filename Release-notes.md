@@ -1,3 +1,40 @@
+# Akvo RSR version 3.11.2 Ouagadougou (Hotfix 2)
+Friday 26th of February, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### Disable support center
+The new 'HELP' button on the right side of any RSR page was causing several pages (those with the React Bootstrap library) not to load. Therefore we have decided to disable this support button for now. We will investigate how the button can be put back.
+
+Github issue: [#2020](https://github.com/akvo/akvo-rsr/issues/2020).
+
+## Under the hood
+
+### Change Piwik URL to https
+The Piwik URL has been set to https, in order to prevent a redirect before the actual Piwik script is called. Piwik is used in RSR for the site's analytics.
+
+Github issue: [#2013](https://github.com/akvo/akvo-rsr/issues/2013).
+
+# Akvo RSR version 3.11.1 Ouagadougou (Hotfix)
+Friday 26th of February, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### Project update API error
+The project update API endpoint gave an internal server error, due to the changes in the project update model for the new results framework. This has been resolved.
+
+Github issue: [#2014](https://github.com/akvo/akvo-rsr/issues/2014).
+
+### Correct link to the RSR support center
+The RSR support center, in RSR's footer, still had an old link. This has been changed to [http://rsrsupport.akvo.org/](http://rsrsupport.akvo.org/).
+
+Github issue: [#2016](https://github.com/akvo/akvo-rsr/issues/2016).
+
+### My organisations in 'My details' not loading
+The My organisations part of 'My details' was not loading for all users. This component has been rewritten partly so that it now always loads.
+
+Github issue: [#2018](https://github.com/akvo/akvo-rsr/issues/2018).
+
 # Akvo RSR version 3.11 Ouagadougou
 Tuesday 24th of February, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
