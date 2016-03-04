@@ -1,4 +1,4 @@
-# Akvo RSR version 3.11.2 Ouagadougou (Hotfix 3)
+# Akvo RSR version 3.11.3 Ouagadougou (Hotfix 3)
 Friday 4th of March, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
 ## Bug fixes
