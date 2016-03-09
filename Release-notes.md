@@ -1,3 +1,25 @@
+# Akvo RSR version 3.11.4 Ouagadougou (Hotfix 4)
+Wednesday 9th of March, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### Click on descriptions reloads project page
+When trying to open one of the description fields on the project page, the project page reloaded, making it impossible to view some of the descriptions. This has now been resolved.
+
+Github issue: [#2041](https://github.com/akvo/akvo-rsr/issues/2041).
+
+## Under the hood
+
+### Copy external Javascript and CSS files to RSR server
+Several Javascript and CSS files that we loaded from external sources have been copied to RSR's servers. Some aggressive siteblockers could, for instance, completely block Facebook from where we retrieved our React Javascript files, causing parts of RSR to break.
+
+Github issue: [#2047](https://github.com/akvo/akvo-rsr/issues/2047).
+
+### File uploads for indicator data update
+The permissions on the file uploads endpoint for indicator data updates have been changed, so that it is now possible for the RSR Up app to upload images and files when placing an indicator data update.
+
+Github issue: [#2037](https://github.com/akvo/akvo-rsr/issues/2037).
+
 # Akvo RSR version 3.11.3 Ouagadougou (Hotfix 3)
 Friday 4th of March, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
