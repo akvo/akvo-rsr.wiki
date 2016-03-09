@@ -3,7 +3,7 @@ _Last updated:_ Wednesday 24th of February, by [@KasperBrandt](https://github.co
 ## Next release
 * _Name:_ v3.12 Pretoria
 * _Planned for:_ Wednesday 6th of April
-* _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/3.12%20Pretoria)
+* _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/issues?utf8=%E2%9C%93&q=milestone%3A%223.12+Pretoria%22+)
 
 ### Results framework improvements
 While the first iteration of the results framework, which makes it possible to fill in indicator data in MyRSR, has been released, we will continue to finetune it. In addition, a public facing view will be available on the project page.
