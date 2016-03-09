@@ -1,7 +1,7 @@
 _Last updated:_ Wednesday 24th of February, by [@KasperBrandt](https://github.com/KasperBrandt)
 
 ## Next release
-* _Name:_ v3.12 Pyongyang
+* _Name:_ v3.12 Pretoria
 * _Planned for:_ Wednesday 6th of April
 * _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/3.12%20Pyongyang)
 
