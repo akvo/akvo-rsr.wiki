@@ -18,7 +18,7 @@ We will be adding new reports in the 'My reports' section of MyRSR, such as an o
 
 ## Later releases
 * _Name:_ v3.13 Quito
-* _Planned for:_ Wednesday 6th of April
+* _Planned for:_ Monday 9th of May
 * _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/3.13%20Quito)
 
 ### Improvements for the project editor
