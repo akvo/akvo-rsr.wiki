@@ -1,3 +1,61 @@
+# Akvo RSR version 3.12 Pretoria
+Tuesday 5th of April, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## New & Noteworthy
+
+### New results tab on the project page
+All projects with results will now have a 'Result' tab on the project page, which will display the project's result framework. While adding the new tab, the design of the project page has been renewed and the data on the page is now loaded dynamically in order to allow for faster loading times.
+
+Besides this new tab, the design and functionality of the results framework itself, both on the project page and in MyRSR, has been improved as well. The design is more clean and loading icons have been added.
+
+Github issues: [#1966](https://github.com/akvo/akvo-rsr/issues/1966), [#2010](https://github.com/akvo/akvo-rsr/issues/2010), [#2011](https://github.com/akvo/akvo-rsr/issues/2011), [#2045](https://github.com/akvo/akvo-rsr/issues/2045), [#2050](https://github.com/akvo/akvo-rsr/issues/2050) and [#2078](https://github.com/akvo/akvo-rsr/issues/2078).
+
+### IATI v2.02 and organisation standard
+RSR has been updated to contain all [IATI v2.02](http://iatistandard.org/202/activity-standard/) and [IATI organisation](http://iatistandard.org/202/organisation-standard/) fields.
+
+All IATI v2.02 fields can be found in the project editor, when the 'IATI' checkbox is checked. In addition, the IATI import, export, and the 'Full report' tab on the project page have been updated to correctly display any IATI information.
+
+For the organisation standard, we've only added the fields to the old organisation admin page. No UI is available in MyRSR yet to fill in extensive organisation information.
+
+Github issues: [#1040](https://github.com/akvo/akvo-rsr/issues/1040), [#1920](https://github.com/akvo/akvo-rsr/issues/1920) and [#2077](https://github.com/akvo/akvo-rsr/issues/2077).
+
+### Publish directly to the IATI registry
+IATI files are now available under two new URLs, making it possible to 'publish directly' to the IATI registry once an URL has been registered there. The following URLs are now available:
+
+- ```/organisation/<organisation-id>/iati/```: This URL will display the latest generated public IATI file of an organisation. Once this link has been registered in the IATI registry, it is possible to generate a new file in RSR and it will automatically be logged in the IATI registry.
+- ```/organisation/<organisation-id>/iati-org/```: This URL will display the IATI organisation file of an organisation with the latest information of an organisation. Editing organisation data will automatically result in an updated organisation file.
+
+Github issues: [#2004](https://github.com/akvo/akvo-rsr/issues/2004) and [#2080](https://github.com/akvo/akvo-rsr/issues/2080).
+
+### Styling update for the 'My projects' list in MyRSR
+The styling of the projects list in MyRSR has been updated, so that it is now more clear which projects are unpublished or private. Also, the styling of disabled buttons is renewed.
+
+Github issue: [#2081](https://github.com/akvo/akvo-rsr/issues/2081).
+
+## Bug fixes
+
+### Partnerships without an organisation would break RSR
+It is in some cases possible to save a partnership in RSR, without specifying an organisation. Previously this was not possible, but if this scenario happened, it would break the project directory page in RSR. This has now been resolved.
+
+Github issue: [#2051](https://github.com/akvo/akvo-rsr/issues/2051).
+
+### Unknown IATI organisation roles would break RSR
+During an IATI import, it is possible that the IATI organisation role of a partnership is an unknown value for RSR. In these edge cases, RSR would break. This has now been resolved.
+
+Github issue: [#2059](https://github.com/akvo/akvo-rsr/issues/2059).
+
+## Under the hood
+
+### No index for non-live environments
+We have added a new ```<meta name="robots" content="none">``` tag for the non-live environments of RSR, so that they don't get indexed anymore and won't show in Google's search results.
+
+Github issue: [#273](https://github.com/akvo/akvo-rsr/issues/273).
+
+### Requesting to join an organisation endpoint authorization
+The API endpoint for requesting to join an organisation needed Django authorization. However, as we are in the process of updating the RSR Up app, a general authorization method is required for this endpoint.
+
+Github issue: [#2074](https://github.com/akvo/akvo-rsr/issues/2074).
+
 # Akvo RSR version 3.11.4 Ouagadougou (Hotfix 4)
 Wednesday 9th of March, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
