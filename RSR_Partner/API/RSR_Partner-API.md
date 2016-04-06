@@ -3,7 +3,7 @@ An API or Application Programming Interface is a way for machines to read and wr
 
 There are many different opportunities to explore when utilising the API. We have written a [blog post](http://akvo.org/blog/how-to-use-the-akvo-rsr-api/) to further describe these options.
 
-A REST API is available at [http://rsr.akvo.org/rest/v1/](http://localdev.akvo.org/rest/v1/) built using [Django REST Framework](http://www.django-rest-framework.org). An API key linked to an RSR user is needed to get any results, please contact us to receive your API key.
+A REST API is available at [http://rsr.akvo.org/rest/v1/](http://rsr.akvo.org/rest/v1/) built using [Django REST Framework](http://www.django-rest-framework.org). An API key linked to an RSR user is needed to get any results, please contact us to receive your API key.
 
 All use of the API needs to conform to our [API Code of Conduct](http://akvo.org/help/api-code-of-conduct/).
 
