@@ -14,7 +14,7 @@ Creating an IATI XML file with more than approximately 70 projects will crash. T
 ### Additional alignment to IATI
 Some fields have a subset of the possibilities of IATI, such as the number of currencies on project level (currently only Euros and US Dollars) or the number of languages. These will be increased to correspond to IATI, and project pages will be updated to correspond with the filled in data.
 
-## Later releases
+## Following release
 * _Name:_ v4.0 Anthophora ursina
 * _Planned for:_ Monday 20th of June
 * _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/4.0%20Anthophora%20ursina)
@@ -34,6 +34,7 @@ When a user currently registers, he or she needs to first verify their email thr
 ### Translations
 We aim to have RSR fully translated to at least French and Spanish in this release. Currently, we do have a language picker and some translations, but we do not have translations for a large part of RSR.
 
+## Later release
 * _Name:_ v4.1 Bombus auricomus
 * _Planned for:_ Monday 1st of August
 * _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/4.1%20Bombus%20auricomus)
