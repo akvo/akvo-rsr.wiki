@@ -1,28 +1,47 @@
-_Last updated:_ Tuesday 5th of April, by [@KasperBrandt](https://github.com/KasperBrandt)
+_Last updated:_ Monday 11th of April, by [@KasperBrandt](https://github.com/KasperBrandt)
 
 ## Next release
-* _Name:_ v3.12 Pretoria
-* _Planned for:_ Monday 11th of April
-* _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/issues?utf8=%E2%9C%93&q=milestone%3A%223.12+Pretoria%22+)
-
-### Results framework improvements
-While the first iteration of the results framework, which makes it possible to fill in indicator data in MyRSR, has been released, we will continue to finetune it. In addition, a public facing view will be available on the project page.
-
-### IATI v2.02 and the IATI organisation standard
-The latest release of IATI, v2.02, will be incorporated into RSR. All fields will be incorporated and the project editor, IATI import, IATI export, and the full data report will be updated. 
-
-In addition, we will add all fields of the IATI organisation standard to RSR and we will create a default link which can be entered in the IATI registry, making it possible to directly publish to IATI from within RSR.
-
-### New reports in 'My reports'
-We will be adding new reports in the 'My reports' section of MyRSR, such as an overview of all updates.
-
-## Later releases
 * _Name:_ v3.13 Quito
 * _Planned for:_ Monday 9th of May
 * _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/3.13%20Quito)
 
 ### Improvements for the project editor
-The project editor can be quite slow when loading it for the first time, therefore the performance will be increased. In addition, more functionality is added to the project editor, for instance: 
+Several small bugs will be fixed in the project editor. Especially the "Add new organisation" pop-up does not always function as it should. In addition, some small new feature requests, such as a year selection in the calendar, will be added.
 
-- New date pickers to easily switch between years and months
-- Different fields based on the selection of another field (e.g. show DAC-3 sector codes when the DAC-3 vocabulary is selected)
+### Increase performance of IATI export
+Creating an IATI XML file with more than approximately 70 projects will crash. Therefore the performance and stability of the IATI export will be improved so that it can handle any number of projects.
+
+### Additional alignment to IATI
+Some fields have a subset of the possibilities of IATI, such as the number of currencies on project level (currently only Euros and US Dollars) or the number of languages. These will be increased to correspond to IATI, and project pages will be updated to correspond with the filled in data.
+
+## Later releases
+* _Name:_ v4.0 Anthophora ursina
+* _Planned for:_ Monday 20th of June
+* _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/4.0%20Anthophora%20ursina)
+
+### RSR restructure
+We are planning to restructure RSR so that the focus lies more on the most important aspect of RSR: projects. This will mean that updates and organisation will be less prominently visible on RSR. In addition, MyRSR will receive an update so that the distinction between front-end (project list and pages) and back-end (MyRSR) is more clear.
+
+### User roles and permissions
+RSR's current user roles and permissions are all centered around organisations. Once you are an admin of an organisation, you have access to all projects of that organisation. However, the user roles and permissions will be restructured so that it also becomes possible to give users access to a subset of an organisation's projects.
+
+### Notifications
+A notification service will be implemented, making it possible to subscribe to different actions of a project or sending reminders to users who need to fill in project or results data.
+
+### Simplify the user registration process
+When a user currently registers, he or she needs to first verify their email through a link in an email and afterwards select an organisation to join. However, this process is cumbersome and some users forgot to link their account to an organisation. So we will simplify this process, as well as the 'invite user' functionality.
+
+### Translations
+We aim to have RSR fully translated to at least French and Spanish in this release. Currently, we do have a language picker and some translations, but we do not have translations for a large part of RSR.
+
+* _Name:_ v4.1 Bombus auricomus
+* _Planned for:_ Monday 1st of August
+* _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/4.1%20Bombus%20auricomus)
+
+### Back-end maintenance period
+In order to keep RSR stable and functioning properly, a maintenance period is needed. These will mainly be back-end operations that will have no visible impact on RSR, except for some possible performance improvements. The items on the list for the maintenance are:
+
+- Upgrade to Python 3.x
+- Upgrade to Django 1.9
+- Move RSR's API to SSL (HTTPS)
+- Remove all jQuery
