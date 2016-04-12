@@ -1,6 +1,13 @@
 # Akvo RSR version 3.12.1 Pretoria (Hotfix)
 Tuesday 12th of April, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
+## New & Noteworthy
+
+### Show results framework for private projects
+Initially, we had disabled the results framework for private projects, but we have now changed this to allow for adding indicator data to private projects as well. This means that the 'Results data' button in MyRSR won't be disabled for private projects anymore and that the user can look up the project in the 'My results' section of MyRSR, but only when the user has sufficient permissions.
+
+Github issue: [#2105](https://github.com/akvo/akvo-rsr/issues/2105).
+
 ## Bug fixes
 
 ### Scroll bar in results framework
