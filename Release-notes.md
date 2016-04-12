@@ -16,7 +16,7 @@ In some scenarios it was possible to create a horizontal and vertical scroll bar
 Github issue: [#2105](https://github.com/akvo/akvo-rsr/issues/2105).
 
 ### 'See all updates for this project' link not working
-For project with updates, we display a 'See all updates for this project' link on the bottom of the summary tab on the project page. This link should direct the user to the 'Updates' tab, but this was not functioning properly and has now been resolved.
+For projects with updates, we display a 'See all updates for this project' link on the bottom of the summary tab on the project page. This link should direct the user to the 'Updates' tab, but this was not functioning properly and has now been resolved.
 
 Github issue: [#2107](https://github.com/akvo/akvo-rsr/issues/2107).
 
