@@ -1,3 +1,30 @@
+# Akvo RSR version 3.12.1 Pretoria (Hotfix)
+Tuesday 12th of April, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### Scroll bar in results framework
+In some scenarios it was possible to create a horizontal and vertical scroll bar in the results framework. This has now been fixed so that the scrollbar should not appear, even when resizing the browser window.
+
+Github issue: [#2105](https://github.com/akvo/akvo-rsr/issues/2105).
+
+### 'See all updates for this project' link not working
+For project with updates, we display a 'See all updates for this project' link on the bottom of the summary tab on the project page. This link should direct the user to the 'Updates' tab, but this was not functioning properly and has now been resolved.
+
+Github issue: [#2107](https://github.com/akvo/akvo-rsr/issues/2107).
+
+## Under the hood
+
+### IATI export crashes when budget items has no value
+Budget items without a value filled in would make the IATI export crash, but only when there was a label, value date or currency filled in for the budget item. This has now been resolved by not generating a ```value``` tag when there is no value indicated.
+
+Github issue: [#2108](https://github.com/akvo/akvo-rsr/issues/2108).
+
+### Indicator period data comment API endpoint crashes
+For non-superusers, the indicator period data comment API would crash, since it had not been setup correctly. This could lead to the comments in the indicator updates not loading correctly for some users, and has now been resolved.
+
+Github issue: [#2109](https://github.com/akvo/akvo-rsr/issues/2109).
+
 # Akvo RSR version 3.12 Pretoria
 Tuesday 5th of April, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
