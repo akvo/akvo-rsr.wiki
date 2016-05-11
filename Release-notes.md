@@ -81,6 +81,11 @@ A new 404 page is in place for RSR, similar to the 404 page which is used on [Ak
 
 Github issue: [#1294](https://github.com/akvo/akvo-rsr/issues/1294).
 
+### Performance improvements
+We have improved the performance of the project_extra API endpoint, and set a tighter limit on the number of objects retrieved by the RSS feeds, in order to improve RSR's performance in general.
+
+Github issues: [#2154](https://github.com/akvo/akvo-rsr/issues/2154) and [#2155](https://github.com/akvo/akvo-rsr/issues/2155).
+
 # Akvo RSR version 3.12.1 Pretoria (Hotfix)
 Tuesday 12th of April, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
@@ -107,11 +112,6 @@ Github issue: [#2108](https://github.com/akvo/akvo-rsr/issues/2108).
 For non-superusers, the indicator period data comment API would crash, since it had not been setup correctly. This could lead to the comments in the indicator updates not loading correctly for some users, and has now been resolved.
 
 Github issue: [#2109](https://github.com/akvo/akvo-rsr/issues/2109).
-
-### Performance improvements
-We have improved the performance of the project_extra API endpoint, and set a tighter limit on the number of objects retrieved by the RSS feeds, in order to improve RSR's performance in general.
-
-Github issues: [#2154](https://github.com/akvo/akvo-rsr/issues/2154) and [#2155](https://github.com/akvo/akvo-rsr/issues/2155).
 
 # Akvo RSR version 3.12 Pretoria
 Tuesday 5th of April, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
