@@ -108,6 +108,11 @@ For non-superusers, the indicator period data comment API would crash, since it 
 
 Github issue: [#2109](https://github.com/akvo/akvo-rsr/issues/2109).
 
+### Performance improvements
+We have improved the performance of the project_extra API endpoint, and set a tighter limit on the number of objects retrieved by the RSS feeds, in order to improve RSR's performance in general.
+
+Github issues: [#2154](https://github.com/akvo/akvo-rsr/issues/2154) and [#2155](https://github.com/akvo/akvo-rsr/issues/2155).
+
 # Akvo RSR version 3.12 Pretoria
 Tuesday 5th of April, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
