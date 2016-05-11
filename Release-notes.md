@@ -1,3 +1,20 @@
+# Akvo RSR version 3.13.1 Quito (Hotfix)
+Wednesday 11th of May, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### Project page crash for funding partnerships without organisation
+In case a funding partnership of a project does not have an organisation specified, the finance tab (and therefore, the whole project page) would crash, because it expects an organiastion. This has now been resolved.
+
+Github issue: [#2162](https://github.com/akvo/akvo-rsr/issues/2162).
+
+## Under the hood
+
+### API crash when parameters or values are non-existent
+The API would crash for certain parameters, or for values that are non-existent, such as ```/rest/v1/?project=```. This has now been resolved.
+
+Github issues: [#2163](https://github.com/akvo/akvo-rsr/issues/2163) and [#2160](https://github.com/akvo/akvo-rsr/issues/2160).
+
 # Akvo RSR version 3.13 Quito
 Tuesday 3rd of May, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
