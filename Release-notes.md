@@ -1,3 +1,13 @@
+# Akvo RSR version 3.13.2 Quito (Hotfix 2)
+Tuesday 17th of May, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Under the hood
+
+### API crash when parameters are not necessary
+The API would crash for certain parameters which are not necessary, such as ```/rest/v1/project_extra/2649/?partners=273```. These parameters will now be ignored.
+
+Github issue: [#2171](https://github.com/akvo/akvo-rsr/issues/2171).
+
 # Akvo RSR version 3.13.1 Quito (Hotfix)
 Wednesday 11th of May, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
