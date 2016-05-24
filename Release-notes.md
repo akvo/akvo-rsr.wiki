@@ -1,3 +1,13 @@
+# Akvo RSR version 3.13.3 Quito (Hotfix 3)
+Tuesday 24th of May, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### RSR Up crashes because of changed endpoint
+An API endpoint that was used by Up used to be able to accept datetimes, but due to a change in date validation datetimes were not accepted anymore, only dates.
+
+Github issue: [#1774](https://github.com/akvo/akvo-rsr/issues/1774).
+
 # Akvo RSR version 3.13.2 Quito (Hotfix 2)
 Tuesday 17th of May, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
