@@ -1,4 +1,5 @@
 ## Primary authors
+- Damien Allen
 - Malte Beckmann
 - Gabriel Brady
 - Kasper Brandt
