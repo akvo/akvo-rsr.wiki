@@ -1,3 +1,92 @@
+# Akvo RSR version 3.14 Riga
+Monday 6th of June, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## New & Noteworthy
+
+### Edit and remove project updates
+It is now possible to edit and delete your own project updates through the 'My updates' section in MyRSR. 
+
+Previously we had a time limit of 30 minutes after placing the update in which in was possible to edit your update. This time limit has now been removed, and in addition the option to delete an update has been added.
+
+Github issue: [#2191](https://github.com/akvo/akvo-rsr/issues/2191).
+
+### Small project editor improvements
+Several small improvements have been made in the project editor:
+
+- Changed the link for looking up a latitude and longitude to [http://www.latlong.net/](http://www.latlong.net/);
+- The datepickers now allow for a year selection;
+- The 'add organisation' pop-up has been improved, and the newly added organisation is now automatically selected.
+
+Github issues: [#1995](https://github.com/akvo/akvo-rsr/issues/1995) and [#1999](https://github.com/akvo/akvo-rsr/issues/1999).
+
+### Further alignment with IATI standard
+Several areas of RSR did not completely align with the IATI standard yet. We have now changed the following fields in order to further align with IATI:
+
+- Project currency now supports all currencies available in IATI (instead of only Euros and US Dollars);
+- Project status has been converted to IATI statuses. This was already done during the IATI export and import, therefore it makes more sense to use the same statuses in RSR as well;
+- The country field is removed from the location model in the project editor, and converted to the recipient country model.
+
+All original fields will still be available through the API, for legacy support.
+
+Github issues: [#1801](https://github.com/akvo/akvo-rsr/issues/1801), [#1804](https://github.com/akvo/akvo-rsr/issues/1804) and [#2189](https://github.com/akvo/akvo-rsr/issues/2189).
+
+### Plan Finland custom report
+A custom report for Plan Finland has been added to the 'My reports' section. This report will only be visible for Plan Finland users and general superusers.
+
+Github issue: [#2194](https://github.com/akvo/akvo-rsr/issues/2194).
+
+### Project title in My projects links to project editor
+A small change in the My projects section now makes sure that the user is directed to the project editor when the project title is clicked, but only when the user has the rights to edit projects. Otherwise, the project title will still link to the project page.
+
+Github issue: [#2176](https://github.com/akvo/akvo-rsr/issues/2176).
+
+### Completed and cancelled projects cannot be edited or updated
+We've disabled the abilty to place project updates or edit a project with the 'Completed' or 'Cancelled' status.
+
+Github issues: [#2006](https://github.com/akvo/akvo-rsr/issues/2006) and [#2149](https://github.com/akvo/akvo-rsr/issues/2149).
+
+### Removed 'IATI' and 'XML' export from project page
+Underneath the 'Export data' options on the project page there used to be an IATI and an XML link (the latter would point to the API). These have now been removed, leaving RSS and JSON in this list.
+
+Github issue: [#2033](https://github.com/akvo/akvo-rsr/issues/2033). 
+
+## Bug fixes
+
+### Show project documents on project page
+In the footer on the project page, it should show the project documents. However, due to a bug these were never shown. This has now been resolved.
+
+Github issue: [#2197](https://github.com/akvo/akvo-rsr/issues/2197).
+
+### IATI import fixes
+Several small bugs in the IATI import have been addressed:
+
+- The humanitarian field always gave an error when it is not present in the IATI XML;
+- Organisation information is not overwritten anymore when the organisation has a different content owner.
+
+Github issues: [#2042](https://github.com/akvo/akvo-rsr/issues/2042) and [#2167](https://github.com/akvo/akvo-rsr/issues/2167).
+
+## Under the hood
+
+### Unit tests for the IATI import and export
+We have added several unit tests for the IATI import and export, in order to automatically test if generating and importing IATI XML files still works.
+
+Github issue: [#2170](https://github.com/akvo/akvo-rsr/issues/2170).
+
+### Updated /auth/token/ endpoint for RSR Up
+The ```/auth/token/``` endpoint has been updated to also support JSON, and the projects that the user can edit are now supplied in a list.
+
+Github issue: [#2168](https://github.com/akvo/akvo-rsr/issues/2168).
+
+### Removed unused fields for Akvo Pages
+The 'About box text' and 'About box image' for Akvo Pages are not relevant anymore, and have therefore been removed from the (old) admin.
+
+Github issue: [#2053](https://github.com/akvo/akvo-rsr/issues/2053).
+
+### Cleanup scripts
+Two new management scripts have been added for the cleanup of empty projects, and spam user accounts.
+
+Github issues: [#1753](https://github.com/akvo/akvo-rsr/issues/1753) and [#2003](https://github.com/akvo/akvo-rsr/issues/2053).
+
 # Akvo RSR version 3.13.3 Quito (Hotfix 3)
 Tuesday 24th of May, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
