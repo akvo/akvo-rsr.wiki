@@ -1,3 +1,13 @@
+# Akvo RSR version 3.14.1 Riga (Hotfix)
+Monday 13th of June, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## Bug fixes
+
+### Remove location filter on Akvo Pages
+The updates listing page on Akvo Pages would crash after the v3.14 release, because we still tried to filter on countries (which had been removed in this release). This has now been resolved.
+
+Github issue: [#2245](https://github.com/akvo/akvo-rsr/issues/2245).
+
 # Akvo RSR version 3.14 Riga
 Monday 6th of June, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
