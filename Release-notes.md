@@ -17,13 +17,6 @@ The results framework in RSR now has several new options:
 
 Github issues: [#2185](https://github.com/akvo/akvo-rsr/issues/2185), [#2257](https://github.com/akvo/akvo-rsr/issues/2257), [#1956](https://github.com/akvo/akvo-rsr/issues/1956), [#2272](https://github.com/akvo/akvo-rsr/issues/2272), [#2267](https://github.com/akvo/akvo-rsr/issues/2267), [#2182](https://github.com/akvo/akvo-rsr/issues/2182), [#2300](https://github.com/akvo/akvo-rsr/issues/2300) and [#2181](https://github.com/akvo/akvo-rsr/issues/2181).
 
-### Remove old Tastypie API
-We have removed the old Tastpie API, that used to be accessible at ```/api/v1/```. Since there are still partners using this API, we have routed the old requests to use the new API (available at ```/rest/v1/```) and minimised the changes in the responses, so that partners will still be able to use the same links as before.
-
-In addition, we have replicated the old ```/api/v1/right_now_in_akvo/``` endpoint - which is used on Akvo's website - in the new API: ```/rest/v1/right_now_in_akvo/```. The old endpoint is also routed to the new API and shows the same information.
-
-Github issues: [#1636](https://github.com/akvo/akvo-rsr/issues/1636) and [#2262](https://github.com/akvo/akvo-rsr/issues/2262).
-
 ### Show all updates of my organisation in 'My updates'
 In the 'My updates' tab of MyRSR, it is now possible to view, edit and delete all updates of a user's organisation, in case the user is an admin of an organisation. Otherwise, the user will only see his own updates.
 
@@ -66,7 +59,7 @@ The organisation location would previously show on the project page. However, so
 
 Github issue: [#2242](https://github.com/akvo/akvo-rsr/issues/2242).
 
-### SUpport Markdown in the project summary
+### Support Markdown in the project summary
 In all description fields Markdown was already supported, except for the project summary. We've now added Markdown support for the project summary as well.
 
 Github issue: [#2268](https://github.com/akvo/akvo-rsr/issues/2268).
@@ -121,6 +114,13 @@ On a project's hierarchy page, we previously showed all projects linked to a pro
 Github issue: [#2270](https://github.com/akvo/akvo-rsr/issues/2270).
 
 ## Under the hood
+
+### Remove old Tastypie API
+We have removed the old Tastpie API, that used to be accessible at ```/api/v1/```. Since there are still partners using this API, we have routed the old requests to use the new API (available at ```/rest/v1/```) and minimised the changes in the responses, so that partners will still be able to use the same links as before.
+
+In addition, we have replicated the old ```/api/v1/right_now_in_akvo/``` endpoint - which is used on Akvo's website - in the new API: ```/rest/v1/right_now_in_akvo/```. The old endpoint is also routed to the new API and shows the same information.
+
+Github issues: [#1636](https://github.com/akvo/akvo-rsr/issues/1636) and [#2262](https://github.com/akvo/akvo-rsr/issues/2262).
 
 ### New 500 page
 A new 500 page is in place. Previously, only an 'Internal server error' message would show. However, we now show a nice error page.
