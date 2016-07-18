@@ -1,3 +1,162 @@
+# Akvo RSR version 3.15 Suva
+Monday 18th of July, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## New & Noteworthy
+
+### Results framework improvements
+The results framework in RSR now has several new options:
+
+- It is possible to order results and indicators;
+- Indicators with 'percentage' as the measure will aggregate to the parent project using the average of the child projects;
+- New options for enabling or disabling aggregations to the parent project;
+- M&E Managers are able to approve or edit any indicator update on their projects;
+- It is possible to add data to indicators for private projects;
+- The results framework will scroll up to show the indicator periods in the main panel when an indicator is selected;
+- A warning in the project editor for parent projects which indicates that editing or deleting results will have the same effect in the child projects;
+- The styling of actual value comments in the 'My results' tab has been improved.
+
+Github issues: [#2185](https://github.com/akvo/akvo-rsr/issues/2185), [#2257](https://github.com/akvo/akvo-rsr/issues/2257), [#1956](https://github.com/akvo/akvo-rsr/issues/1956), [#2272](https://github.com/akvo/akvo-rsr/issues/2272), [#2267](https://github.com/akvo/akvo-rsr/issues/2267), [#2182](https://github.com/akvo/akvo-rsr/issues/2182), [#2300](https://github.com/akvo/akvo-rsr/issues/2300) and [#2181](https://github.com/akvo/akvo-rsr/issues/2181).
+
+### Remove old Tastypie API
+We have removed the old Tastpie API, that used to be accessible at ```/api/v1/```. Since there are still partners using this API, we have routed the old requests to use the new API (available at ```/rest/v1/```) and minimised the changes in the responses, so that partners will still be able to use the same links as before.
+
+In addition, we have replicated the old ```/api/v1/right_now_in_akvo/``` endpoint - which is used on Akvo's website - in the new API: ```/rest/v1/right_now_in_akvo/```. The old endpoint is also routed to the new API and shows the same information.
+
+Github issues: [#1636](https://github.com/akvo/akvo-rsr/issues/1636) and [#2262](https://github.com/akvo/akvo-rsr/issues/2262).
+
+### Show all updates of my organisation in 'My updates'
+In the 'My updates' tab of MyRSR, it is now possible to view, edit and delete all updates of a user's organisation, in case the user is an admin of an organisation. Otherwise, the user will only see his own updates.
+
+Github issue: [#2220](https://github.com/akvo/akvo-rsr/issues/2220).
+
+### Allow updates on private projects
+It is now possible to place updates on private projects. These private projects, and their updates, will not be shown on RSR if you do not have the access to view them, but they could serve as internal communication or as a way to setup a complete project with updates before making the project public on RSR.
+
+Github issue: [#2299](https://github.com/akvo/akvo-rsr/issues/2299).
+
+### Sector codes in the project editor
+The sector codes are no longer mandatory for RSR in the project editor. In addition, when the DAC-3 or DAC-5 vocabularies are chosen, the sector code field will change into a dropdown to select the DAC-3 or DAC-5 codes respectively.
+
+Github issue: [#2223](https://github.com/akvo/akvo-rsr/issues/2223).
+
+### Always mark mandatory fields as mandatory
+A small change in the way validation sets work has been implemented: in case a model is mandatory (e.g. partnerships), then the mandatory fields of this model will always show as mandatory.
+
+Previously, these fields would only show mandatory when one of the fields within the model was filled in.
+
+Github issue: [#2229](https://github.com/akvo/akvo-rsr/issues/2229).
+
+### Removed end date check for user invitations
+User invitations used to be valid for one week. However, since we've noticed that a lot of users only accepted their invitation after more than a week, we have removed this validation completely, making the user invitations valid forever.
+
+Github issue: [#2250](https://github.com/akvo/akvo-rsr/issues/2250).
+
+### Edit completed or cancelled projects
+In the previous release we introduced a change that did not allow for partners to edit completed or cancelled projects. However, this gave partners more issues than expected and therefore these changes have been undone.
+
+Github issue: [#2263](https://github.com/akvo/akvo-rsr/issues/2263).
+
+### Countries in the project editor
+We have removed the country code of the countries in the project editor, and in addition the countries will be listed alphabetically by name.
+
+Github issue: [#2278](https://github.com/akvo/akvo-rsr/issues/2278).
+
+### Removed organisation location from project page
+The organisation location would previously show on the project page. However, some users confused this with the project's location and therefore the organisation's location has been removed.
+
+Github issue: [#2242](https://github.com/akvo/akvo-rsr/issues/2242).
+
+### SUpport Markdown in the project summary
+In all description fields Markdown was already supported, except for the project summary. We've now added Markdown support for the project summary as well.
+
+Github issue: [#2268](https://github.com/akvo/akvo-rsr/issues/2268).
+
+### Allow '0' as funding amount
+We did not allow for an empty or ```0``` as a funding amount for funding partners. This has now been changed, so that a funding partner can also have ```0``` as a funding amount (in case the funding of the partner is unknown, for example).
+
+Github issue: [#2269](https://github.com/akvo/akvo-rsr/issues/2269).
+
+### Hide delete button for certain partnerships
+In case someone is editing partnerships in the project editor, the delete button will be hidden in case this partnership is the only partnership that allows the user to edit the project.
+
+There were numerous cases in which a user would remove a partnership and thereby also losing the ability to edit the project. By hiding the delete button in these cases, we now prevent the user from deleting these partnerships.
+
+Github issue: [#2226](https://github.com/akvo/akvo-rsr/issues/2226).
+
+## Bug fixes
+
+### Alignment of error message in project editor
+The alignment of the error messages in the project editor (for instance, when a project cannot be published) was incorrect. This has now been resolved.
+
+Github issue: [#2224](https://github.com/akvo/akvo-rsr/issues/2224).
+
+### Alignment of table in the report tab
+On the report tab of the project page, the column width of the descriptions was a bit too small for the description headers. These have now been made wider in order to display the description header correctly.
+
+Github issue: [#2266](https://github.com/akvo/akvo-rsr/issues/2266).
+
+### Uploading documents in project editor
+Uploading documents in the project editor would, in certain scenarios, cause buggy behaviour. This has now been resolved.
+
+Github issue: [#2228](https://github.com/akvo/akvo-rsr/issues/2228).
+
+### Access for organisation admins to the organisation admin
+In the RSR backend, the organisation admins did not have access rights to edit all fields. This has now been resolved, so that organisation admins can now also fill in any IATI related field for organisations.
+
+Github issue: [#2261](https://github.com/akvo/akvo-rsr/issues/2261).
+
+### Old project update admin crashing
+Whenever the old project update admin was accessed, it would crash. This has now been resolved. 
+
+Github issue: [#2276](https://github.com/akvo/akvo-rsr/issues/2276).
+
+### Change the user group to an existing group
+In case the permissions of a user would change to a user - organisation - group combination which already existed, an ```IntegrityError``` would be raised, because it is not allowed to have two similar employments. We have changed this so that the error is caught and the user will see a nice warning message on the "User management" page in MyRSR now.
+
+Github issue: [#2274](https://github.com/akvo/akvo-rsr/issues/2274).
+
+### Do not show unpublished projects in the hierarchy
+On a project's hierarchy page, we previously showed all projects linked to a project, even though they could be unpublished or private projects. We have changed this so that only published and public projects are shown now.
+
+Github issue: [#2270](https://github.com/akvo/akvo-rsr/issues/2270).
+
+## Under the hood
+
+### New 500 page
+A new 500 page is in place. Previously, only an 'Internal server error' message would show. However, we now show a nice error page.
+
+Github issue: [#2218](https://github.com/akvo/akvo-rsr/issues/2218).
+
+### Travis and Coveralls setup
+We have setup Travis CI and Coveralls in order to have a better grip on our unit tests and the coverage of these tests.
+
+Github issue: [#2216](https://github.com/akvo/akvo-rsr/issues/2216).
+
+### Add multiple testing scripts
+As a start with improved unit testing, we have included several new unit tests, such as tests to check whether the API resources as used by RSR Up still work. In addition, several unit tests for the results framework are now in place.
+
+Github issue: [#2205](https://github.com/akvo/akvo-rsr/issues/2205).
+
+### Non-unicode location data
+Whenever non-unicode location data was entered in the project editor, this would give an error in Sentry. The user would still see a nice error in the project editor, but the error is now caught in the backend as well.
+
+Github issue: [#2275](https://github.com/akvo/akvo-rsr/issues/2275).
+
+### Invalid query parameters cause internal server error
+In the API, when supplying the ```filter``` parameter with incorrect details, an internal server error would be returned. We have now changed this so that a normal response is returned including the cause of the error.
+
+Github issue: [#2291](https://github.com/akvo/akvo-rsr/issues/2291).
+
+### Corrupt images cause internal server error
+In the API, when trying to fetch a project or project update with a corrupt image file, an internal server error would be returned. We have now changed this so that the image will not be returned, but ```null``` will be returned instead.
+
+Github issue: [#2291](https://github.com/akvo/akvo-rsr/issues/2291).
+
+### Password protection for test environments
+We have added a warning and a password pop-up for our test environments. This was done so that it is clear to users that they're not actually viewing live data, but test data. Once a password is filled in, the warning will not show for a week.
+
+Github issue: [#2225](https://github.com/akvo/akvo-rsr/issues/2225).
+
 # Akvo RSR version 3.14.1 Riga (Hotfix)
 Monday 13th of June, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
