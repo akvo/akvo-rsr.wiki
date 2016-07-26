@@ -9,13 +9,14 @@ The results framework in RSR now has several new options:
 - It is possible to order results and indicators;
 - Indicators with 'percentage' as the measure will aggregate to the parent project using the average of the child projects;
 - New options for enabling or disabling aggregations to the parent project;
+- It is possible to set indicator periods as the default periods for all indicators;
 - M&E Managers are able to approve or edit any indicator update on their projects;
 - It is possible to add data to indicators for private projects;
 - The results framework will scroll up to show the indicator periods in the main panel when an indicator is selected;
 - A warning in the project editor for parent projects which indicates that editing or deleting results will have the same effect in the child projects;
 - The styling of actual value comments in the 'My results' tab has been improved.
 
-Github issues: [#2185](https://github.com/akvo/akvo-rsr/issues/2185), [#2257](https://github.com/akvo/akvo-rsr/issues/2257), [#1956](https://github.com/akvo/akvo-rsr/issues/1956), [#2272](https://github.com/akvo/akvo-rsr/issues/2272), [#2267](https://github.com/akvo/akvo-rsr/issues/2267), [#2182](https://github.com/akvo/akvo-rsr/issues/2182), [#2300](https://github.com/akvo/akvo-rsr/issues/2300) and [#2181](https://github.com/akvo/akvo-rsr/issues/2181).
+Github issues: [#2185](https://github.com/akvo/akvo-rsr/issues/2185), [#2257](https://github.com/akvo/akvo-rsr/issues/2257), [#1956](https://github.com/akvo/akvo-rsr/issues/1956), [#2272](https://github.com/akvo/akvo-rsr/issues/2272), [#2267](https://github.com/akvo/akvo-rsr/issues/2267), [#2182](https://github.com/akvo/akvo-rsr/issues/2182), [#2300](https://github.com/akvo/akvo-rsr/issues/2300), [#2179](https://github.com/akvo/akvo-rsr/issues/2179) and [#2181](https://github.com/akvo/akvo-rsr/issues/2181).
 
 ### Show all updates of my organisation in 'My updates'
 In the 'My updates' tab of MyRSR, it is now possible to view, edit and delete all updates of a user's organisation, in case the user is an admin of an organisation. Otherwise, the user will only see his own updates.
@@ -75,6 +76,11 @@ In case someone is editing partnerships in the project editor, the delete button
 There were numerous cases in which a user would remove a partnership and thereby also losing the ability to edit the project. By hiding the delete button in these cases, we now prevent the user from deleting these partnerships.
 
 Github issue: [#2226](https://github.com/akvo/akvo-rsr/issues/2226).
+
+### French translations
+French translations have been added for the most important parts of RSR. Not completely everything is translated, but the most vital parts of RSR now have a French translation.
+
+Github issue: [#2000](https://github.com/akvo/akvo-rsr/issues/2000).
 
 ## Bug fixes
 
