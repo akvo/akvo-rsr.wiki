@@ -1,32 +1,28 @@
-_Last updated:_ Wednesday 18th of May, by [@KasperBrandt](https://github.com/KasperBrandt)
+_Last updated:_ Wednesday 27th of July, by [@KasperBrandt](https://github.com/KasperBrandt)
 
-## Next release
-* _Name:_ v3.14 Riga
-* _Planned for:_ Monday 13th of June
-* _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/3.14%20Riga)
+# Upcoming features
+## Removal of donations
+We will remove the donation feature as it currently is implemented, since we cannot guarantee that it will keep working as it currently does and, in addition, the feature is nearly not used. Instead, we will provide the option to supply a link to an external donation platform, so that any organisation can setup their own donation page without the need for RSR.
 
-### Edit and delete project updates
-Currently we have a timeframe of 20 minutes after placing an update to edit the update. We will remove this time limit and will allow a user to always edit their own updates. In addition, it will become possible to delete your own updates as well, in order to have full control over your own data.
+A downside of this change is that donation will not be automatically visible on RSR anymore, but will have to be manually added as a funding partner of a project.
 
-### Better IATI integration
-There are several areas in which RSR is not fully aligned to IATI yet: statuses, currencies and countries. We will fully align this with IATI.
+## Better overview roles and permissions
+The 'User management' page of MyRSR will receive an update, since it is not completely clear at the moment. Users without an employment do not show up in the results, and the employments of one user are shown separately, making it hard to see which user is connected to which organisation(s).
 
-### Small project editor improvements
-There are currently several small issues or improvements for in the project editor, such as a year selector for datepickers and better descriptions of non-DAC sector codes.
+## Results monitoring improvements
+In order to get a better grip and a better view on results monitoring, the results framework will be improved. M&E Manager need a better overview on the full results framework of a project and for Project officers it should become easier to fill in only the results that are relevant for them.
 
-### Plan Finland custom report
-We will implement a custom report for Plan Finland, which will show a hierarchy over 3 levels of projects (grandparent, parent and child projects). Plan Finland users will be able to generate this report from the 'My reports' section.
+## Consistency in search results
+There are several search fields within RSR: on the project listing page, in MyRSR, in the project editor, etc. Some of these search fields have different behaviour, making it hard to look up exactly what the user is looking for. Therefore, the consistency between these fields should be synchronised.
 
-### Small IATI import bugs
-The IATI import has some small bugs concerning the IATI v2.02 ```humanitarian``` field and unrecognised country codes. These bugs will be fixed.
+## SSL certificates
+Even though RSR has had the possibility to login from day one, it has never had an SSL certificate. This makes logging into RSR not safe and therefore this will be addressed.
 
-### Project title in My projects
-Clicking the project title in the My projects section of MyRSR currently directs the user to the project page. To many users this is confusing and we will change the link to point to the project editor, if the user has editing rights for the project.
+## Results data entry in RSR Up
+RSR's mobile app, RSR Up, will get the possibility to update results data, in addition to the traditional narrative updates.
 
-## Later release
-* _Name:_ v3.15 Suva
-* _Planned for:_ Monday 1st of August
-* _Overview of issues:_ [GitHub milestone overview](https://github.com/akvo/akvo-rsr/milestones/3.15%20Suva)
+## New visualisation of project hierarchy
+The current visualisation of the project hierarchy is somewhat limited. It is a simple visualisation that only takes into account the parent-child relationships, but this visualisation will be extended with more information and a better looking interface.
 
-### Removal of donations
-We will remove the donation feature as it currently is implemented, since we can not guarantee that it will keep working as it currently does and the feature is not used that often. Instead, we will provide the option to supply a link to an external donation platform, so that any organisation can setup their own donation page without the need for RSR.
+## My organisation section in MyRSR
+It is currently not possible to manage organisations in MyRSR. A feature that is often requested and also very much needed when filling in IATI data, since it is now also possible to create an IATI organisation file within RSR. Therefore a new 'My organisations' section will be added within MyRSR.
