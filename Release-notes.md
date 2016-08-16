@@ -1,3 +1,51 @@
+# Akvo RSR version 3.15.1 Suva (Hotfix)
+Tuesday 18th of August, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
+
+## New & Noteworthy
+
+### Admin permissions
+Previously, users with the M&E Managers role would have special permissions in the results framework (e.g. unlock indicator periods, approve indicator updates). However, Admins that do not have all permissions for their projects seemed odd and therefore Admins now have all permissions in the results framework as well.
+
+Similarly, Admins were not able to do everything they wanted in the User management section in MyRSR. For instance, actions on themselves (e.g. set yourself to a different role) were not possible. We have now changed the permissions for Admins on this page as well, so that they're in full control.
+
+Github issues: [#2326](https://github.com/akvo/akvo-rsr/issues/2326) and [#2321](https://github.com/akvo/akvo-rsr/issues/2321).
+
+## Bug fixes
+
+### My updates page crash
+In certain scenarios (users with multiple Admin employments), the 'My updates' page in MyRSR would crash because of a bug in the code. This has now been resolved.
+
+Github issue: [#2328](https://github.com/akvo/akvo-rsr/issues/2328).
+
+### Language is mandatory for IATI
+An IATI check that was missing so far, is that each project should have a default language specified. We have now added this check to the IATI checks and made the language field mandatory for any IATI validation set.
+
+Github issue: [#2320](https://github.com/akvo/akvo-rsr/issues/2320).
+
+### Cordaid import fixes
+For every Cordaid import, we would get two standard errors. One was concerning the sponsor partners and business units, which would fail if a certain business unit did not exist. Also, the codes used by Cordaid for the ```default tied status``` are longer than the IATI codes used in v2.02, so we now allow longer codes for this to at least store their values.
+
+Github issue: [#2333](https://github.com/akvo/akvo-rsr/issues/2333).
+
+## Under the hood
+
+### Allow 'offset' parameter in ```/api/v1/```
+The old API has a different pagination system than the one used in Django Rest Framework. Instead of working with a ```page``` parameter, the old TastyPie API used an ```offset``` parameter. This has now been implemented.
+
+Github issue: [#2329](https://github.com/akvo/akvo-rsr/issues/2329).
+
+### Test coverage to 100%
+We have implemented unit tests, mainly for the IATI imports, exports and checks. There are still a lot of tests missing, but since we now ignore a large part of RSR (e.g. the ```rsr``` and ```rest``` folders), the test coverage is up to 100%.
+
+Also, builds on Travis will fail from now on when the test coverage is lower than 100%.
+
+Github issue: [#2312](https://github.com/akvo/akvo-rsr/issues/2312).
+
+### Change RSR maintainers
+In the RSR settings, we have replaced Kasper Brandt with Paul Burt as an RSR maintainer, since Kasper will be leaving Akvo as of September 2016.
+
+Github issue: [#2322](https://github.com/akvo/akvo-rsr/issues/2322).
+
 # Akvo RSR version 3.15 Suva
 Monday 18th of July, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
