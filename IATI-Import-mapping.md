@@ -1,3 +1,18 @@
+# Mandatory fields
+There are several fields which are mandatory in order to publish your project in RSR, using IATI import:
+- IATI identifier;
+- Title;
+- Subtitle (special description type, or otherwise copied from ```title```);
+- Status (not 'Suspended');
+- (Planned or actual) Start date;
+- Photo (```document-link``` with an image file);
+- At least one funding, implementing or accountable participating organisation;
+- Project plan summary (a ```description```);
+- Goals overview (a ```description``` with type 2);
+- A location with latitude and longitude;
+- A budget item.
+
+# Mapping
 ## IATI activities ```<iati-activities>```
 This node contains information about the data set and is not directly mapped to elements within the RSR data structure. In order to import an IATI file into RSR, the ```version``` attribute is required and needs to be a valid IATI version. All IATI versions up to 2.02 are supported in RSR.
 
