@@ -1,7 +1,7 @@
 ## Requirements
 The current implementation of the IATI import allows any IATI file to be imported into Akvo RSR, just as long as the following requirements are met:
 
-1. The IATI file is a valid IATI XML file, and has a correct IATI version specified (all versions up to 2.01 are currently supported in RSR).
+1. The IATI file is a valid IATI XML file, and has a correct IATI version specified (all versions up to 2.02 are currently supported in RSR).
 2. The reporting organisation as specified in the IATI file is an existing RSR organisation that is allowed to import projects.
 
 ## How to import
