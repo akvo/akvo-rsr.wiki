@@ -1,5 +1,5 @@
 ## IATI activities ```<iati-activities>```
-This node contains information about the data set and is not directly mapped to elements within the RSR data structure. In order to import an IATI file into RSR, the ```version``` attribute is required and needs to be a valid IATI version. All IATI versions up to 2.01 are supported in RSR.
+This node contains information about the data set and is not directly mapped to elements within the RSR data structure. In order to import an IATI file into RSR, the ```version``` attribute is required and needs to be a valid IATI version. All IATI versions up to 2.02 are supported in RSR.
 
 If the IATI file contains Akvo specific fields, please indicate the Akvo namespace as an attribute in this node: ```xmlns:akvo="http://akvo.org/iati-activities"```.
 
@@ -115,14 +115,7 @@ If the partner is providing funding for the project, then the total amount provi
 In case the ```akvo:funding-amount``` attribute is not specified, we will calculate the funding amount by dividing the total budget amount by the number of funding partners. E.g. a project with a total budget of €100,000 and 2 funding partners will result in a funding amount of €50,000 for each funding partner.
 
 ## Activity Status ```<activity-status>```
-The activity status is mapped to the project status field within RSR. The following conversion is used to map an IATI status to RSR statuses:
-
-1. Needs funding
-2. Active
-3. Complete
-4. Complete
-5. Cancelled
-6. Archived
+The structure for the project status in RSR is directly adopted from the IATI structure of the activity status.
 
 ## Activity Date ```<activity-date>```
 We have adopted the 4 types of activity date from IATI in RSR: start and end, actual and planned. Do note that the planned end date must always occur after the planned start date, and similar for the actual dates.
