@@ -14,7 +14,7 @@ If you have never used Vagrant or the RSR Vagrant development environment, follo
 
 ### Using the environment
 
-* Run `vagrant up` to get the Vagrant machine running. Run `vagrant provision` to provision the VM with images and a test database. These commands can also be combined in `vagrant up --provision`.
+* Run `vagrant up` to get the Vagrant machine running. Run `vagrant provision` to provision the VM with images and a test database. These commands can also be combined in `vagrant up --provision`.  The box provided for development is a virtualbox one. If you have `lxc` installed, `vagrant` try to use that.  You can explicitly specify the provider ( `vagrant up --provision --provider virtualbox` ) and avoid this. 
 * When you are done developing, run `vagrant halt` to shut down the virtual machine, or it'll just sit there consuming system resources.
 * Run `vagrant ssh` to ssh into the virtual machine. You will then be logged in as the `vagrant` user, who can use sudo without a password.
 * The RSR application information is in `/var/akvo/rsr/`
