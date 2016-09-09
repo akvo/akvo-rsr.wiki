@@ -15,7 +15,7 @@
 4. Boot up Vagrant, and visit [http://rsr.localdev.akvo.org](http://rsr.localdev.akvo.org), which should display a local version of RSR.
     ```bash
     $ cd vagrant
-    $ vagrant up --provision
+    $ vagrant up --provision  #  Specify --provider virtualbox if vagrant tries to use lxc
     ```
     Note that the last step can take a while when it's run for the first time, since all dependencies and a test database will be downloaded.
 
