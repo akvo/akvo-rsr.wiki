@@ -1,3 +1,39 @@
+# Akvo RSR version 3.16 Tegucigalpa 
+Thursday 29th of September, 2016 [@nadiagorchakova](https://github.com/nadiagorchakova)
+
+## New & Noteworthy
+
+### IATI reporting on "actual value comment"
+
+Before the release, the IATI field 'Actual Value comment' (actual_comment) was not available for input through My RSR - My results. Instead, there was a field 'Value Description' there. If a user inputed comment for a chosen indicator value in 'Value Description', it did not update actual_comment. 
+Since these two fields have similar purpose, user input in 'Value Description' is now defaulted in 'Actual Value comment' (actual_comment). It will be further used in IATI export.
+
+Github issue [#2342](https://github.com/akvo/akvo-rsr/issues/2342).
+
+
+## Bug fixes:
+
+### Unnecessary migrations are created for IatiImport.mapper_prefix
+
+Github issue [#2371](https://github.com/akvo/akvo-rsr/issues/2371).
+
+### Mandatory fields in Project Focus
+
+The progress bar in Project Focus section of the Project Editor should work fine now. It should turn yellow once all mandatory fields are populated.
+
+Github issue: [#2351](https://github.com/akvo/akvo-rsr/issues/2351).
+
+
+## Performance improvements
+
+### RSR Results performance
+
+Loading results framework with complex hierarchies should be much faster now.
+
+Github issue: [#2378](https://github.com/akvo/akvo-rsr/pull/2378).
+
+
+
 # Akvo RSR version 3.15.1 Suva (Hotfix)
 Tuesday 18th of August, 2016 [@KasperBrandt](https://github.com/KasperBrandt)
 
