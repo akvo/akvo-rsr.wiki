@@ -5,7 +5,7 @@ Thursday 29th of September, 2016 [@nadiagorchakova](https://github.com/nadiagorc
 
 ### IATI reporting on "actual value comment"
 
-Before the release, the IATI field 'Actual Value comment' (actual_comment) was not available for input through My RSR - My results. Instead, there was a field 'Value Description' there. If a user inputed comment for a chosen indicator value in 'Value Description', it did not update actual_comment. 
+Before the release, the IATI field 'Actual Value comment' (actual_comment) was not available for input through My RSR - My results. Instead, there was a field 'Value Description' there. If a user inputted comment for a chosen indicator value in 'Value Description', it did not update actual_comment. 
 Since these two fields have similar purpose, user input in 'Value Description' is now defaulted in 'Actual Value comment' (actual_comment). It will be further used in IATI export.
 
 Github issue [#2342](https://github.com/akvo/akvo-rsr/issues/2342).
@@ -19,7 +19,7 @@ Github issue [#2371](https://github.com/akvo/akvo-rsr/issues/2371).
 
 ### Mandatory fields in Project Focus
 
-The progress bar in Project Focus section of the Project Editor should work fine now. It should turn yellow once all mandatory fields are populated.
+The progress bar in Project Focus section of the Project Editor should work fine now. It should turn green once all mandatory fields are populated.
 
 Github issue: [#2351](https://github.com/akvo/akvo-rsr/issues/2351).
 
