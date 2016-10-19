@@ -1,3 +1,39 @@
+# Akvo RSR version 3.17 Ulaanbaatar 
+Thursday 20th of October, 2016 [@nadiagorchakova](https://github.com/nadiagorchakova)
+
+## New & Noteworthy
+
+### 'Donate' button removed 
+
+We have removed an option to make donations through Akvo since it was a significant admin overhead for us. Most importantly, the feature was barely used by partners. 
+There is an option now to embed a link to an external platform to collect donations. 
+Data on all donations made in the past for current and completed projects will still be shown in the Finance tab.
+
+Github issue [#1885] (https://github.com/akvo/akvo-rsr/issues/1885)
+
+## Improvements
+
+### Check on the size of uploaded image
+
+Previously, if the size of an uploaded image was too big (more than 2MB), an RSR update failed silently without producing any error message. 
+From now on, a user will receive an error message and an update will not fail. A user will have an opportunity to resize the image and try uploading it again. 
+
+Github issue [#2040] (https://github.com/akvo/akvo-rsr/issues/2040)
+
+
+
+## Bug fixes
+
+### [#1577] (https://github.com/akvo/akvo-rsr/issues/1577) Unknown file types will now give a proper error during posting.
+
+### [#2382] (https://github.com/akvo/akvo-rsr/issues/2382) A fix to the IATI transaction import problem.
+
+### [#2389] (https://github.com/akvo/akvo-rsr/issues/2389) RSR User management will not show what appeared to be 'duplicate employments' anymore
+
+### [2232] (https://github.com/akvo/akvo-rsr/issues/2232) RSR Test environment is not discoverable through Google anymore
+
+
+
 # Akvo RSR version 3.16 Tegucigalpa 
 Thursday 29th of September, 2016 [@nadiagorchakova](https://github.com/nadiagorchakova)
 
