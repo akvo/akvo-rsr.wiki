@@ -28,7 +28,7 @@ Github issue [#2040] (https://github.com/akvo/akvo-rsr/issues/2040)
 
 [#2389] (https://github.com/akvo/akvo-rsr/issues/2389) RSR User management will not show what appeared to be 'duplicate employments' anymore
 
-[2232] (https://github.com/akvo/akvo-rsr/issues/2232) RSR Test environment is not discoverable through Google anymore
+[#2232] (https://github.com/akvo/akvo-rsr/issues/2232) RSR Test environment is not discoverable through Google anymore
 
 
 
