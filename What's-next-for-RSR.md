@@ -1,10 +1,6 @@
 _Last updated:_ Wednesday 27th of July, by [@KasperBrandt](https://github.com/KasperBrandt)
 
 # Upcoming features
-## Removal of donations
-We will remove the donation feature as it currently is implemented, since we cannot guarantee that it will keep working as it currently does and, in addition, the feature is nearly not used. Instead, we will provide the option to supply a link to an external donation platform, so that any organisation can setup their own donation page without the need for RSR.
-
-A downside of this change is that donation will not be automatically visible on RSR anymore, but will have to be manually added as a funding partner of a project.
 
 ## Better overview roles and permissions
 The 'User management' page of MyRSR will receive an update, since it is not completely clear at the moment. Users without an employment do not show up in the results, and the employments of one user are shown separately, making it hard to see which user is connected to which organisation(s).
