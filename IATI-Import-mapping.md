@@ -222,3 +222,62 @@ Although not visualised on RSR itself, it is possible to store CRS++ data. This 
 
 ## FSS ```<fss>```
 Although not visualised on RSR itself, it is possible to store FSS data. This node has been implemented directly from IATI.
+
+# Partial imports
+Some data can be ignored when importing into RSR. This is done by setting the attribute ```akvo:import``` to a "falsey" value on the element that is to be ignored. **All elements** of that type and all data in child elements will be ignored when importing even if only one or a few of the elements are set to ```akvo:import="false"```, but it's best to set the attribute on all elements for clarity. Any data of the kind represented by the ignored elements already present in an RSR Project, if one already exists for the activity, is left unchanged.
+
+"Falsey" values are **false**, **0**, **no** and **f**.
+
+Ignoring on import is currently supported for the following elements: ```budget, contact-info, humanitarian-scope, legacy-data, location, participating-org, planned-disbursement, policy-marker, recipient-country, recipient-region, related-activity, result, sector``` and ```transaction```.
+
+### Example
+To leave out all information on locations a snippet of the XML could look like this:
+```xml
+        ...
+        <recipient-country code="AF" percentage="25" />
+        <recipient-country code="AG" percentage="25" />
+        <recipient-region code="489" vocabulary="1" percentage="25" />
+        <recipient-region code="289" vocabulary="1" percentage="25" />
+        <recipient-region code="A1" vocabulary="99" vocabulary-uri="http://example.com/vocab.html" percentage="100" />
+        <location ref="AF-KAN" akvo:import="false">
+            <location-reach code="1" />
+            <location-id vocabulary="G1" code="1453782" />
+            <name>
+                <narrative>Location name</narrative>
+            </name>
+            <description>
+                <narrative>Location description</narrative>
+            </description>
+            <activity-description>
+                <narrative>A description that qualifies the activity taking place at the location.</narrative>
+            </activity-description>
+            <administrative vocabulary="G1" level="1" code="1453782" />
+            <point srsName="http://www.opengis.net/def/crs/EPSG/0/4326">
+                <pos>31.616944 65.716944</pos>
+            </point>
+            <exactness code="1"/>
+            <location-class code="2"/>
+            <feature-designation code="ADMF"/>
+        </location>
+        <location ref="KH-PNH" akvo:import="false">
+            <location-reach code="1" />
+            <location-id vocabulary="G1" code="1821306" />
+            <name>
+                <narrative>Location #2 name</narrative>
+            </name>
+            <description>
+                <narrative>Location #2 description</narrative>
+            </description>
+            <activity-description>
+                <narrative>A description that qualifies the activity taking place at location #2</narrative>
+            </activity-description>
+            <administrative vocabulary="G1" level="1" code="1453782" />
+            <coordinates latitude="31.616944" longitude="65.716944" />
+            <exactness code="1"/>
+            <location-class code="2"/>
+            <feature-designation code="ADMF"/>
+        </location>
+        <sector vocabulary="2" code="111" percentage="50" />
+        <sector vocabulary="2" code="112" percentage="50" />
+        ...
+```
