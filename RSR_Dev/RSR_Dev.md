@@ -38,13 +38,13 @@ To start work on a feature branch develop, do your work then issue a PR to devel
 The flow looks like this:
 develop -> feature branch -> develop -> release candidate -> master
 
-'develop' works as integration branch. Work is then performed in feature branches named '#123-small-fix' where 123 is the Github issue number. The convention with a leading '#' was adopted since Waffle is happier that way.
+'develop' works as integration branch. Work is then performed in feature branches. See [here](https://github.com/akvo/akvo-rsr/wiki/RSR_Dev-Process-GitHub#branches) for naming conventions.
 
 ```bash
 $ git pull origin develop
-$ git checkout -b \#<issue number>-<short-description> origin/develop
+$ git checkout -b <branch-name> origin/develop
 $ git commit -m "[Fixes #<issue number>] Commit message"
-$ git push origin \#<issue number>-<short-description>
+$ git push origin <branch-name>
 ```
 
 
