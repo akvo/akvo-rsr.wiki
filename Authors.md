@@ -25,6 +25,8 @@
 - Loïc Sans
 - Anna-Marthe Sessink
 - Elizabeth Whiteside
+- Malin Wetter
+- Emelie Jakobsson
 
 ## Translation support
 - Malte Beckmann
