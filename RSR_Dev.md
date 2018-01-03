@@ -91,10 +91,61 @@ These scripts are supposed to be run from the vagrant box. The load.sh script ex
 Only loads new postgres data. Expects a postgres dump in data/dump/rsr.dump
 
 ### Django debug toolbar
-In the `66_local.conf` the Django debug toolbar can be enabled by uncommenting the relevant lines. 
+
+#### Enabling Django debug toolbar
+In the `66_local.conf` the Django debug toolbar (DDT) can be enabled by uncommenting the relevant lines. 
 
 **NOTE**: Provisioning will not work if the debug toolbar is enabled and it's very easy to forget
 that it's enabled!
+
+#### Debugging performance issues
+
+DDT comes with a bunch of panels to display information about the currently displayed view, a bunch of information being quite useful to debug performance issues. 
+
+![image](https://user-images.githubusercontent.com/315678/34520381-6142013c-f0ae-11e7-853e-bc7f9bab3c7a.png)
+
+The Time, SQL and Cache panel are particularly of interest when debugging performance related issues.  
+
+As, the names suggests, 
+- the Time panel displays information about the total time taken for the page to load
+- the SQL panel displays all the SQL queries performed while rendering the current page
+- the Cache panel displays information about cache hits and misses
+
+**NOTE**: All the information takes into account only the actions performed within the Django view being used to render the current page.  None of the AJAX requests on that page are included into the statistics displayed by DDT. 
+
+##### SQL Panel - DDT
+
+The SQL panel shows a very useful timeline of all the queries made
+
+![image](https://user-images.githubusercontent.com/315678/34521000-67b91cb4-f0b1-11e7-90d1-367b4b61355f.png)
+
+Clicking on each row in the timeline, expands to show the actual queries, and the Python code which triggered the query. 
+
+![image](https://user-images.githubusercontent.com/315678/34521129-1eeb5dfc-f0b2-11e7-97b7-5eaea5446c87.png)
+
+
+#### Debugging slow AJAX calls
+
+DDT is quite effective in finding reasons for slowness within the view that's rendering the current page, but apparently not very helpful for debugging performance issues within the AJAX calls made on the page.  How do we debug these?
+
+- First, use the [Network tab of the Developer console](#network-tab---developer-console) to figure out which AJAX calls are slowing things down.
+- Then, use the Django Debug Toolbar on the Django Rest Framework UI!  For the slow request identified above, right click and copy the URL and open it in a new tab, without the `format=json` or `format=xml` argument to load up the DRF UI. If you have DDT enabled, it should show up on this page with the statistics for the end-point in question. 
+- Debug and improve performance
+- Profit!
+
+### Performance improvements
+
+As the data in RSR is growing, we will discover code paths that are slow, and can be optimized. The fixes are usually small - a few missing `select_related` and `prefetch_related` calls.  But, how do we go about finding out why a particular page is slow to load, or an API endpoint is slow to respond? 
+
+The [Django Debug Toolbar](#django-debug-toolbar) along with the Network tab of the Developer console will take you a long way in solving performance issues. 
+
+#### Network tab - Developer Console
+
+![image](https://user-images.githubusercontent.com/315678/34519953-9caac29c-f0ac-11e7-86fe-38b97e0fc099.png)
+
+The developer console can help you see coarsely, the amount of time each request from the page takes.  If a page has multiple API requests to fetch the relevant data, you could identify which one takes the longest, etc., from here. 
+
+![image](https://user-images.githubusercontent.com/315678/34520127-69d50e8a-f0ad-11e7-9cb8-880ba5743f61.png)
 
 ### Python style guide
 - PEP8 
