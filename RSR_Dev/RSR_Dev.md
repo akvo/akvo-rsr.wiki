@@ -92,8 +92,9 @@ These scripts are supposed to be run from the vagrant box. The load.sh script ex
 Only loads new postgres data. Expects a postgres dump in data/dump/rsr.dump
 
 ### Django debug toolbar
-In the 66_local.conf the Django debug toolbar can be enabled by uncomment relevant lines. Do
-notice that provisioning will not work if the debug toolbar is enabled and it's very easy to forget
+In the `66_local.conf` the Django debug toolbar can be enabled by uncommenting the relevant lines. 
+
+**NOTE**: Provisioning will not work if the debug toolbar is enabled and it's very easy to forget
 that it's enabled!
 
 ### Python style guide
