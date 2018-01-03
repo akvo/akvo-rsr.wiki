@@ -10,6 +10,9 @@
 - Carl Crowder
 - Oliver Galloway-Lunn
 - Gabriel von Heijne
+- Puneeth Chaganti
+- Anthony Gonzalez
+- Nadia Gorchakova
 - Daniel Karlsson
 - Stellan Lagerström
 - Gino Lee
