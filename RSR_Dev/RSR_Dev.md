@@ -31,7 +31,6 @@ In the large Akvo RSR has a roadmap defined by the Akvo Foundation, product desi
 - [Akvo product design repo](http://github.com/akvo/akvo-product-design)
 - [Github Milestones](https://github.com/akvo/akvo-rsr/milestones)
 - [Github Issues](http://github.com/akvo/akvo-rsr/issues/)
-- [Waffle board](http://waffle.io/akvo/akvo-rsr)
 
 ### Code collaboration
 To start work on a feature branch develop, do your work then issue a PR to develop. Before a release we create a release candidate. Once that is tested it get's merged into master and deployed to production.
