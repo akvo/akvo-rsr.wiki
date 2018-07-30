@@ -10,7 +10,15 @@ The following methods are allowed:
 - ```DELETE``` for deleting an object
 
 ## Access
-Since not every API user should be able to just add, update or delete any object, we work with object level permissions based on the user's organisation and role. Please consult with the Akvo staff to see what level of access is needed for your account.
+
+To be able to add, update or delete any data, you would need to make
+authenticated requests to the API. To make such requests, an API key needs to be
+passed with an 'Authorization' header as follows:
+
+    Authorization: Token <API key>
+
+This key can be obtained from the [My
+Details](https://rsr.akvo.org/en/myrsr/details/) page in RSR.
 
 ### Example
 
