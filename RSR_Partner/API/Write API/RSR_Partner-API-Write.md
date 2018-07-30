@@ -53,6 +53,27 @@ r = requests.post(URL, data=json.dumps(data), headers=headers)
 print(r.status_code)
 ```
 
+### Exploring the API
+
+To explore the various end-points of the API, you can use the [Django Rest
+Framework](http://www.django-rest-framework.org/) explorer available at
+<http://rsr.akvo.org/rest/v1/>.
+
+Let's say we would like to explore the API for adding an update (indicator
+period data) - looking at the API end-point listing available at
+<http://rsr.akvo.org/rest/v1/> we see that the
+`/rest/v1/indicator_period_data_framework` seems like the best candidate.
+
+We then click on the link for this end-point, and see web interface that lets us
+make `GET` and `POST` requests. The default is to make a `GET` request that
+returns a bunch of indicator period data entries (updates). If this seems to be
+taking too long, you can add an additional parameter `limit` to limit the number
+of entries being fetched in the first request. We navigate to
+<http://rsr.akvo.org/rest/v1/indicator_period_data_framework?limit=1> to fetch a
+single update. If we are logged-in to RSR, at the bottom of the page we see a
+form for performing `POST` requests. There's a text area pre-filled with sample
+`json` data that we can modify to `POST` a new update.
+
 ## API code of conduct
 When using the Akvo RSR API, please respect our API Code of Conduct:
 <http://www.akvo.org/web/akvo-rsr-api-code-of-conduct>.
