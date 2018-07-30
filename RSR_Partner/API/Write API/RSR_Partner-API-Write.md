@@ -53,6 +53,45 @@ r = requests.post(URL, data=json.dumps(data), headers=headers)
 print(r.status_code)
 ```
 
+#### Posting an image file
+
+Here is an example that shows how to upload a file using the API
+
+```python
+import requests
+
+URL = 'https://rsr.akvo.org/rest/v1/indicator_period_data/10461/upload_file/?format=json'
+API_KEY = <API_KEY>
+
+headers = {
+    'Authorization': 'Token {}'.format(API_KEY)
+}
+
+with open('/tmp/screenshot.png', 'rb') as f:
+    files = {'file': f}
+    data = {'type': 'photo'}
+    r = requests.post(URL, data=data, files=files, headers=headers)
+
+print(r.status_code)
+```
+
+The example uses Python's `requests` library, but here is what the headers sent by the library look like:
+
+```
+{
+'Accept': '*/*',
+'Accept-Encoding': 'gzip, deflate',
+'Authorization': 'Token f8d1b07a04775012384b1fab20fa0a4adc815094',
+'Content-Type': 'multipart/form-data; boundary=5f9174840e204ae0abbf9f2194316e2e',
+}
+```
+
+and this is what the body of the request looks like
+
+```
+'--5f9174840e204ae0abbf9f2194316e2e\r\nContent-Disposition: form-data; name="type"\r\n\r\nphoto\r\n--5f9174840e204ae0abbf9f2194316e2e\r\nContent-Disposition: form-data; name="file"; filename="screenshot.png"\r\n\r\n\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x03\x1b\x00\x00\x02N\x08\x06\x00\x00\x00\xdf\xea\x1a9\x00\x00\x00\x04sBIT\x08\x08\x08\x08|\x08d\x88\x00 ... <snip> ... f\xb6\xcbz\x00\x14\xd7\x01|\x1c2\xf7\xc8\xedo\x98\x8a\xdc\xa5g\xed"-:\x8b+\xfeFD\x93\r\x14\xac\xa0\xaaqE-\xff?W\xef\xa9\xed\xa1\xc7\x1e\xa2\x00\x00\x00\x00IEND\xaeB`\x82\r\n--5f9174840e204ae0abbf9f2194316e2e--\r\n'
+```
+
 ### Exploring the API
 
 To explore the various end-points of the API, you can use the [Django Rest
