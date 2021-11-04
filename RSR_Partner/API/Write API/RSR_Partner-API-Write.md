@@ -9,17 +9,6 @@ The following methods are allowed:
 - ```PATCH``` for updating a subset of the fields of an existing object
 - ```DELETE``` for deleting an object
 
-## Access
-
-To be able to add, update or delete any data, you would need to make
-authenticated requests to the API. To make such requests, an API key needs to be
-passed with an 'Authorization' header as follows:
-
-    Authorization: Token <API key>
-
-This key can be obtained from the [My
-Details](https://rsr.akvo.org/en/myrsr/details/) page in RSR.
-
 ### Example
 
 Below is an example of a `POST` request to the API - it posts an indicator

@@ -2,18 +2,6 @@
 The RSR API can be found on this URL <http://rsr.akvo.org/rest/v1/>, which is
 based on the [Django Rest Framework](http://www.django-rest-framework.org/).
 
-## API Access
-
-The data which is public in RSR is readable using the API, without any
-authentication. In order to read private data that is visible only to you, along
-with public data, an API key needs to be passed with an 'Authorization' header
-as follows:
-
-    Authorization: Token <API key>
-
-This key can be obtained from the [My
-Details](https://rsr.akvo.org/en/myrsr/details/) page in RSR.
-
 ## Dataset
 The full RSR dataset, except for privacy sensitive data like password hashes, is exposed through the RSR API.
 
